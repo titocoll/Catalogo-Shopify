@@ -5,6 +5,20 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>15193770361196</g:id>
+      <g:title>Sandalia leonor cuero negro especial</g:title>
+      <g:description>Amphora Leonor es la sandalia que destaca por su estampado animal y comodidad diaria. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Variantes disponibles: Negro especial / 38.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/sandalia-leonor-cuero-negro-especial</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/15d3d186-be4d-4bc6-ae0b-64940a3aa997-p-leonorz29856-1-d63b755e-d3a8-4794-8a3a-3c43c588247c.jpg?v=1784145935</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>59990.00 CLP</g:price>
+      <g:sale_price>29990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>SANDALIA</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>14927772746092</g:id>
       <g:title>Aros argollas anita plateado</g:title>
       <g:description>#Anita tiene el toque plateado que ilumina tu rostro. Estos aros de argollas, hechos de metal plateado con baño de plata mil, son el accesorio chic que transformará tu look con elegancia y estilo. Su tamaño compacto, combinado con el diseño minimalista, hace de #Anita el complemento ideal para resaltar tu belleza natural sin esfuerzo. Cuentan con un práctico cierre de tuerca, asegurando un ajuste perfecto todo el día. #Anita es esa pieza atemporal que sabe cómo destacar en cualquier ocasión Variantes disponibles: Plateado / TU.</g:description>
@@ -90,10 +104,10 @@
     <item>
       <g:id>14881592246636</g:id>
       <g:title>Cartera bandolera con tapa rosy pequeña negro</g:title>
-      <g:description>Un diseño Amphora que lo tiene todo: elegancia, comodidad y estilo casual. Su correa trenzada le da un giro sofisticado, mientras que sus múltiples compartimentos te permiten organizar tu día sin esfuerzo. Variantes disponibles: Negro / PEQUEÑA.</g:description>
+      <g:description>Un diseño Amphora que lo tiene todo: elegancia, comodidad y estilo casual. Su correa trenzada le da un giro sofisticado, mientras que sus múltiples compartimentos te permiten organizar tu día sin esfuerzo.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-rosy-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364074201-1-ae871426-edd0-4dc1-bf2c-c18c3aec7e8a.jpg?v=1757427864</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -132,7 +146,7 @@
     <item>
       <g:id>15257602720108</g:id>
       <g:title>Bota marcella cuero café oscuro</g:title>
-      <g:description>Marcella es una bota en cuero café oscuro, de estilo clásico y uso casual. Un calzado atemporal que se adapta a cualquier look de temporada fría, cómodo para el día completo y elegante para la noche. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: 36, 37, 38, 39, 40, 35.</g:description>
+      <g:description>Marcella es una bota en cuero café oscuro, de estilo clásico y uso casual. Un calzado atemporal que se adapta a cualquier look de temporada fría, cómodo para el día completo y elegante para la noche. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: 36, 37, 38, 39, 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bota-marcella-cafe-oscuro-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/marcellaz18513-1.jpg?v=1796240183</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -268,10 +282,10 @@
     <item>
       <g:id>14914656338284</g:id>
       <g:title>Cartera bandolera alba pequeña blanco crudo</g:title>
-      <g:description>Alba suma el blanco crudo a su versión bandolera pequeña, de perfil sofisticado en PU liso con broche y herrajes dorado claro, para llevar al hombro. Se convierte en el complemento perfecto para looks urbanos, elegantes o relajados. Variantes disponibles: Blanco Crudo / PEQUEÑA.</g:description>
+      <g:description>Alba suma el blanco crudo a su versión bandolera pequeña, de perfil sofisticado en PU liso con broche y herrajes dorado claro, para llevar al hombro. Se convierte en el complemento perfecto para looks urbanos, elegantes o relajados.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-alba-pequena-blanco-crudo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40434034357-1-b6973ab9-fd7b-4507-86bd-c2976b650b95.jpg?v=1760700847</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -742,20 +756,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15193770361196</g:id>
-      <g:title>Sandalia leonor cuero negro especial</g:title>
-      <g:description>Amphora Leonor es la sandalia que destaca por su estampado animal y comodidad diaria. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Variantes disponibles: Negro especial / 38.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/sandalia-leonor-cuero-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/15d3d186-be4d-4bc6-ae0b-64940a3aa997-p-leonorz29856-1-d63b755e-d3a8-4794-8a3a-3c43c588247c.jpg?v=1784145935</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>59990.00 CLP</g:price>
-      <g:sale_price>29990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>SANDALIA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14866988433772</g:id>
       <g:title>Cartera bandolera con tapa lois mediana beige</g:title>
       <g:description>Si buscas comodidad, espacio y un diseño con carácter, Lois de Amphora es tu mejor opción. Su estructura incluye múltiples bolsillos internos y externos, tirantes ajustables y un cierre superior con tapa que aporta seguridad y estilo. Variantes disponibles: Beige / MEDIANA.</g:description>
@@ -836,20 +836,6 @@
       <g:sale_price>22990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9767980237115</g:id>
-      <g:title>Cartera tote amara mediana negro especial</g:title>
-      <g:description>Caída del cielo y con un diseño top, viene nuestra cartera bandolera Amara. Este bolso de Amphora confeccionado en PU graneado, marca tendencia. Es de tamaño mediana para guardar todos tus esenciales y cuenta con tres bolsillos internos, uno externo y uno trasero. Además, viene con sus dos mangos predominantes, un strap adaptable para una máxima comodidad y un botón imantado para su apertura. Amara you are the one! Variantes disponibles: Negro especial / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-mediana-amara-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363873256-1-a80ff336-263a-4c4b-aa9e-fa7bd3e047d0.jpg?v=1732745710</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3774,7 +3760,7 @@
     <item>
       <g:id>15497369977196</g:id>
       <g:title>KAIA SUECO</g:title>
-      <g:description> Variantes disponibles: Camel / 37, Camel / 36, Camel / 39, Negro / 38, Negro / 35, Café / 37, Café / 38, Café / 36, Café / 35.</g:description>
+      <g:description> Variantes disponibles: Camel / 37, Camel / 36, Camel / 39, Negro / 38, Negro / 35, Café / 38, Café / 36, Café / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/kaia-sueco</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-kaiaz29907-1-5f1c4290-17e8-4b2c-8552-bd186716b854.jpg?v=1792149421</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4036,7 +4022,7 @@
     <item>
       <g:id>15497365881196</g:id>
       <g:title>Cartera tote porta notebook australia</g:title>
-      <g:description> Variantes disponibles: Rosado / GRANDE, Verde Oliva / GRANDE, Negro / GRANDE, Beige Oscuro / 15&apos;.</g:description>
+      <g:description> Variantes disponibles: Rosado / GRANDE, Verde Oliva / GRANDE, Negro / GRANDE, Beige Oscuro / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-porta-notebook-australia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/australia4334827-rosado-1_28d96080-8013-48f2-b744-446ef93a0e7c.jpg?v=1796307138</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -7145,10 +7131,10 @@
     <item>
       <g:id>15043211034988</g:id>
       <g:title>Cartera tote simona mediana negro</g:title>
-      <g:description>La cartera tote Simona de Amphora es el accesorio versátil que toda mujer necesita. Confeccionada en PU de color negro, su amplio interior es perfecto para llevar todo lo que necesitas con un estilo impecable. Simona es la compañera ideal para el trabajo, el shopping o el fin de semana. Variantes disponibles: Negro / MEDIANA.</g:description>
+      <g:description>La cartera tote Simona de Amphora es el accesorio versátil que toda mujer necesita. Confeccionada en PU de color negro, su amplio interior es perfecto para llevar todo lo que necesitas con un estilo impecable. Simona es la compañera ideal para el trabajo, el shopping o el fin de semana.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-simona-mediana-negro-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036422280001-1-45e8a05b-9e2f-4e98-ab0b-c7e3e2bda2f0.jpg?v=1773064413</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>19990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -8431,7 +8417,7 @@
     <item>
       <g:id>15443535429996</g:id>
       <g:title>Cartera tote porta notebook australia beige oscuro</g:title>
-      <g:description>Australia en beige oscuro se presenta también en formato porta notebook, ideal para quienes necesitan llevar el equipo protegido sin sacrificar estilo. Un tono neutro que combina con todo, perfecto para la rutina de oficina o estudio. Variantes disponibles: Beige Oscuro / 15&apos;.</g:description>
+      <g:description>Australia en beige oscuro se presenta también en formato porta notebook, ideal para quienes necesitan llevar el equipo protegido sin sacrificar estilo. Un tono neutro que combina con todo, perfecto para la rutina de oficina o estudio. Variantes disponibles: Beige Oscuro / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-porta-notebook-australia-beige-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-9065433481506-1-36b58af3-2039-4b99-823d-2dbf5a472f12.jpg?v=1792686287</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8767,7 +8753,7 @@
     <item>
       <g:id>15439627157868</g:id>
       <g:title>Sandalia sigrid</g:title>
-      <g:description> Variantes disponibles: Café / 36, Negro / 36.</g:description>
+      <g:description> Variantes disponibles: Café / 36, Negro / 35, Negro / 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-sigrid</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-sigridz30810-1-1104d069-28e8-4d5c-bcee-3022dca86207.jpg?v=1792149450</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8823,7 +8809,7 @@
     <item>
       <g:id>15439626600812</g:id>
       <g:title>Sandalia amalfi cuero</g:title>
-      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Plateado Oscuro / Plateado Oscuro / 37, Plateado Oscuro / Plateado Oscuro / 38, Plateado Oscuro / Plateado Oscuro / 36.</g:description>
+      <g:description> Variantes disponibles: Negro / 35, Negro / 36, Negro / 37, Plateado Oscuro / Plateado Oscuro / 37, Plateado Oscuro / Plateado Oscuro / 38, Plateado Oscuro / Plateado Oscuro / 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-amalfi-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-amalfiz30301-1-a2184b7d-f37b-407b-a802-2ee9105b3de8.jpg?v=1757428860</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -9201,7 +9187,7 @@
     <item>
       <g:id>15429436965228</g:id>
       <g:title>LEONOR ZAPATO TIPO REINA CAFE</g:title>
-      <g:description>Elegante, cómodo y siempre a la altura: así es Leonor. Este zapato tipo reina en color café tiene una silueta clásica y femenina que funciona tanto para la oficina como para una salida especial. Fácil de combinar con pantalones de tela, faldas o vestidos, es ese par que eleva el look sin complicaciones. Leonor es un clásico que nunca falla. Variantes disponibles: Café / 37, Café / 36, Café / 35.</g:description>
+      <g:description>Elegante, cómodo y siempre a la altura: así es Leonor. Este zapato tipo reina en color café tiene una silueta clásica y femenina que funciona tanto para la oficina como para una salida especial. Fácil de combinar con pantalones de tela, faldas o vestidos, es ese par que eleva el look sin complicaciones. Leonor es un clásico que nunca falla. Variantes disponibles: Café / 36, Café / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/zapato-tipo-leonor-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-leonorz29810-1-70f1311c-7239-4269-95f1-78456d063783.jpg?v=1792149670</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -9215,7 +9201,7 @@
     <item>
       <g:id>15429438669164</g:id>
       <g:title>Sueco kaia cuero café</g:title>
-      <g:description>Kaia trae de vuelta un clásico que nunca se fue: el sueco. En color cafe, este modelo combina comodidad y estilo para tus días más relajados, con una silueta fácil de calzar que acompaña tanto un look casual como uno más arreglado. Un par versátil para llevar del café a la oficina y de ahí a tus planes de la tarde. We love it! Variantes disponibles: Café / 37, Café / 38, Café / 36, Café / 35.</g:description>
+      <g:description>Kaia trae de vuelta un clásico que nunca se fue: el sueco. En color cafe, este modelo combina comodidad y estilo para tus días más relajados, con una silueta fácil de calzar que acompaña tanto un look casual como uno más arreglado. Un par versátil para llevar del café a la oficina y de ahí a tus planes de la tarde. We love it! Variantes disponibles: Café / 38, Café / 36, Café / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sueco-kaia-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-kaiaz29910-1-213e0fa9-1cc8-4907-a838-b36525f07a28.jpg?v=1792149668</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -9535,7 +9521,7 @@
     <item>
       <g:id>15429432901996</g:id>
       <g:title>Sandalia sigrid cuero negro</g:title>
-      <g:description>Summer mood on! La sandalia Sigrid en negro es la aliada perfecta para los días de calor, con un diseño simple y femenino que combina con todo. Pensada para el uso diario, se adapta a vestidos, shorts o tus jeans favoritos y aporta un aire relajado sin esfuerzo. Si buscas sandalias de mujer cómodas y fáciles de llevar, Sigrid es tu elección. Variantes disponibles: Negro / 36.</g:description>
+      <g:description>Summer mood on! La sandalia Sigrid en negro es la aliada perfecta para los días de calor, con un diseño simple y femenino que combina con todo. Pensada para el uso diario, se adapta a vestidos, shorts o tus jeans favoritos y aporta un aire relajado sin esfuerzo. Si buscas sandalias de mujer cómodas y fáciles de llevar, Sigrid es tu elección. Variantes disponibles: Negro / 35, Negro / 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-sigrid-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/sigridz30801-negro-1.jpg?v=1795038208</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -15883,7 +15869,7 @@
     <item>
       <g:id>14881594769772</g:id>
       <g:title>Sandalia amalfi cuero negro</g:title>
-      <g:description>Sandalias Amphora Amalfi con taco bajo y diseño minimalista, perfectas para looks frescos y modernos. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Negro / 36, Negro / 37.</g:description>
+      <g:description>Sandalias Amphora Amalfi con taco bajo y diseño minimalista, perfectas para looks frescos y modernos. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Negro / 35, Negro / 36, Negro / 37.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-amalfi-cuero-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-amalfiz30301-1-a2184b7d-f37b-407b-a802-2ee9105b3de8.jpg?v=1757428860</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -27275,7 +27261,7 @@
     <item>
       <g:id>15217981718892</g:id>
       <g:title>Sandalia leonor cuero</g:title>
-      <g:description> Variantes disponibles: Café / 37, Café / 36, Café / 35, Negro / 36, Negro especial / 38.</g:description>
+      <g:description> Variantes disponibles: Café / 36, Café / 35, Negro / 36, Negro especial / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-leonor-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-leonorz29810-1-70f1311c-7239-4269-95f1-78456d063783.jpg?v=1792149670</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30319,7 +30305,7 @@
     <item>
       <g:id>15062430024044</g:id>
       <g:title>Cartera tote mediana amara</g:title>
-      <g:description> Variantes disponibles: Negro / MEDIANA, Negro especial / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Negro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-mediana-amara</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363873205-1-a6f04f16-eda1-463c-a479-e0c9a8bfa229.jpg?v=1732745150</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -33349,7 +33335,7 @@
     <item>
       <g:id>15063064969580</g:id>
       <g:title>Cartera bandolera con tapa rosy pequeña</g:title>
-      <g:description> Variantes disponibles: Camel / PEQUEÑA, Negro / PEQUEÑA.</g:description>
+      <g:description> Variantes disponibles: Camel / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-rosy-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364074207-1-9a963e3b-6eba-45da-b3ec-11020a1882b9.jpg?v=1760699819</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -33698,7 +33684,7 @@
     <item>
       <g:id>15064908824940</g:id>
       <g:title>Cartera bandolera tina pequeña</g:title>
-      <g:description> Variantes disponibles: Beige / PEQUEÑA, Verde Oliva / PEQUEÑA.</g:description>
+      <g:description> Variantes disponibles: Beige / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-tina-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424080505-1-b419f847-02ee-403b-8b44-61773415408a.jpg?v=1757427661</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -42083,7 +42069,7 @@
     <item>
       <g:id>15067363082604</g:id>
       <g:title>Cartera tote simona mediana</g:title>
-      <g:description> Variantes disponibles: Denim / MEDIANA, Verde Oliva / MEDIANA, Rosa Viejo / MEDIANA, Negro / MEDIANA, Blanco Crudo / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Denim / MEDIANA, Verde Oliva / MEDIANA, Rosa Viejo / MEDIANA, Blanco Crudo / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-simona-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036422280020-1-adcd5103-d696-47b8-8f18-cfd7a6c74b60.jpg?v=1793738140</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -42208,7 +42194,7 @@
     <item>
       <g:id>15075327705452</g:id>
       <g:title>Cartera bandolera alba pequeña</g:title>
-      <g:description> Variantes disponibles: Beige Oscuro / PEQUEÑA, Blanco / MEDIANA, Blanco Crudo / PEQUEÑA, Camel / MEDIANA, Negro / PEQUEÑA.</g:description>
+      <g:description> Variantes disponibles: Beige Oscuro / PEQUEÑA, Blanco / MEDIANA, Camel / MEDIANA, Negro / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-alba-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40434034306-1-3756eabf-68d6-4e13-9cf6-cf18d57a3dbf.jpg?v=1744403477</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -43411,7 +43397,7 @@
     <item>
       <g:id>15089722098028</g:id>
       <g:title>Cartera bandolera gabriela pequeña</g:title>
-      <g:description> Variantes disponibles: Negro / PEQUEÑA, Rojo / PEQUEÑA.</g:description>
+      <g:description> Variantes disponibles: Negro / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-gabriela-pequena-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042423300001-1-b75a0d42-aee4-4746-8bb2-4790c85db84d.jpg?v=1775680667</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -50037,10 +50023,10 @@
     <item>
       <g:id>15035738882412</g:id>
       <g:title>Cartera bandolera gabriela pequeña rojo</g:title>
-      <g:description>Gabriela es la bandolera de Amphora que combina estilo casual y chic, adaptándose a cualquier ocasión. Confeccionada en PU croco y en tono rojo, reúne todas las características para convertirse en tu aliada diaria. Cuenta con bolsillos internos y externos que ayudan a mantener todo organizado. De tamaño pequeño y con un diseño único, Gabriela es simplemente irresistible. Variantes disponibles: Rojo / PEQUEÑA.</g:description>
+      <g:description>Gabriela es la bandolera de Amphora que combina estilo casual y chic, adaptándose a cualquier ocasión. Confeccionada en PU croco y en tono rojo, reúne todas las características para convertirse en tu aliada diaria. Cuenta con bolsillos internos y externos que ayudan a mantener todo organizado. De tamaño pequeño y con un diseño único, Gabriela es simplemente irresistible.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-dos-asas-gabriela-pequena-rojo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042423300040-1-ecdfdd71-7312-47d6-90a8-5cf27b14f64a.jpg?v=1772455715</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -65408,20 +65394,6 @@
       <g:sale_price>28990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14881593295212</g:id>
-      <g:title>Cartera bandolera tina pequeña verde oliva</g:title>
-      <g:description>La Bandolera Tina de Amphora es ese bolso que no pasa desapercibido: ligera, versátil y con un toque distintivo gracias a su charm de cordones en contraste. Diseñada para acompañarte en conciertos, viajes o salidas de fin de semana, une practicidad y estilo en un solo accesorio. Variantes disponibles: Verde Oliva / PEQUEÑA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-tina-pequena-verde-oliva</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424080538-1-c0899912-af50-43c8-aae7-47454eaf0c7a.jpg?v=1757428199</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:sale_price>18990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
