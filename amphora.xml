@@ -5,16 +5,30 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
-      <g:id>15454212358508</g:id>
-      <g:title>Mochila chenoa grande rojo oscuro</g:title>
-      <g:description>Chenoa también viene en formato mochila grande, en nylon rojo oscuro con botón imantado y herrajes pintados en negro. Espacio de sobra con estilo. Ideal para llevar tus esenciales organizados mientras te mueves con comodidad todo el día. Variantes disponibles: Rojo Oscuro / GRANDE.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-chenoa-grande-rojo-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042435880044-1-ff0c258a-1165-4a68-9bfc-3926fdb40fba.jpg?v=1793286673</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:id>15010724643180</g:id>
+      <g:title>Cartera tote simona mediana negro</g:title>
+      <g:description>La cartera tote Simona de Amphora es el accesorio versátil que toda mujer necesita. Confeccionada en PU de color negro, su amplio interior es perfecto para llevar todo lo que necesitas con un estilo impecable. Simona es la compañera ideal para el trabajo, el shopping o el fin de semana.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-simona-mediana-negro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036422290001-1-87f9121d-ac7a-4958-9e03-785309b6770d.jpg?v=1770042456</g:image_link>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>19990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
+      <g:product_type>TOTE</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>15429430346092</g:id>
+      <g:title>SIGRID SANDALIA CAFE</g:title>
+      <g:description>Summer mood on! La sandalia Sigrid en cafe es la aliada perfecta para los días de calor, con un diseño simple y femenino que combina con todo. Pensada para el uso diario, se adapta a vestidos, shorts o tus jeans favoritos y aporta un aire relajado sin esfuerzo. Si buscas sandalias de mujer cómodas y fáciles de llevar, Sigrid es tu elección. Variantes disponibles: Café / 36.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/sandalia-sigrid-cafe</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-sigridz30810-1-1104d069-28e8-4d5c-bcee-3022dca86207.jpg?v=1792149450</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>89990.00 CLP</g:price>
+      <g:sale_price>44990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>SANDALIA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -286,7 +300,7 @@
     <item>
       <g:id>15257602720108</g:id>
       <g:title>Bota marcella cuero café oscuro</g:title>
-      <g:description>Marcella es una bota en cuero café oscuro, de estilo clásico y uso casual. Un calzado atemporal que se adapta a cualquier look de temporada fría, cómodo para el día completo y elegante para la noche. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: 36, 37, 38, 39, 35.</g:description>
+      <g:description>Marcella es una bota en cuero café oscuro, de estilo clásico y uso casual. Un calzado atemporal que se adapta a cualquier look de temporada fría, cómodo para el día completo y elegante para la noche. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: 36, 38, 39, 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bota-marcella-cafe-oscuro-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/marcellaz18513-1.jpg?v=1796240183</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -714,20 +728,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14623964201324</g:id>
-      <g:title>Cartera tote tres divisiones rosine mediana beige</g:title>
-      <g:description>Like a boss, Rosine es esa cartera dos asas tres divisiones, que quieres tener para todas tus salidas. Este modelo confeccionado en Pu graneado, es de tamaño pequeña y cuenta con un predominante mango que te dará ese toque sofisticado que solo algunas ocasiones ameritan. Además, viene con un strap por si quieres llevarla cruzada por la ciudad. Posee tres bolsillos interiores y un bolsillo exterior para organizar todos tus esenciales. Si quieres un bolso que resalte a todo momento, Roise is the one!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-tres-divisiones-mediana-rosine-beige</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363612905-1-8eb2043c-2511-4b06-82f2-5b3c9553968d_61f9e27c-5673-4152-9dff-ba8c3965b293.jpg?v=1732733707</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15035742454124</g:id>
       <g:title>Cartera tote cintia mediana negro</g:title>
       <g:description>Minimalista, funcional y a la moda. La cartera Cintia de Amphora, en color negro, dos asas y tres divisiones combina la elegancia del PU graneado con un diseño práctico. Sus compartimentos internos permiten mantener todo organizado, y su tamaño mediano la hace ideal para llevar al hombro o de mano. Sin dudas, un modelo moderno, diferente y atemporal, perfecto para acompañarte todos los días.</g:description>
@@ -898,10 +898,10 @@
     <item>
       <g:id>14914656797036</g:id>
       <g:title>Cinturón victoria negro</g:title>
-      <g:description>Victoria es un cinturón en PU liso negro, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. El accesorio perfecto para marcar la cintura y darle estructura a cualquier look, casual o formal. Variantes disponibles: Negro / L.</g:description>
+      <g:description>Victoria es un cinturón en PU liso negro, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. El accesorio perfecto para marcar la cintura y darle estructura a cualquier look, casual o formal.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-victoria-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-victoriab45601-1-51581c9e-985b-4377-af5e-96e359961ed7.jpg?v=1760700878</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>14990.00 CLP</g:price>
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -2319,10 +2319,10 @@
     <item>
       <g:id>15005435920748</g:id>
       <g:title>Cartera tote tres divisiones belinda mediana negro</g:title>
-      <g:description>Belinda en negro, es la bandolera de Amphora pequeña con tapa que se convertirá en tu accesorio favorito. Confeccionada en PU croco con detalles dorados, combina estilo y sofisticación en un diseño compacto. Su correa ajustable permite llevarla al hombro o cruzada con total comodidad. Dispone de bolsillos internos y uno externo, ideales para mantener lo esencial organizado. ¡Belinda, we love it! Variantes disponibles: Negro / MEDIANA.</g:description>
+      <g:description>Belinda en negro, es la bandolera de Amphora pequeña con tapa que se convertirá en tu accesorio favorito. Confeccionada en PU croco con detalles dorados, combina estilo y sofisticación en un diseño compacto. Su correa ajustable permite llevarla al hombro o cruzada con total comodidad. Dispone de bolsillos internos y uno externo, ideales para mantener lo esencial organizado. ¡Belinda, we love it!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-tres-divisiones-belinda-mediana-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036421570001-1-a2779346-b6fa-4ac1-861c-3789a7fb3ba0.jpg?v=1769184901</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>37990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -2782,7 +2782,7 @@
       <g:title>Mochila porta notebook zelanda beige oscuro</g:title>
       <g:description>Zelanda en beige oscuro se presenta también como mochila porta notebook, ideal para llevar el equipo protegido en el trayecto diario. Un tono neutro y versátil, perfecto para la rutina de oficina, estudio o cualquier plan donde necesites cargar con tu computador. Variantes disponibles: Beige Oscuro / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-porta-notebook-zelanda-beige-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433401306-beige-oscuro-1.jpg?v=1796503097</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433401306-beige-oscuro-1_47ebb421-c423-4d3a-90c5-358e56589a05.jpg?v=1796565017</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -2823,7 +2823,7 @@
       <g:title>Cartera tote zelanda grande azul</g:title>
       <g:description>Zelanda en azul es una tote grande pensada para quienes necesitan espacio de sobra sin perder estilo. Su color poco convencional le suma un twist a la colección, ideal para el trabajo, la universidad o para llevar contigo en cualquier plan del día. Variantes disponibles: Azul / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-zelanda-grande-azul</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433420021-azul-1.jpg?v=1796503099</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433420021-azul-1_01180023-a09c-48f0-84d6-e7aa97a7ce8b.jpg?v=1796565015</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -2836,7 +2836,7 @@
       <g:title>Mochila porta notebook pilar petroleo</g:title>
       <g:description>Pilar en petróleo es una mochila porta notebook con un tono profundo poco habitual en la colección. Pensada para llevar el equipo protegido, es ideal para la rutina de oficina, estudio o viaje sin sacrificar estilo. Variantes disponibles: Petróleo / 15&apos;.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-porta-notebook-pilar-petroleo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654094522-petroleo-1.jpg?v=1796503097</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654094522-petroleo-1_58a3c65d-2f83-4f96-8635-5ed5197d6fef.jpg?v=1796565019</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>44900.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -2849,7 +2849,7 @@
       <g:title>Mochila porta notebook zelanda negro</g:title>
       <g:description>Zelanda en negro se presenta también como mochila porta notebook, ideal para llevar el equipo protegido en el trayecto diario. Un tono neutro y versátil, perfecto para la rutina de oficina, estudio o cualquier plan donde necesites cargar con tu computador. Variantes disponibles: Negro / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-porta-notebook-zelanda-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433401301-negro-1.jpg?v=1796503097</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433401301-negro-1_9cf802b4-4171-48ac-832e-0533e70f0d00.jpg?v=1796565017</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -2862,7 +2862,7 @@
       <g:title>Cartera bandolera con asas zelanda mediana azul</g:title>
       <g:description>Zelanda en azul suma asas a su versión bandolera, así que puedes llevarla en la mano o al hombro según lo que pida el día. Un tono tierra que combina con todo, ideal para el uso diario con un twist de color. Variantes disponibles: Azul / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-zelanda-mediana-azul</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433410021-azul-1.jpg?v=1796503098</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433410021-azul-1_996861c7-9e5b-4e57-9c1d-63c2ca86303b.jpg?v=1796565017</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>38990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -2875,7 +2875,7 @@
       <g:title>Cartera bandolera con asas zelanda mediana verde oliva</g:title>
       <g:description>Zelanda en verde oliva suma asas a su versión bandolera, así que puedes llevarla en la mano o al hombro según lo que pida el día. Un tono tierra que combina con todo, ideal para el uso diario con un twist de color. Variantes disponibles: Verde Oliva / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-zelanda-mediana-verde-oliva</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433410038-verde-oliva-1.jpg?v=1796503030</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433410038-verde-oliva-1_41db7be9-55be-49c5-b831-06dd926d5a5b.jpg?v=1796565014</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>38990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -2888,7 +2888,7 @@
       <g:title>Cartera tote zelanda grande verde oliva</g:title>
       <g:description>Zelanda en verde oliva es una tote grande pensada para quienes necesitan espacio de sobra sin perder estilo. Su color poco convencional le suma un twist a la colección, ideal para el trabajo, la universidad o para llevar contigo en cualquier plan del día. Variantes disponibles: Verde Oliva / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-zelanda-grande-verde-oliva</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433420038-verde-oliva-1.jpg?v=1796503099</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433420038-verde-oliva-1_ecf634e0-0f9c-4424-a712-bd89b974c1d4.jpg?v=1796565019</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -2915,7 +2915,7 @@
       <g:title>Mochila porta notebook zelanda azul</g:title>
       <g:description>Zelanda en azul se presenta también como mochila porta notebook, ideal para llevar el equipo protegido en el trayecto diario. Un tono neutro y versátil, perfecto para la rutina de oficina, estudio o cualquier plan donde necesites cargar con tu computador. Variantes disponibles: Azul / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-porta-notebook-zelanda-azul</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433401321-azul-1.jpg?v=1796503099</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433401321-azul-1_2a32e039-5ce1-422a-adf2-15814dbbf897.jpg?v=1796565014</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -2942,7 +2942,7 @@
       <g:title>Cartera bandolera zelanda mediana beige oscuro</g:title>
       <g:description>Zelanda en beige oscuro es una bandolera mediana sin asas adicionales, más simple que la versión con asas de la misma línea. Un tono tierra versátil, ideal para llevar al hombro o cruzada según el momento del día. Variantes disponibles: Beige Oscuro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-zelanda-mediana-beige-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433430006-beige-oscuro-1.jpg?v=1796503101</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433430006-beige-oscuro-1_23985b89-5f8b-43d4-b322-d14ecdf0f6dd.jpg?v=1796565019</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>36990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -3039,7 +3039,7 @@
       <g:title>Mochila porta notebook lizel grande burdeo</g:title>
       <g:description>Your everyday ally with a twist! Lizel ¿Buscas una compañera para tus aventuras diarias? La mochila #Lizel de Trinus by Amphora es justo lo que necesitas. Con 16 litros de capacidad, y hecha de nylon burdeo te permite llevar todo lo que necesitas (¡y más!) con comodidad y estilo. Su diseño sport casual se adapta a cualquier situación, desde la universidad hasta una escapada de fin de semana. Además, con 5 bolsillos exteriores, 3 interiores y compartimiento para notebook de hasta 15&quot;, tendrás espacio más que suficiente para mantener tus cosas organizadas. Y con el hanging incluido añade un toque de personalidad. Go for your next adventure with #Lizel! Variantes disponibles: Burdeo / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-porta-notebook-lizel-grande-burdeo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654056845-burdeo-1.jpg?v=1796503023</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654056845-burdeo-1_2b505a33-2555-41e0-9902-50343734b838.jpg?v=1796565015</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
@@ -3469,12 +3469,11 @@
     <item>
       <g:id>15497376072044</g:id>
       <g:title>Mochila chenoa grande</g:title>
-      <g:description> Variantes disponibles: Rojo Oscuro / GRANDE.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-chenoa-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042435880044-1-ff0c258a-1165-4a68-9bfc-3926fdb40fba.jpg?v=1793286673</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>19990.00 CLP</g:sale_price>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -3568,7 +3567,7 @@
       <g:title>Cartera tote zelanda grande</g:title>
       <g:description> Variantes disponibles: Verde Oliva / GRANDE, Azul / GRANDE, Negro / GRANDE, Beige Oscuro / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-zelanda-grande</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433420038-verde-oliva-1.jpg?v=1796503099</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433420038-verde-oliva-1_ecf634e0-0f9c-4424-a712-bd89b974c1d4.jpg?v=1796565019</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -3595,7 +3594,7 @@
       <g:title>Cartera bandolera con asas zelanda mediana</g:title>
       <g:description> Variantes disponibles: Verde Oliva / Unica, Azul / Unica, Beige Oscuro / Unica, Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-zelanda-mediana</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433410038-verde-oliva-1.jpg?v=1796503030</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433410038-verde-oliva-1_41db7be9-55be-49c5-b831-06dd926d5a5b.jpg?v=1796565014</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>38990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -3846,7 +3845,7 @@
       <g:title>Cartera bandolera zelanda mediana</g:title>
       <g:description> Variantes disponibles: Beige Oscuro / MEDIANA, Verde Oliva / MEDIANA, Negro / MEDIANA, Azul / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-zelanda-mediana</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433430006-beige-oscuro-1.jpg?v=1796503101</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080433430006-beige-oscuro-1_23985b89-5f8b-43d4-b322-d14ecdf0f6dd.jpg?v=1796565019</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>36990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -4250,20 +4249,6 @@
       <g:sale_price>12990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15487360565612</g:id>
-      <g:title>Cartera tote porta notebook meyer negro</g:title>
-      <g:description>Meyer también viene en nylon negro, esa tote porta notebook con cierre y herrajes niquelados. Organización total para tu computador y tu día a día. Perfecta para el día a día, ya sea para la oficina, la universidad o tus salidas de fin de semana. Variantes disponibles: MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-porta-notebook-meyer-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/e49736b06bd9c9ff-web-1600-d541929e-1b21-44c9-b7f5-d72d9280fd2d.jpg?v=1794579482</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>46990.00 CLP</g:price>
-      <g:sale_price>22990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>CARTERA PORTA NOTEBOOK</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -6742,7 +6727,7 @@
       <g:title>Cartera bandolera australia mediana negro</g:title>
       <g:description>Australia en negro es una bandolera mediana que suma un tono femenino y fresco a la colección. Práctica para el día a día, se puede llevar al hombro o cruzada según el momento, siendo el complemento ideal para looks casuales que buscan un detalle de color. Variantes disponibles: Negro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-australia-mediana-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9065433500001-negro-1.jpg?v=1796503097</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9065433500001-negro-1_fa73451f-dc12-4df5-87d3-35ff6649c9dc.jpg?v=1796565017</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>32990.00 CLP</g:price>
       <g:brand>Trinus</g:brand>
@@ -6999,20 +6984,6 @@
       <g:sale_price>39990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>DOS ASAS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15010724643180</g:id>
-      <g:title>Cartera tote simona mediana negro</g:title>
-      <g:description>La cartera tote Simona de Amphora es el accesorio versátil que toda mujer necesita. Confeccionada en PU de color negro, su amplio interior es perfecto para llevar todo lo que necesitas con un estilo impecable. Simona es la compañera ideal para el trabajo, el shopping o el fin de semana. Variantes disponibles: MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-simona-mediana-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036422290001-1-87f9121d-ac7a-4958-9e03-785309b6770d.jpg?v=1770042456</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>19990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -7657,20 +7628,6 @@
       <g:sale_price>17990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9478789628219</g:id>
-      <g:title>Cartera tote tres divisiones adelina mediana negro</g:title>
-      <g:description>¡Somos fans de la cartera dos asas Adelina de tres divisiones! Conoce el match perfecto entre un bolso casual y chic. Es de material nylon, su tamaño es mediana y cuenta con dos bolsillos con cierre en su exterior y tres internos. Viene con una manilla para llevarla como bolso de mano y con un strap para llevarla cuzada. Además, trae cordones en sus cierres, muy cool. Este diseño es pura versatilidad y estilo. Get it Now! Variantes disponibles: Negro / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-tres-divisiones-mediana-adelina-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423581001-negro-1.jpg?v=1795029249</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>20990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -8683,7 +8640,7 @@
     <item>
       <g:id>15439627157868</g:id>
       <g:title>Sandalia sigrid</g:title>
-      <g:description> Variantes disponibles: Café / 36, Negro / 35, Negro / 36.</g:description>
+      <g:description> Variantes disponibles: Café / 36, Negro / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-sigrid</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-sigridz30810-1-1104d069-28e8-4d5c-bcee-3022dca86207.jpg?v=1792149450</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -9437,7 +9394,7 @@
     <item>
       <g:id>15429432901996</g:id>
       <g:title>Sandalia sigrid cuero negro</g:title>
-      <g:description>Summer mood on! La sandalia Sigrid en negro es la aliada perfecta para los días de calor, con un diseño simple y femenino que combina con todo. Pensada para el uso diario, se adapta a vestidos, shorts o tus jeans favoritos y aporta un aire relajado sin esfuerzo. Si buscas sandalias de mujer cómodas y fáciles de llevar, Sigrid es tu elección. Variantes disponibles: Negro / 35, Negro / 36.</g:description>
+      <g:description>Summer mood on! La sandalia Sigrid en negro es la aliada perfecta para los días de calor, con un diseño simple y femenino que combina con todo. Pensada para el uso diario, se adapta a vestidos, shorts o tus jeans favoritos y aporta un aire relajado sin esfuerzo. Si buscas sandalias de mujer cómodas y fáciles de llevar, Sigrid es tu elección. Variantes disponibles: Negro / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-sigrid-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/sigridz30801-negro-1.jpg?v=1795038208</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -9571,20 +9528,6 @@
       <g:sale_price>19990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15429430346092</g:id>
-      <g:title>SIGRID SANDALIA CAFE</g:title>
-      <g:description>Summer mood on! La sandalia Sigrid en cafe es la aliada perfecta para los días de calor, con un diseño simple y femenino que combina con todo. Pensada para el uso diario, se adapta a vestidos, shorts o tus jeans favoritos y aporta un aire relajado sin esfuerzo. Si buscas sandalias de mujer cómodas y fáciles de llevar, Sigrid es tu elección. Variantes disponibles: Café / 36.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/sandalia-sigrid-cafe</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-sigridz30810-1-1104d069-28e8-4d5c-bcee-3022dca86207.jpg?v=1792149450</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>89990.00 CLP</g:price>
-      <g:sale_price>44990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>SANDALIA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -15743,7 +15686,7 @@
     <item>
       <g:id>14879314870636</g:id>
       <g:title>Sandalia amber cuero café</g:title>
-      <g:description>Diseño chic y natural: las sandalias Amber combinan corcho y gamuza sintética en un calzado versátil. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Variantes disponibles: Café / 37, Café / 38, Café / 39.</g:description>
+      <g:description>Diseño chic y natural: las sandalias Amber combinan corcho y gamuza sintética en un calzado versátil. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Variantes disponibles: Café / 38, Café / 39.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-amber-cuero-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-amberz29710-1-0088178e-ab68-4d61-b4c0-e94b639c2c20.jpg?v=1789586678</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -16902,20 +16845,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14629153374572</g:id>
-      <g:title>Bolso coralina grande beige</g:title>
-      <g:description>El Bolso de Playa Coralina by Amphora, es el complemento perfecto para tus días de sol y arena. Confeccionado en yute, este bolso de tamaño grande, combina estilo y funcionalidad, permitiéndote llevar todo lo que necesitas para un día en la playa. Coralina es un must para este verano.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/bolso-de-playa-grande-coralina-beige</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423959605-1-78b994b3-dcb9-451c-939b-9f9c07d35080.jpg?v=1732760786</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>34990.00 CLP</g:price>
-      <g:sale_price>16990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BOLSO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>9785682985275</g:id>
       <g:title>Mochila porta notebook benjamin grande negro</g:title>
       <g:description>La mochila Benjamin es 100% un acierto y viene a consagrarse como tu partner ideal. Confeccionada en nylon, cuenta con dos bolsillos externos con cierre y tres internos, además trae un espacio porta notebook, perfecto para transportar tu computador a todos lados. Su tamaño es grande y la caracteriza su look sobrio pero full combinable. Cuenta con su correa ajustable para adaptar a tu comodidad y dos asas para llevarla en tus brazos. Benjamin, you are the one! Variantes disponibles: Negro / GRANDE.</g:description>
@@ -17534,7 +17463,7 @@
     <item>
       <g:id>9478479774011</g:id>
       <g:title>Zapato Taco coraline cuero negro</g:title>
-      <g:description>Coraline es un zapato de taco en negro, elegante y versátil, ideal para looks de oficina o para una salida especial donde quieras lucir con actitud. Perfecto para renovar tu colección de calzado con un diseño que combina con todo. Variantes disponibles: Negro / 37, Negro / 36, Negro / 38, Negro / 39.</g:description>
+      <g:description>Coraline es un zapato de taco en negro, elegante y versátil, ideal para looks de oficina o para una salida especial donde quieras lucir con actitud. Perfecto para renovar tu colección de calzado con un diseño que combina con todo. Variantes disponibles: Negro / 36, Negro / 38, Negro / 39.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/zapato-coraline-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-coralinez21601-1-bd909c13-b106-461e-80f9-422ce6777cf3_8e6f4f96-a1a4-40cf-8462-f9410d2a8a97.jpg?v=1727350591</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -23854,10 +23783,10 @@
     <item>
       <g:id>14927772680556</g:id>
       <g:title>Cartera tote porta notebook lilian grande negro</g:title>
-      <g:description>Lilian es una tote porta notebook grande en PU graneado negro, de estilo sport casual pensada para la oficina, con cierre y herrajes niquelados. Un diseño pensado para quienes están siempre en movimiento y necesitan practicidad sin perder estilo. Variantes disponibles: Negro / GRANDE.</g:description>
+      <g:description>Lilian es una tote porta notebook grande en PU graneado negro, de estilo sport casual pensada para la oficina, con cierre y herrajes niquelados. Un diseño pensado para quienes están siempre en movimiento y necesitan practicidad sin perder estilo.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-porta-notebook-lilian-grande-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363887101-1-d0045b21-b72e-4968-aac3-eb11ed615118.jpg?v=1761664519</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>52990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -27359,7 +27288,7 @@
     <item>
       <g:id>15217977360748</g:id>
       <g:title>Cartera bandolera miriam mediana</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / MEDIANA, Camel / MEDIANA, Negro / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / MEDIANA, Negro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-miriam-mediana-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364200257-1-539b1b89-e510-4ff1-bd20-59c5f5ac769a_f7ef6cdb-bb63-43dc-adb8-598e59fca85c.jpg?v=1776446001</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30529,7 +30458,7 @@
     <item>
       <g:id>15062439461228</g:id>
       <g:title>Cartera tote tres divisiones adelina mediana</g:title>
-      <g:description> Variantes disponibles: Beige / MEDIANA, Negro / MEDIANA, Verde Oliva / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Beige / MEDIANA, Verde Oliva / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-tres-divisiones-adelina-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423581005-1-a3ed7d1d-7060-4eb1-9168-d9c3bb88f706.jpg?v=1760700991</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -31295,7 +31224,7 @@
     <item>
       <g:id>15063029580140</g:id>
       <g:title>Cartera tote porta notebook lilian grande</g:title>
-      <g:description> Variantes disponibles: Negro / GRANDE, Taupe / GRANDE.</g:description>
+      <g:description> Variantes disponibles: Taupe / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-porta-notebook-lilian-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363887157-1-fcffa15d-6272-4426-bf55-6d57c397f688.jpg?v=1757426365</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -34412,7 +34341,7 @@
       <g:title>Mochila con colgante pilar grande</g:title>
       <g:description> Variantes disponibles: Petróleo / 15&apos;, Beige / GRANDE, Verde Oliva / GRANDE, Negro / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-con-colgante-pilar-grande</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654094522-petroleo-1.jpg?v=1796503097</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654094522-petroleo-1_58a3c65d-2f83-4f96-8635-5ed5197d6fef.jpg?v=1796565019</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>44900.00 CLP</g:price>
       <g:brand>Amphora Chile</g:brand>
@@ -40059,7 +39988,7 @@
     <item>
       <g:id>15065653444972</g:id>
       <g:title>Cinturon victoria</g:title>
-      <g:description> Variantes disponibles: Beige / L, Negro / L.</g:description>
+      <g:description> Variantes disponibles: Beige / L.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-victoria</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-victoriab45605-1-5cf69711-0ecc-4d48-a2a3-46c9397f0442.jpg?v=1760700358</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -41733,7 +41662,7 @@
     <item>
       <g:id>15066869170540</g:id>
       <g:title>Sandalia amber cuero</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / 35, Blanco Crudo / 36, Blanco Crudo / 37, Blanco Crudo / 38, Café / 37, Café / 38, Café / 39, Negro / 36, Negro / 37, Negro / 38.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / 35, Blanco Crudo / 36, Blanco Crudo / 37, Blanco Crudo / 38, Café / 38, Café / 39, Negro / 36, Negro / 37, Negro / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-amber-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-amberz29757-1-3f1eec0b-ebdb-4c87-a8b4-257693bdc8d3.jpg?v=1757430187</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -41914,10 +41843,10 @@
     <item>
       <g:id>15067362853228</g:id>
       <g:title>Cartera tote tres divisiones belinda mediana</g:title>
-      <g:description> Variantes disponibles: Negro / MEDIANA.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-tres-divisiones-belinda-mediana-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036421570001-1-a2779346-b6fa-4ac1-861c-3789a7fb3ba0.jpg?v=1769184901</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>37990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -42836,12 +42765,11 @@
     <item>
       <g:id>15075442524524</g:id>
       <g:title>Cartera bandolera jem mediana</g:title>
-      <g:description> Variantes disponibles: Burdeo / MEDIANA.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-jem-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036428130010-1-e7d7acc0-8254-4be9-8abf-f827d9976be4.jpg?v=1775681727</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>24990.00 CLP</g:sale_price>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>24990.00 CLP</g:price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -43132,7 +43060,7 @@
       <g:title>Mochila porta notebook lizel grande</g:title>
       <g:description> Variantes disponibles: Burdeo / GRANDE, Beige Oscuro / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-porta-notebook-lizel-grande</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654056845-burdeo-1.jpg?v=1796503023</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654056845-burdeo-1_2b505a33-2555-41e0-9902-50343734b838.jpg?v=1796565015</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
@@ -45480,10 +45408,10 @@
     <item>
       <g:id>15087155872108</g:id>
       <g:title>Cartera bandolera miriam mediana camel</g:title>
-      <g:description>Miriam suma el camel a su versión bandolera mediana, en PU graneado de perfil clásico básico con botón imantado y herrajes en grafito. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados. Variantes disponibles: Camel / MEDIANA.</g:description>
+      <g:description>Miriam suma el camel a su versión bandolera mediana, en PU graneado de perfil clásico básico con botón imantado y herrajes en grafito. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-miriam-mediana-camel</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364200207-1-313bd54f-2ed8-442e-9309-8cdda4699ffb_c7bbfe42-dc88-4044-a215-bef337c34c50.jpg?v=1776446002</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>26990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -46166,7 +46094,7 @@
     <item>
       <g:id>15067536195948</g:id>
       <g:title>Sandalia juani cuero negro</g:title>
-      <g:description>Juani es una sandalia en cuero negro, cómoda y versátil para los días de calor. El calzado que combina con todo, de looks urbanos a paseos de playa. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: 37, 36.</g:description>
+      <g:description>Juani es una sandalia en cuero negro, cómoda y versátil para los días de calor. El calzado que combina con todo, de looks urbanos a paseos de playa. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-juani-cuero-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/juaniz17601-2-d0a4450f-3ed4-4905-884a-7cf97c9e05bf.jpg?v=1775538755</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -47139,20 +47067,6 @@
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15065145344364</g:id>
-      <g:title>Cartera bandolera jem mediana burdeo</g:title>
-      <g:description>Un bolso que roba miradas. Conoce Jem de Amphora, la bandolera de estilo hippie chic que estabas buscando. En color burdeo y confeccionada en PU, ofrece un espacio interno y tamaño mediano, ideal para llevar tus esenciales con comodidad. Su diseño destaca por las tachas silver protagonistas y los flecos laterales que le aportan movimiento y actitud. Con asa superior y strap ajustable, es perfecta para recorrer la ciudad con estilo. Sin duda, es un verdadero #musthave. ¡We love it! Variantes disponibles: Burdeo / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-jem-mediana-burdeo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036428130045-1-21937010-2578-4294-b8d1-92843b224eac.jpg?v=1774293357</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>24990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -71203,7 +71117,7 @@
     <item>
       <g:id>14721349878124</g:id>
       <g:title>Botin Taco cristina cuero negro</g:title>
-      <g:description>Cristina es un botín con taco en cuero brillante negro, de estilo clásico con cierre lateral. Cómodo y con actitud para looks casuales de temporada fría. Un básico versátil que se adapta a cualquier ocasión sin sacrificar comodidad. Variantes disponibles: 38, 37, 36, 39, 35.</g:description>
+      <g:description>Cristina es un botín con taco en cuero brillante negro, de estilo clásico con cierre lateral. Cómodo y con actitud para looks casuales de temporada fría. Un básico versátil que se adapta a cualquier ocasión sin sacrificar comodidad. Variantes disponibles: 38, 37, 36, 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/botin-taco-cristina-negro-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-cristinaz25901-1-f6b9449e-0d5a-479a-b05a-3f333561fb5d.jpg?v=1745261146</g:image_link>
       <g:availability>in_stock</g:availability>
