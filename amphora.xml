@@ -5,12 +5,26 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>15454212358508</g:id>
+      <g:title>Mochila chenoa grande rojo oscuro</g:title>
+      <g:description>Chenoa también viene en formato mochila grande, en nylon rojo oscuro con botón imantado y herrajes pintados en negro. Espacio de sobra con estilo. Ideal para llevar tus esenciales organizados mientras te mueves con comodidad todo el día. Variantes disponibles: Rojo Oscuro / GRANDE.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/mochila-chenoa-grande-rojo-oscuro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042435880044-1-ff0c258a-1165-4a68-9bfc-3926fdb40fba.jpg?v=1793286673</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39990.00 CLP</g:price>
+      <g:sale_price>19990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>MOCHILA</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>15010725036396</g:id>
       <g:title>Cartera tote simona grande negro</g:title>
-      <g:description>Nuestra cartera Simona de dos asas, confeccionada en nylon acolchada, es una de nuestras favoritas. Este modelo de Amphora, de tamaño grande, es ideal para viajes, el gimnasio o esos días en los que necesitas llevar todo en un solo bolso. Sus dos asas predominantes y su strap grueso para llevarla cruzada, ofrecen comodidad y facilitan su movimiento por la ciudad. En color negro con mangos negros, su diseño sport-chic la convierte en la partner perfecta para acompañarte a donde vayas. Variantes disponibles: Negro / GRANDE.</g:description>
+      <g:description>Nuestra cartera Simona de dos asas, confeccionada en nylon acolchada, es una de nuestras favoritas. Este modelo de Amphora, de tamaño grande, es ideal para viajes, el gimnasio o esos días en los que necesitas llevar todo en un solo bolso. Sus dos asas predominantes y su strap grueso para llevarla cruzada, ofrecen comodidad y facilitan su movimiento por la ciudad. En color negro con mangos negros, su diseño sport-chic la convierte en la partner perfecta para acompañarte a donde vayas.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-simona-grande-negro-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036422260001-1-49a283b9-558d-4dc1-a817-565155c12fe6.jpg?v=1770042456</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -1106,7 +1120,7 @@
     <item>
       <g:id>15525002510700</g:id>
       <g:title>Mochila harmonie</g:title>
-      <g:description> Variantes disponibles: Beige / ST, Negro / ST.</g:description>
+      <g:description> Variantes disponibles: Beige / ST.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-harmonie</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423407705-1-f9c65b33-750c-4976-a2a7-c7c97d0fbc47.jpg?v=1793286750</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2951,20 +2965,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15500255920492</g:id>
-      <g:title>Mochila harmonie negro</g:title>
-      <g:description>Harmonie es una mochila de perfil urban sport, en nylon negro con botón imantado, herrajes niquelados y 13 litros de capacidad. Pensada para quienes buscan un equilibrio entre comodidad, espacio y un diseño actual. Variantes disponibles: Negro / ST.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-harmonie-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/3cafb93c19def2d5-web-1600-21c278d6-1209-4a26-af5b-d843978d34c3.jpg?v=1794914703</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>38990.00 CLP</g:price>
-      <g:sale_price>18990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15500255592812</g:id>
       <g:title>Cartera bandolera isela rojo oscuro</g:title>
       <g:description>Isela es una bandolera en PU graneado rojo oscuro, con cierre y herrajes niquelados. Un diseño elegante y versátil para el día a día. Un básico que no puede faltar en tu colección, versátil para cualquier ocasión del día. Variantes disponibles: Rojo Oscuro / PEQUEÑA.</g:description>
@@ -3469,11 +3469,12 @@
     <item>
       <g:id>15497376072044</g:id>
       <g:title>Mochila chenoa grande</g:title>
-      <g:description></g:description>
+      <g:description> Variantes disponibles: Rojo Oscuro / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-chenoa-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042435880044-1-ff0c258a-1165-4a68-9bfc-3926fdb40fba.jpg?v=1793286673</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:price>39990.00 CLP</g:price>
+      <g:sale_price>19990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -5739,20 +5740,6 @@
       <g:sale_price>12990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>CINTURON</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15097724600684</g:id>
-      <g:title>Bota taylor cuero camel</g:title>
-      <g:description>Taylor es una bota en cuero camel, de estilo clásico para uso casual. Un calzado atemporal que se adapta a cualquier look de temporada fría. Perfecto para renovar tu colección de calzado con un diseño que combina con todo. Variantes disponibles: Camel / 37.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/bota-taylor-cuero-camel</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-taylorz35607-1-bd12f53a-b406-4d13-b2e3-9c21e03da794.jpg?v=1776975235</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>129990.00 CLP</g:price>
-      <g:sale_price>77990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BOTA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -16917,10 +16904,10 @@
     <item>
       <g:id>14629153374572</g:id>
       <g:title>Bolso coralina grande beige</g:title>
-      <g:description>El Bolso de Playa Coralina by Amphora, es el complemento perfecto para tus días de sol y arena. Confeccionado en yute, este bolso de tamaño grande, combina estilo y funcionalidad, permitiéndote llevar todo lo que necesitas para un día en la playa. Coralina es un must para este verano. Variantes disponibles: Beige / GRANDE.</g:description>
+      <g:description>El Bolso de Playa Coralina by Amphora, es el complemento perfecto para tus días de sol y arena. Confeccionado en yute, este bolso de tamaño grande, combina estilo y funcionalidad, permitiéndote llevar todo lo que necesitas para un día en la playa. Coralina es un must para este verano.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bolso-de-playa-grande-coralina-beige</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423959605-1-78b994b3-dcb9-451c-939b-9f9c07d35080.jpg?v=1732760786</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>16990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -26593,10 +26580,10 @@
     <item>
       <g:id>14881594474860</g:id>
       <g:title>Cartera bandolera con tapa anisa pequeña negro especial</g:title>
-      <g:description>La bandolera Anisa es la compañera ideal para un estilo moderno y urbano. Su diseño acolchado, correa ajustable y compartimentos internos la hacen tan práctica como sofisticada. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Negro especial / PEQUEÑA.</g:description>
+      <g:description>La bandolera Anisa es la compañera ideal para un estilo moderno y urbano. Su diseño acolchado, correa ajustable y compartimentos internos la hacen tan práctica como sofisticada. Un básico que se convierte en el complemento perfecto para tu estilo personal.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-anisa-pequena-negro-especial</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424086256-1-254aa390-32b8-461d-886c-647652720677.jpg?v=1757427987</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -31448,7 +31435,7 @@
     <item>
       <g:id>15063030563180</g:id>
       <g:title>Mochila nely mediana</g:title>
-      <g:description> Variantes disponibles: Beige / MEDIANA, Negro / MEDIANA, Negro especial / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Beige / MEDIANA, Negro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-nely-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423890205-1-74598c30-2795-4b8c-a378-6e205bc3f135_c4495efd-d48a-4c10-8277-0a4ce808cfb8.jpg?v=1732742649</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -32370,7 +32357,7 @@
     <item>
       <g:id>15063040721260</g:id>
       <g:title>Bolso coralina grande</g:title>
-      <g:description> Variantes disponibles: Beige / GRANDE, Negro / GRANDE.</g:description>
+      <g:description> Variantes disponibles: Negro / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bolso-coralina-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423959605-1-78b994b3-dcb9-451c-939b-9f9c07d35080.jpg?v=1732760786</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -33962,12 +33949,12 @@
     <item>
       <g:id>15064918491500</g:id>
       <g:title>Cartera bandolera con tapa anisa pequeña</g:title>
-      <g:description> Variantes disponibles: Negro especial / PEQUEÑA.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-anisa-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424086202-1-ebca710b-ec4d-4165-8dc4-e7812781bd0f.jpg?v=1755529432</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
-      <g:sale_price>20990.00 CLP</g:sale_price>
+      <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -35368,7 +35355,7 @@
     <item>
       <g:id>15064959975788</g:id>
       <g:title>Cartera tote simona grande</g:title>
-      <g:description> Variantes disponibles: Denim / GRANDE, Verde Oliva / GRANDE, Negro / GRANDE, Rosa Viejo / GRANDE, Blanco Crudo / GRANDE.</g:description>
+      <g:description> Variantes disponibles: Denim / GRANDE, Verde Oliva / GRANDE, Rosa Viejo / GRANDE, Blanco Crudo / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-simona-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036422260020-1-8226b528-56d4-45e2-ab00-99f18fb45c2f.jpg?v=1793738145</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -39255,12 +39242,12 @@
     <item>
       <g:id>15065613173100</g:id>
       <g:title>Billetera simple anira pequeña</g:title>
-      <g:description> Variantes disponibles: Negro / PEQUEÑA, Rojo / PEQUEÑA.</g:description>
+      <g:description> Variantes disponibles: Rojo / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-simple-anira-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-7019552050001-1-52d3a063-3e77-4766-bab2-51f6def279a3.jpg?v=1773065988</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>18990.00 CLP</g:price>
-      <g:sale_price>10990.00 CLP</g:sale_price>
+      <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -44193,7 +44180,7 @@
     <item>
       <g:id>15100885827948</g:id>
       <g:title>Bota taylor cuero</g:title>
-      <g:description> Variantes disponibles: Camel / 37, Negro / 36, Negro / 39.</g:description>
+      <g:description> Variantes disponibles: Negro / 36, Negro / 39.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bota-taylor-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-taylorz35607-1-bd12f53a-b406-4d13-b2e3-9c21e03da794.jpg?v=1776975235</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -44346,12 +44333,11 @@
     <item>
       <g:id>15102085824876</g:id>
       <g:title>Cartera tote porta notebook fabula</g:title>
-      <g:description> Variantes disponibles: Verde Claro / GRANDE.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-porta-notebook-fabula</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042427781405-1-1b42c2f0-4b1d-4f11-a4cb-9a45558fc59b.jpg?v=1776972038</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>46990.00 CLP</g:price>
-      <g:sale_price>27990.00 CLP</g:sale_price>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>27990.00 CLP</g:price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -45418,20 +45404,6 @@
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TARJETERO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15090562695532</g:id>
-      <g:title>Cartera tote porta notebook fabula verde claro</g:title>
-      <g:description>Fabula suma el verde claro a su versión porta notebook, de estilo sport casual en nylon con cierre y herrajes niquelados. Un color intenso con estilo. Perfecta para el día a día, ya sea para la oficina, la universidad o tus salidas de fin de semana. Variantes disponibles: Verde Claro / GRANDE.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-porta-notebook-fabula-verde-claro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042427781436-1-359a27db-a393-46e7-9f00-741e6e5cd6b7.jpg?v=1776801005</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>46990.00 CLP</g:price>
-      <g:sale_price>27990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>CARTERA PORTA NOTEBOOK</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -48453,10 +48425,10 @@
     <item>
       <g:id>15043215720812</g:id>
       <g:title>Billetera simple anira pequeña negro</g:title>
-      <g:description>La billetera Anira de Amphora en color negro, con un mini strap en print zebra, es el toque de estilo que estabas buscando. Confeccionada en PU graneado y con elegantes detalles en gold, destaca por su diseño sofisticado y funcional. Incorpora un compartimiento externo con cierre metálico que brinda mayor seguridad, mientras que en su interior ofrece el espacio ideal para organizar documentos de identidad y esenciales diarios. Gracias a su tamaño mediano, Anira es perfecta para llevar cómodamente en cualquier bolso. Un accesorio versátil que amamos. Variantes disponibles: Negro / PEQUEÑA.</g:description>
+      <g:description>La billetera Anira de Amphora en color negro, con un mini strap en print zebra, es el toque de estilo que estabas buscando. Confeccionada en PU graneado y con elegantes detalles en gold, destaca por su diseño sofisticado y funcional. Incorpora un compartimiento externo con cierre metálico que brinda mayor seguridad, mientras que en su interior ofrece el espacio ideal para organizar documentos de identidad y esenciales diarios. Gracias a su tamaño mediano, Anira es perfecta para llevar cómodamente en cualquier bolso. Un accesorio versátil que amamos.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-simple-anira-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-7019552050001-1-52d3a063-3e77-4766-bab2-51f6def279a3.jpg?v=1773065988</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>18990.00 CLP</g:price>
       <g:sale_price>10990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -76187,20 +76159,6 @@
       <g:description>La mochila Lazare by Amphora, será tu partner ideal. Este accesorio te aportará comodidad y estilo a todo momento. Confeccionada en Papel strap y de tamaño pequeña, es una combinación de estilo, funcionalidad y capacidad para lo esencial. Lazare será tu opción ideal para el día a día o salidas con amigas ¿Qué mejor? Variantes disponibles: Negro especial / GRANDE.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-grande-lazare-negro-texturizado</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363955656-1-11d096d0-dc30-4bb6-9c86-8269f81cf1dd.jpg?v=1732759928</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>21990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9766412288315</g:id>
-      <g:title>Mochila nely mediana negro especial</g:title>
-      <g:description>Somos fans de los acesorios city style! Conoce nuestra mochila Nely, este bolso de Amphora se convertirá en tu fiel compañera. De tamaño mediana y confeccionada en PU graneado, su estilo sport chic combina con cualquier outfit diario. Posee tres bolsillos internos, dos externos y uno trasero. Además, viene con sus mangos regulables para una mayor comodidad. Nelly you are a must! Variantes disponibles: Negro especial / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-mediana-nely-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423890256-1-9a2f5d7b-f193-4f9d-b65a-20e2b46430ce_db39ca98-62b3-4e84-85ae-d7d648d53048.jpg?v=1732740137</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>21990.00 CLP</g:sale_price>
