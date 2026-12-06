@@ -5,6 +5,20 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>15010725036396</g:id>
+      <g:title>Cartera tote simona grande negro</g:title>
+      <g:description>Nuestra cartera Simona de dos asas, confeccionada en nylon acolchada, es una de nuestras favoritas. Este modelo de Amphora, de tamaño grande, es ideal para viajes, el gimnasio o esos días en los que necesitas llevar todo en un solo bolso. Sus dos asas predominantes y su strap grueso para llevarla cruzada, ofrecen comodidad y facilitan su movimiento por la ciudad. En color negro con mangos negros, su diseño sport-chic la convierte en la partner perfecta para acompañarte a donde vayas. Variantes disponibles: Negro / GRANDE.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-simona-grande-negro-1</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036422260001-1-49a283b9-558d-4dc1-a817-565155c12fe6.jpg?v=1770042456</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>42990.00 CLP</g:price>
+      <g:sale_price>20990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>TOTE</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>15035736981868</g:id>
       <g:title>Billetera zenda pequeña negro</g:title>
       <g:description>La billetera Zenda de Amphora es el complemento perfecto para quienes buscan funcionalidad y estilo. Elaborada en PU de color negro, su diseño práctico y elegante permite llevar lo esencial siempre a mano. Zenda tiene un detalle de estrellas perfecto para que sea tu accesorio favorito. Variantes disponibles: Negro / PEQUEÑA.</g:description>
@@ -21,10 +35,10 @@
     <item>
       <g:id>14714786021740</g:id>
       <g:title>Cartera bandolera madrid mediana negro</g:title>
-      <g:description>Keep it simple, keep it stylish. La bandolera Madrid en negro es sinónimo de comodidad y funcionalidad. Con un diseño en ecocuero grano, su tamaño mediano permite llevar lo esencial sin complicaciones. Cuenta con cierre seguro y una correa ajustable para mayor comodidad. El toque casual que se adapta a todos tus planes. Variantes disponibles: Negro / MEDIANA.</g:description>
+      <g:description>Keep it simple, keep it stylish. La bandolera Madrid en negro es sinónimo de comodidad y funcionalidad. Con un diseño en ecocuero grano, su tamaño mediano permite llevar lo esencial sin complicaciones. Cuenta con cierre seguro y una correa ajustable para mayor comodidad. El toque casual que se adapta a todos tus planes.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-mediana-madrid-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364017401-1-258964ca-f33b-43d7-9f4e-ac185ab8d696.jpg?v=1744053928</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -1217,7 +1231,7 @@
     <item>
       <g:id>15525000675692</g:id>
       <g:title>Sueco onyx cuero</g:title>
-      <g:description> Variantes disponibles: Negro / 35, Negro / 36, Negro / 37, Taupe / 36, Taupe / 35.</g:description>
+      <g:description> Variantes disponibles: Negro / 35, Negro / 36, Negro / 37, Taupe / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sueco-onyx-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-onyxz31001-1-fc496fef-0cd5-4294-adac-5bc8da7d3684.jpg?v=1757074630</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1964,20 +1978,6 @@
       <g:sale_price>23990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9718750871867</g:id>
-      <g:title>Cartera bandolera brigit grande negro</g:title>
-      <g:description>Somos fans de los acesorios! Conoce nuestra mochila Brigit, este bolso de Amphora se convertirá en tu fiel compañera. De tamaño grande y confeccionda en Nylon, su estilo sport chic combina con cualquier outfit diario. Posee tres bolsillos internos, cuatro externos y uno trasero para albergar todos tus objetos de forma segura y cómoda. Brigit se convertirá en tu modelo ideal para transportar todo, you are a dream!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-grande-brigit-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363885801-1-1e205b25-0cad-473a-8bcf-ab9aba4ce45f.jpg?v=1732734320</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>24990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3469,12 +3469,11 @@
     <item>
       <g:id>15497376072044</g:id>
       <g:title>Mochila chenoa grande</g:title>
-      <g:description> Variantes disponibles: Rojo Oscuro / GRANDE.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-chenoa-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042435880044-1-ff0c258a-1165-4a68-9bfc-3926fdb40fba.jpg?v=1793286673</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>19990.00 CLP</g:sale_price>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -4515,20 +4514,6 @@
       <g:sale_price>14990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14946192490860</g:id>
-      <g:title>Tarjetero carlota pequeña verde oliva</g:title>
-      <g:description>El tarjetero Carlota en verde oliva comparte la línea de la billetera del mismo nombre, con broche de cierre rápido y herrajes niquelados. Compacto y práctico, es ideal para llevar las tarjetas de uso frecuente sin cargar con la billetera completa. Variantes disponibles: Verde Oliva / PEQUEÑA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/tarjetero-carlota-pequena-verde-oliva</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90355511938-verde-oliva-1.jpg?v=1796503109</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>9990.00 CLP</g:price>
-      <g:sale_price>5990.00 CLP</g:sale_price>
-      <g:brand>Trinus</g:brand>
-      <g:product_type>TARJETERO</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -7003,20 +6988,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15010725036396</g:id>
-      <g:title>Cartera tote simona grande negro</g:title>
-      <g:description>Nuestra cartera Simona de dos asas, confeccionada en nylon acolchada, es una de nuestras favoritas. Este modelo de Amphora, de tamaño grande, es ideal para viajes, el gimnasio o esos días en los que necesitas llevar todo en un solo bolso. Sus dos asas predominantes y su strap grueso para llevarla cruzada, ofrecen comodidad y facilitan su movimiento por la ciudad. En color negro con mangos negros, su diseño sport-chic la convierte en la partner perfecta para acompañarte a donde vayas. Variantes disponibles: Negro / GRANDE.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-simona-grande-negro-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036422260001-1-49a283b9-558d-4dc1-a817-565155c12fe6.jpg?v=1770042456</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>20990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14914653454700</g:id>
       <g:title>Cartera tote porta notebook meyer grande café</g:title>
       <g:description>Meyer es una tote porta notebook grande en PU graneado café, de perfil clásico básico pensada para la oficina, con cierre y herrajes niquelados. La opción perfecta si buscas un diseño versátil que se adapte a tu ritmo de vida diario. Variantes disponibles: Café / GRANDE.</g:description>
@@ -7601,20 +7572,6 @@
       <g:sale_price>21990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15454212358508</g:id>
-      <g:title>Mochila chenoa grande rojo oscuro</g:title>
-      <g:description>Chenoa también viene en formato mochila grande, en nylon rojo oscuro con botón imantado y herrajes pintados en negro. Espacio de sobra con estilo. Ideal para llevar tus esenciales organizados mientras te mueves con comodidad todo el día. Variantes disponibles: Rojo Oscuro / GRANDE.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-chenoa-grande-rojo-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042435880044-1-ff0c258a-1165-4a68-9bfc-3926fdb40fba.jpg?v=1793286673</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>19990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -9298,7 +9255,7 @@
     <item>
       <g:id>15429436735852</g:id>
       <g:title>ONYX SLEEPER</g:title>
-      <g:description>Onyx es un sueco tipo mule en color taupe, con acabado en gamuza sintética y apliques metálicos que le dan un aire moderno y urbano. Su diseño se calza fácilmente y acompaña con estilo tus días más activos, desde un look casual con jeans hasta uno relajado de fin de semana. Comodidad y tendencia en un solo par. Get yours now! Variantes disponibles: Taupe / 36, Taupe / 35.</g:description>
+      <g:description>Onyx es un sueco tipo mule en color taupe, con acabado en gamuza sintética y apliques metálicos que le dan un aire moderno y urbano. Su diseño se calza fácilmente y acompaña con estilo tus días más activos, desde un look casual con jeans hasta uno relajado de fin de semana. Comodidad y tendencia en un solo par. Get yours now! Variantes disponibles: Taupe / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sueco-onyx-taupe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/onyxz31008-1.jpg?v=1795035705</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -17030,7 +16987,7 @@
     <item>
       <g:id>15268096541036</g:id>
       <g:title>Cartera tote melodie mediana</g:title>
-      <g:description> Variantes disponibles: Camel / MEDIANA, Café Oscuro / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Camel / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-melodie-mediana-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036428480007-1-9f43c3ef-1032-4da3-8cb9-97ae14ba3c40.jpg?v=1788197657</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -21209,10 +21166,10 @@
     <item>
       <g:id>15257632014700</g:id>
       <g:title>Cartera tote melodie mediana café oscuro</g:title>
-      <g:description>Melodie suma el café oscuro a su línea de totes medianas, en PU croco con cierre y herrajes en grafito. Un tono profundo con una textura distinta. Un accesorio que suma estilo a cualquier look, desde el día a día hasta las salidas más especiales. Variantes disponibles: Café Oscuro / MEDIANA.</g:description>
+      <g:description>Melodie suma el café oscuro a su línea de totes medianas, en PU croco con cierre y herrajes en grafito. Un tono profundo con una textura distinta. Un accesorio que suma estilo a cualquier look, desde el día a día hasta las salidas más especiales.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-melodie-mediana-cafe-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036428480013-1-9c3449ef-d980-4fe0-b6dc-93e87f07c6e8.jpg?v=1787290165</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>33990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -27777,7 +27734,7 @@
     <item>
       <g:id>15217888723308</g:id>
       <g:title>Monedero con bolsillo frontal catriel pequeña</g:title>
-      <g:description> Variantes disponibles: Fucsia / ST, Negro / PEQUEÑA, Plateado / PEQUEÑA, Rojo / PEQUEÑA, Dorado Claro / PEQUEÑA.</g:description>
+      <g:description> Variantes disponibles: Fucsia / ST, Plateado / PEQUEÑA, Rojo / PEQUEÑA, Dorado Claro / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-con-bolsillo-frontal-catriel-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-70195159242-1-24783b1c-a2c8-4cdb-896e-4403888cecbd.jpg?v=1788195068</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -31631,7 +31588,7 @@
     <item>
       <g:id>15063031742828</g:id>
       <g:title>Cartera bandolera maricel pequeña</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / PEQUEÑA, Negro / PEQUEÑA.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / PEQUEÑA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-maricel-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423893357-1-3e6fda98-a025-4851-afd9-986f865dcb0d.jpg?v=1757427695</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -32748,7 +32705,7 @@
     <item>
       <g:id>15063042883948</g:id>
       <g:title>Cartera bandolera madrid mediana</g:title>
-      <g:description> Variantes disponibles: Negro / MEDIANA, Negro especial / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Negro especial / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-madrid-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364017405-1-033534a2-2586-4580-8917-6ebf50475c71.jpg?v=1741954555</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -35817,10 +35774,10 @@
     <item>
       <g:id>15064980750700</g:id>
       <g:title>Cartera tote eliza grande</g:title>
-      <g:description> Variantes disponibles: Negro / GRANDE.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-eliza-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4043423450005-1-a3eab5db-9bce-4494-b1d1-e517c3f33901.jpg?v=1772455413</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>29990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -39047,12 +39004,11 @@
     <item>
       <g:id>15065608290668</g:id>
       <g:title>Tarjetero carlota pequeña</g:title>
-      <g:description> Variantes disponibles: Verde Oliva / PEQUEÑA.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-carlota-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-90355511901-1-0e19a627-8020-4401-b0f8-043e3cc87f3e.jpg?v=1762963582</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>9990.00 CLP</g:price>
-      <g:sale_price>5990.00 CLP</g:sale_price>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>5990.00 CLP</g:price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -53803,10 +53759,10 @@
     <item>
       <g:id>15035748483436</g:id>
       <g:title>Cartera tote eliza grande negro</g:title>
-      <g:description>Eliza de Amphora es esa cartera ideal para acompañarte todos los días. De tamaño grande y en suaves tonos denim, con el celeste como protagonista, se convierte en una compañera infaltable. Confeccionada en PU liso, ofrece varios compartimentos que permiten organizar todo con facilidad. Además, cuenta con dos asas y un strap para llevarla cómodamente por la ciudad. Eliza será tu aliada perfecta en el día a día. Variantes disponibles: Negro / GRANDE.</g:description>
+      <g:description>Eliza de Amphora es esa cartera ideal para acompañarte todos los días. De tamaño grande y en suaves tonos denim, con el celeste como protagonista, se convierte en una compañera infaltable. Confeccionada en PU liso, ofrece varios compartimentos que permiten organizar todo con facilidad. Además, cuenta con dos asas y un strap para llevarla cómodamente por la ciudad. Eliza será tu aliada perfecta en el día a día.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-eliza-grande-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4043423450001-1-f0afe0bf-fb9a-49ab-80a1-dd185fa077ae.jpg?v=1772456878</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>29990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -68897,10 +68853,10 @@
     <item>
       <g:id>9718905798971</g:id>
       <g:title>Cartera bandolera maricel pequeña negro</g:title>
-      <g:description>Ideal para trasportar esos objetos esenciales. La cartera bandolera Maricel de Amphora esta confeccionada en PU liso y cuenta con todos los atributos para ser tu compañera incondicional. Su tamaño pequeño, es ideal para guardar todos tus objetos de forma compacta. Posee tres bolsillos internos, uno externo y uno en la parte trasera. Maricel es un modelo con un toque casual que no pasa de moda y no puede faltar en tu armario. Variantes disponibles: Negro / PEQUEÑA.</g:description>
+      <g:description>Ideal para trasportar esos objetos esenciales. La cartera bandolera Maricel de Amphora esta confeccionada en PU liso y cuenta con todos los atributos para ser tu compañera incondicional. Su tamaño pequeño, es ideal para guardar todos tus objetos de forma compacta. Posee tres bolsillos internos, uno externo y uno en la parte trasera. Maricel es un modelo con un toque casual que no pasa de moda y no puede faltar en tu armario.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-pequena-maricel-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423893301-1-ed066758-42a1-4275-b789-b8682f94a85c.jpg?v=1732741667</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -69415,10 +69371,10 @@
     <item>
       <g:id>9468428026171</g:id>
       <g:title>Monedero con bolsillo frontal catriel pequeña negro</g:title>
-      <g:description>Añade una dosis extras de coolness con nuestro monedero con doble cierre frontal Catriel de material PU. El accesorio que le da estilo a tu bolso con sus infinitos detalles en tonos silver en sus cierres. Además, viene con el logo Amphora para identificarlo en todos lados. Este monedero is all we need! Variantes disponibles: Negro / PEQUEÑA.</g:description>
+      <g:description>Añade una dosis extras de coolness con nuestro monedero con doble cierre frontal Catriel de material PU. El accesorio que le da estilo a tu bolso con sus infinitos detalles en tonos silver en sus cierres. Además, viene con el logo Amphora para identificarlo en todos lados. Este monedero is all we need!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-con-bolsillo-frontal-catriel-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-70195159201-1-b09211fc-70ff-46f0-8f3f-52d5bcf917e5_356975a2-ca58-4d83-b3fe-598f018bfdc6.jpg?v=1732734725</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>13990.00 CLP</g:price>
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
