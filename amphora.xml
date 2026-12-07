@@ -5,6 +5,48 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>15079266845036</g:id>
+      <g:title>Cartera bandolera melania mediana negro</g:title>
+      <g:description>De esos modelos que te enamoran por lo simple y minimalista de su look. Te presentamos la bandolera Melania de Trinus, ideal para el día a día en los paseos por la ciudad. En color negro, cuenta con múltiples compartimientos internos y externo, incluso laterales, para llevar todo ordenado y siempre a mano. De tamaño mediana, destaca por sus cierres silver que aporta mayor seguridad y su hanging de colores que no pasa desapercibido. Melania es a todo terreno. Variantes disponibles: Negro / MEDIANA.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-melania-mediana-negro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080426360001-negro-1.jpg?v=1796503108</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>36990.00 CLP</g:price>
+      <g:sale_price>32990.00 CLP</g:sale_price>
+      <g:brand>Trinus</g:brand>
+      <g:product_type>BANDOLERA</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>9718956654907</g:id>
+      <g:title>Cartera bandolera con tapa elian mediana negro</g:title>
+      <g:description>Desde un mundo lejano llega Elian, la cartera bandolera con un look sofisticado que se robará miradas. Este modelo de Amphora confeccionada en PU liso, es de tamaño mediano y posee una tapa para mayor seguridad. Cuenta con tres bolsillos internos, uno externo y uno en su parte trasera. Además, cuenta con un botón imantado para su apertura. Si buscabas un bolso que no pasará desapercibido por su elegancia y estilo, Elian es la mejor opción. Variantes disponibles: Negro / MEDIANA.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-mediana-elian-negro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363884801-1-46d0d2ed-2195-4d8d-9139-07c82631e8db.jpg?v=1732743069</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>38990.00 CLP</g:price>
+      <g:sale_price>22990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>BANDOLERA</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14878523097452</g:id>
+      <g:title>Cartera tote porta notebook mabel grande negro especial</g:title>
+      <g:description>Diseñado por Amphora para destacar. Su estructura firme, cierre magnético seguro y cadena metálica lo hacen práctico y encantador. Un accesorio statement que complementa tanto trajes de dos piezas como vestidos largos. Variantes disponibles: Negro especial / GRANDE.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-porta-notebook-mabel-grande-negro-especial</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364077656-1-1e98a466-40a1-4e71-99d7-3756d256a3f0.jpg?v=1757073652</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>48990.00 CLP</g:price>
+      <g:sale_price>43990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>CARTERA PORTA NOTEBOOK</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>15010724643180</g:id>
       <g:title>Cartera tote simona mediana negro</g:title>
       <g:description>La cartera tote Simona de Amphora es el accesorio versátil que toda mujer necesita. Confeccionada en PU de color negro, su amplio interior es perfecto para llevar todo lo que necesitas con un estilo impecable. Simona es la compañera ideal para el trabajo, el shopping o el fin de semana.</g:description>
@@ -1259,7 +1301,7 @@
     <item>
       <g:id>15525000380780</g:id>
       <g:title>Sueco crystal cuero</g:title>
-      <g:description> Variantes disponibles: Negro / 35, Negro / 36, Taupe / 38, Taupe / 36, Taupe / 35.</g:description>
+      <g:description> Variantes disponibles: Negro / 35, Negro / 36, Taupe / 36, Taupe / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sueco-crystal-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-crystalz30901-4-be27eab0-6084-4823-a7bf-e2154a074cc1.jpg?v=1789583353</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1863,20 +1905,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40423893357-1-3e6fda98-a025-4851-afd9-986f865dcb0d.jpg?v=1757427695</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>20990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14689489846636</g:id>
-      <g:title>Cartera bandolera con tapa grecia mediana negro especial</g:title>
-      <g:description>Pretty in #Grecia. Una bandolera con tapa que define tu estilo con elegancia. Confeccionada en nylon, esta cartera negra especial es un must-have para quienes buscan un accesorio sofisticado y stylish. Su diseño atemporal se adapta a cualquier ocasión, desde un evento del trabajo hasta un brunch con amigas. La correa ajustable ofrece versatilidad para llevarla cruzada o al hombro, mientras que el cierre con broche mantiene tus pertenencias seguras. Además, sus múltiples bolsillos (1 exterior y 3 interiores) te permiten organizar tus esenciales con facilidad. Si buscas bandoleras Amphora o un accesorio chic y funcional, #Grecia es una excelente elección. Variantes disponibles: Negro especial / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-mediana-grecia-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424032356-1-404efda6-1738-44e2-8f71-92852a2e7393.jpg?v=1741005505</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
@@ -2709,19 +2737,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15465867968876</g:id>
-      <g:title>Mochila de viaje prisma mediana mix color</g:title>
-      <g:description>Prisma es una mochila travel mediana en mix color, diseñada para acompañarte en cada viaje con espacio de sobra y un diseño que combina con todo. El básico infaltable para tus próximas aventuras. Se convierte en tu compañera ideal para cualquier plan, del trabajo a los viajes cortos. Tiene 19 litros de capacidad y espacio para notebook de hasta 15 pulgadas. Variantes disponibles: Mix Colores / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-de-viaje-prisma-mediana-mix-color</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036435120055-1-6f7ec838-92c8-49bd-bba8-0f015354c39a.jpg?v=1793738173</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>79990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA DE VIAJE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14693765120364</g:id>
       <g:title>Cartera bandolera bruselas mediana burdeo</g:title>
       <g:description>Own the streets, carry the essentials! La bandolera Bruselas en burdeo le da un toque de color a tu estilo. Su diseño en ecocuero graneado, con cierre seguro y bolsillos estratégicos, te permite llevar lo esencial sin perder comodidad. La correa ajustable te da opciones para usarla como más te guste. Lista para elevar tu outfit? Add to cart now! Variantes disponibles: Burdeo / MEDIANA.</g:description>
@@ -3414,7 +3429,7 @@
     <item>
       <g:id>15497377055084</g:id>
       <g:title>Mochila de viaje prisma mediana</g:title>
-      <g:description> Variantes disponibles: Negro / MEDIANA, Mix Colores / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Negro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-de-viaje-prisma-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4036435120001-1-b4400cf0-5a79-4cca-b280-8edfff557fa8.jpg?v=1793718053</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3455,7 +3470,7 @@
     <item>
       <g:id>15497376301420</g:id>
       <g:title>Mochila harmonie mediana</g:title>
-      <g:description> Variantes disponibles: Denim / MEDIANA, Negro / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Denim / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-harmonie-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042435920020-1-c0164cd6-2d7a-44f4-a0d7-609681032afb.jpg?v=1793286670</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4395,7 +4410,7 @@
     <item>
       <g:id>15271717208428</g:id>
       <g:title>Sandalia ami cuero negro</g:title>
-      <g:description>Ami es una sandalia en negro, cómoda y versátil para los días de calor. El calzado que combina con todo, de looks urbanos a paseos de playa. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Variantes disponibles: Negro / 36, Negro / 37, Negro / 38.</g:description>
+      <g:description>Ami es una sandalia en negro, cómoda y versátil para los días de calor. El calzado que combina con todo, de looks urbanos a paseos de playa. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Variantes disponibles: Negro / 36, Negro / 37.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-ami-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-amiz39201-1-92e7004d-35a0-4cc7-b984-13471bf4c98b.jpg?v=1788783403</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -7184,20 +7199,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15454213636460</g:id>
-      <g:title>Mochila harmonie mediana negro</g:title>
-      <g:description>Harmonie suma el negro a su formato mochila mediana, en PU graneado con botón imantado y herrajes niquelados. Un tono casual con estilo. Pensada para quienes buscan un equilibrio entre comodidad, espacio y un diseño actual. Variantes disponibles: Negro / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-harmonie-mediana-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4042435920001-1-1d59d41c-6066-4e95-ae91-cd2d63f68d42.jpg?v=1793286775</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>38990.00 CLP</g:price>
-      <g:sale_price>18990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15454213603692</g:id>
       <g:title>Cartera tote kelly mediana café</g:title>
       <g:description>Kelly es una tote mediana en PU graneado café, con cierre y herrajes dorado claro. Un diseño elegante y versátil para el día a día. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza. Variantes disponibles: Café / MEDIANA.</g:description>
@@ -9618,7 +9619,7 @@
     <item>
       <g:id>15429427069292</g:id>
       <g:title>Sueco crystal cuero café</g:title>
-      <g:description>Comfort meets style. Crystal es un sueco tipo mule en color taupe, de diseño cerrado y con detalles de tachas metálicas que le dan un aire urbano y moderno. Se calza en segundos y acompaña tus días con estilo, desde un look casual con jeans hasta uno más relajado de fin de semana. Un básico con personalidad para tu clóset. Variantes disponibles: Taupe / 38, Taupe / 36, Taupe / 35.</g:description>
+      <g:description>Comfort meets style. Crystal es un sueco tipo mule en color taupe, de diseño cerrado y con detalles de tachas metálicas que le dan un aire urbano y moderno. Se calza en segundos y acompaña tus días con estilo, desde un look casual con jeans hasta uno más relajado de fin de semana. Un básico con personalidad para tu clóset. Variantes disponibles: Taupe / 36, Taupe / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sueco-crystal-taupe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-crystalz30908-1-addb8f6c-77c1-4863-88e5-4cf9bc7a5f44.jpg?v=1792149402</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -10038,7 +10039,7 @@
     <item>
       <g:id>15422703599980</g:id>
       <g:title>Sandalia ami</g:title>
-      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Negro / 38, Plateado / 36, Plateado / 37.</g:description>
+      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Plateado / 36, Plateado / 37.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-ami</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-amiz39201-1-92e7004d-35a0-4cc7-b984-13471bf4c98b.jpg?v=1788783403</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -15476,7 +15477,7 @@
     <item>
       <g:id>15097725321580</g:id>
       <g:title>Bota marcella cuero blanco crudo</g:title>
-      <g:description>Marcella es una bota en cuero blanco crudo, de estilo clásico y uso casual. Un calzado atemporal que se adapta a cualquier look de temporada fría, cómodo para el día completo y elegante para la noche. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: Blanco Crudo / 36, Blanco Crudo / 38.</g:description>
+      <g:description>Marcella es una bota en cuero blanco crudo, de estilo clásico y uso casual. Un calzado atemporal que se adapta a cualquier look de temporada fría, cómodo para el día completo y elegante para la noche. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: Blanco Crudo / 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bota-marcella-cuero-blanco-crudo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-marcellaz18557-1-6665ef2e-766d-4ea8-9fc7-f72bfe6919da.jpg?v=1776975597</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -23893,20 +23894,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>9767978565947</g:id>
-      <g:title>Cartera tote bindi mediana negro especial</g:title>
-      <g:description>La cartera de dos asas Bindi by Amphora. Este modelo posee dos asas predominantes y un mango regulable, perfecto para quienes buscan un complemento elegante que se adapte a su estilo diario. Confeccionado en PU croco, cuenta con un acabado que le otorga un toque moderno y elegante, que no pasa desapercibida en ningún lugar. Con varios compartimientos, Bindi se posiciona como un must para el día o la noche. Variantes disponibles: Negro especial / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-mediana-bindi-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40663872156-1-a4355565-5464-46f8-90b0-6eea514d0301_5539abbf-fd88-4bbb-9a9b-88ccc14856bb.jpg?v=1732743026</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14962691309932</g:id>
       <g:title>Mochila porta notebook trinidad grande verde oliva</g:title>
       <g:description>Trinidad suma el verde oliva a su versión porta notebook, en nylon con 12 litros de capacidad, cierre y herrajes pintados en negro. Un color fresco para tu día a día. Un diseño pensado para quienes están siempre en movimiento y necesitan practicidad sin perder estilo. Variantes disponibles: Verde Oliva / GRANDE.</g:description>
@@ -27288,7 +27275,7 @@
     <item>
       <g:id>15217977360748</g:id>
       <g:title>Cartera bandolera miriam mediana</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / MEDIANA, Negro / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / MEDIANA, Camel / MEDIANA, Negro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-miriam-mediana-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364200257-1-539b1b89-e510-4ff1-bd20-59c5f5ac769a_f7ef6cdb-bb63-43dc-adb8-598e59fca85c.jpg?v=1776446001</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30122,12 +30109,11 @@
     <item>
       <g:id>15062429958508</g:id>
       <g:title>Cartera tote mediana bindi</g:title>
-      <g:description> Variantes disponibles: Negro especial / MEDIANA.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-mediana-bindi</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40663872101-1-9e9c8708-2ac7-4034-8609-c27823e2e04e_7dd26bb3-639e-41ca-a33e-90cabe7f4161.jpg?v=1732731321</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>26990.00 CLP</g:price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -30681,7 +30667,7 @@
     <item>
       <g:id>15062494347628</g:id>
       <g:title>Cartera bandolera valencia mediana</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / MEDIANA, Café / MEDIANA, Negro / MEDIANA, Rojo Oscuro / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / MEDIANA, Negro / MEDIANA, Rojo Oscuro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-valencia-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424025457-1-b9f62cd2-90b6-4cdf-bf38-72f2965a7db2.jpg?v=1741005906</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30793,12 +30779,12 @@
     <item>
       <g:id>15062503784812</g:id>
       <g:title>Cartera bandolera con tapa grecia mediana</g:title>
-      <g:description> Variantes disponibles: Negro especial / MEDIANA, Blanco Crudo / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-grecia-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424032310-1-307f9ac1-c449-4ed4-87f5-5fa8b4c399d0.jpg?v=1790253456</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
-      <g:sale_price>20990.00 CLP</g:sale_price>
+      <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -30946,10 +30932,10 @@
     <item>
       <g:id>15062506701164</g:id>
       <g:title>Cartera bandolera bandolera carina mediana</g:title>
-      <g:description> Variantes disponibles: Burdeo / MEDIANA.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-bandolera-carina-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654057045-burdeo-1.jpg?v=1796502776</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>30990.00 CLP</g:price>
       <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -35928,7 +35914,7 @@
     <item>
       <g:id>15064989794668</g:id>
       <g:title>Cartera bandolera margot mediana</g:title>
-      <g:description> Variantes disponibles: Beige / MEDIANA, Café Oscuro / MEDIANA, Negro / MEDIANA.</g:description>
+      <g:description> Variantes disponibles: Beige / MEDIANA, Negro / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-margot-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4043423960005-1-7f0a9201-66a0-4488-96d5-14d4500bc2d7.jpg?v=1773066287</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -39862,7 +39848,7 @@
     <item>
       <g:id>15065652363628</g:id>
       <g:title>Cinturon olea</g:title>
-      <g:description> Variantes disponibles: Burdeo / S, Burdeo / M, Burdeo / L, Negro / S, Negro / M.</g:description>
+      <g:description> Variantes disponibles: Burdeo / S, Burdeo / M, Burdeo / L, Negro / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-olea</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-oleab40345-1-7ccf8d27-a561-4808-a689-40f6bbe15d4d.jpg?v=1760700313</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -40086,7 +40072,7 @@
     <item>
       <g:id>15065657540972</g:id>
       <g:title>Cinturon clara</g:title>
-      <g:description> Variantes disponibles: Negro / M, Negro / L, Negro / S.</g:description>
+      <g:description> Variantes disponibles: Negro / L, Negro / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-clara</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-clarab47845-1-43c28606-05aa-42bb-9f2a-c2018e5a8a11.jpg?v=1772456937</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -40532,12 +40518,11 @@
     <item>
       <g:id>15066769588588</g:id>
       <g:title>Hanging monedero animalia</g:title>
-      <g:description> Variantes disponibles: Azul / MEDIANA.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/hanging-monedero-animalia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-7032h18621-1-9efaebcd-44c5-4f56-9f8c-2a64aa362a9c_8bc9dc74-8060-4913-805e-e808fba4d194.jpg?v=1732748401</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>12990.00 CLP</g:price>
-      <g:sale_price>6990.00 CLP</g:sale_price>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>6990.00 CLP</g:price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -41368,7 +41353,7 @@
     <item>
       <g:id>15066846167404</g:id>
       <g:title>Bota marcella cuero</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / 36, Blanco Crudo / 38, Beige Oscuro / 36, Beige Oscuro / 37, Beige Oscuro / 38, Beige Oscuro / 39, Beige Oscuro / 40, Negro / 36, Camel / 36, Camel / 37, Camel / 38, Plateado Oscuro / 35, Plateado Oscuro / 36, Plateado Oscuro / 37, Plateado Oscuro / 38, Plateado Oscuro / 39.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / 36, Beige Oscuro / 36, Beige Oscuro / 37, Beige Oscuro / 38, Beige Oscuro / 39, Beige Oscuro / 40, Negro / 36, Camel / 36, Camel / 37, Camel / 38, Plateado Oscuro / 35, Plateado Oscuro / 36, Plateado Oscuro / 37, Plateado Oscuro / 38, Plateado Oscuro / 39.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bota-marcella-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-marcellaz18557-1-6665ef2e-766d-4ea8-9fc7-f72bfe6919da.jpg?v=1776975597</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -45408,10 +45393,10 @@
     <item>
       <g:id>15087155872108</g:id>
       <g:title>Cartera bandolera miriam mediana camel</g:title>
-      <g:description>Miriam suma el camel a su versión bandolera mediana, en PU graneado de perfil clásico básico con botón imantado y herrajes en grafito. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados.</g:description>
+      <g:description>Miriam suma el camel a su versión bandolera mediana, en PU graneado de perfil clásico básico con botón imantado y herrajes en grafito. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados. Variantes disponibles: Camel / MEDIANA.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-miriam-mediana-camel</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364200207-1-313bd54f-2ed8-442e-9309-8cdda4699ffb_c7bbfe42-dc88-4044-a215-bef337c34c50.jpg?v=1776446002</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>26990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -45738,20 +45723,6 @@
       <g:sale_price>10990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15079266845036</g:id>
-      <g:title>Cartera bandolera melania mediana negro</g:title>
-      <g:description>De esos modelos que te enamoran por lo simple y minimalista de su look. Te presentamos la bandolera Melania de Trinus, ideal para el día a día en los paseos por la ciudad. En color negro, cuenta con múltiples compartimientos internos y externo, incluso laterales, para llevar todo ordenado y siempre a mano. De tamaño mediana, destaca por sus cierres silver que aporta mayor seguridad y su hanging de colores que no pasa desapercibido. Melania es a todo terreno. Variantes disponibles: Negro / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-melania-mediana-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080426360001-negro-1.jpg?v=1796503108</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>36990.00 CLP</g:price>
-      <g:sale_price>32990.00 CLP</g:sale_price>
-      <g:brand>Trinus</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -47457,10 +47428,10 @@
     <item>
       <g:id>15043217195372</g:id>
       <g:title>Cartera bandolera margot mediana café oscuro</g:title>
-      <g:description>La cartera Margot en color café oscuro es ideal para la oficina o para esos días en los que quieres verte chic sin esfuerzo. Confeccionada en PU graneado, este modelo de Amphora se destaca por sus detalles en dorado y su strap de cordón, que elevan cualquier look. De tamaño mediano, cuenta con dos asas predominantes, strap adicional y múltiples compartimientos para una organización perfecta. Un must-have para quienes buscan estilo y sofisticación en su día a día. Margot is the bag! Variantes disponibles: Café Oscuro / MEDIANA.</g:description>
+      <g:description>La cartera Margot en color café oscuro es ideal para la oficina o para esos días en los que quieres verte chic sin esfuerzo. Confeccionada en PU graneado, este modelo de Amphora se destaca por sus detalles en dorado y su strap de cordón, que elevan cualquier look. De tamaño mediano, cuenta con dos asas predominantes, strap adicional y múltiples compartimientos para una organización perfecta. Un must-have para quienes buscan estilo y sofisticación en su día a día. Margot is the bag!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-margot-mediana-cafe-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4043423960013-1-1dba8cff-d70e-4455-b320-312576c34ce3.jpg?v=1773066295</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -50747,7 +50718,7 @@
     <item>
       <g:id>15035741340012</g:id>
       <g:title>Cinturón clara negro</g:title>
-      <g:description>El estilo vive en los pequeños detalles. El cinturón Clara de Amphora en tono negro es ese final touch que transforma cualquier look. Su diseño en PU liso con hebilla gold suma elegancia y actitud, convirtiéndolo en un básico elevado que funciona con todo. Atemporal, versátil y siempre on point. Clara, we’re obsessed. Variantes disponibles: Negro / M, Negro / L, Negro / S.</g:description>
+      <g:description>El estilo vive en los pequeños detalles. El cinturón Clara de Amphora en tono negro es ese final touch que transforma cualquier look. Su diseño en PU liso con hebilla gold suma elegancia y actitud, convirtiéndolo en un básico elevado que funciona con todo. Atemporal, versátil y siempre on point. Clara, we’re obsessed. Variantes disponibles: Negro / L, Negro / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-clara-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-clarab47801-1-6b097298-85fb-4720-aec4-92f50eb77860.jpg?v=1772455408</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -53545,20 +53516,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15035749007724</g:id>
-      <g:title>Cartera bandolera julia mediana taupe</g:title>
-      <g:description>¡Julia es puro encanto! Esta bandolera de Amphora en tonos taupe llega con actitud y mucho estilo. Confeccionada en nylon y con sutiles detalles trenzados que marcan tendencia, representa a la perfección el estilo sporty chic. Su diseño práctico y versátil se adapta a tu ritmo, ya sea para una jornada de shopping o una salida nocturna con amigas. Cuenta con cinco bolsillos externos y tres internos, ofreciendo espacio más que suficiente para organizar tus esenciales y más. Además, viene con dos mangos para llevarla en los brazos o su correa que permite usarla cruzada o al hombro, según tu preferencia. Si buscás una bandolera femenina con personalidad, Julia es la elección ideal.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-dos-asas-julia-mediana-taupe</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4006421040008-1-7dbad48f-971c-4d21-a514-0fad46029ef0.jpg?v=1772456910</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>34990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15035748974956</g:id>
       <g:title>Cartera bandolera liliana mediana negro</g:title>
       <g:description>Everyday Bag: nuestra bandolera Liliana de Amphora en tono negro, confeccionada en PU, es la más cool y práctica que podrás tener. Ideal para un estilo urbano y juvenil, cuenta con dos divisiones y dos bolsillos externos con cierres metálicos para organizar todos tus esenciales. Además, su strap con diseño de estrella le da ese toque único y trendy que estabas buscando. Liliana es el bolso compacto perfecto… I choose her! Variantes disponibles: Negro / MEDIANA.</g:description>
@@ -53807,20 +53764,6 @@
       <g:sale_price>6990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MONEDERO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14878523097452</g:id>
-      <g:title>Cartera tote porta notebook mabel grande negro especial</g:title>
-      <g:description>Diseñado por Amphora para destacar. Su estructura firme, cierre magnético seguro y cadena metálica lo hacen práctico y encantador. Un accesorio statement que complementa tanto trajes de dos piezas como vestidos largos. Variantes disponibles: Negro especial / GRANDE.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-porta-notebook-mabel-grande-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364077656-1-1e98a466-40a1-4e71-99d7-3756d256a3f0.jpg?v=1757073652</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>48990.00 CLP</g:price>
-      <g:sale_price>43990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>CARTERA PORTA NOTEBOOK</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -60529,7 +60472,7 @@
     <item>
       <g:id>14914658042220</g:id>
       <g:title>Cinturón olea negro</g:title>
-      <g:description>Olea es un cinturón en PU liso negro, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Perfecto para renovar tu clóset con un accesorio que nunca pasa de moda. Variantes disponibles: Negro / S, Negro / M.</g:description>
+      <g:description>Olea es un cinturón en PU liso negro, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Perfecto para renovar tu clóset con un accesorio que nunca pasa de moda. Variantes disponibles: Negro / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-olea-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-oleab40301-1-b41cc6ec-072b-4c5f-90f6-85d4af1ed7f5.jpg?v=1760701077</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -70460,10 +70403,10 @@
     <item>
       <g:id>14756072817004</g:id>
       <g:title>Cartera bandolera bandolera carina mediana burdeo</g:title>
-      <g:description>Hit the jackpot with #Carina ¿Eres de las que lleva de todo en la cartera? ¡Tenemos la solución! #Carina de Trinus by Amphora es esa bandolera burdeo que te acompaña en cada aventura. Con 5 bolsillos (¡sí, 5! dos exteriores y tres interiores) para que guardes todo lo que necesites, y un diseño sport casual que combina con todo, #Carina te da la libertad de moverte con estilo. Y por si fuera poco, el strap es ajustable y extraíble, y ¡tiene un hanging súper cool para darle un toque único a tu look! Variantes disponibles: Burdeo / MEDIANA.</g:description>
+      <g:description>Hit the jackpot with #Carina ¿Eres de las que lleva de todo en la cartera? ¡Tenemos la solución! #Carina de Trinus by Amphora es esa bandolera burdeo que te acompaña en cada aventura. Con 5 bolsillos (¡sí, 5! dos exteriores y tres interiores) para que guardes todo lo que necesites, y un diseño sport casual que combina con todo, #Carina te da la libertad de moverte con estilo. Y por si fuera poco, el strap es ajustable y extraíble, y ¡tiene un hanging súper cool para darle un toque único a tu look!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-mediana-carina-burdeo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654057045-burdeo-1.jpg?v=1796502776</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>30990.00 CLP</g:price>
       <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Trinus</g:brand>
@@ -70494,20 +70437,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>16990.00 CLP</g:price>
       <g:sale_price>7990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>HANGING</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9468467020091</g:id>
-      <g:title>Hanging monedero animalia azul</g:title>
-      <g:description>Animalia es un colgante hanging con función de monedero, en PU gastado azul con cierre. Ese detalle práctico que suma personalidad a cualquier cartera. Un accesorio práctico que renueva el look de tus carteras favoritas sin esfuerzo. Variantes disponibles: Azul / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/hanging-monedero-animalia-azul</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-7032h18621-1-9efaebcd-44c5-4f56-9f8c-2a64aa362a9c_8bc9dc74-8060-4913-805e-e808fba4d194.jpg?v=1732748401</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>12990.00 CLP</g:price>
-      <g:sale_price>6990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>HANGING</g:product_type>
       <g:condition>new</g:condition>
@@ -73548,20 +73477,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>9718956654907</g:id>
-      <g:title>Cartera bandolera con tapa elian mediana negro</g:title>
-      <g:description>Desde un mundo lejano llega Elian, la cartera bandolera con un look sofisticado que se robará miradas. Este modelo de Amphora confeccionada en PU liso, es de tamaño mediano y posee una tapa para mayor seguridad. Cuenta con tres bolsillos internos, uno externo y uno en su parte trasera. Además, cuenta con un botón imantado para su apertura. Si buscabas un bolso que no pasará desapercibido por su elegancia y estilo, Elian es la mejor opción. Variantes disponibles: Negro / MEDIANA.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-mediana-elian-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363884801-1-46d0d2ed-2195-4d8d-9139-07c82631e8db.jpg?v=1732743069</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>38990.00 CLP</g:price>
-      <g:sale_price>22990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>9478609666363</g:id>
       <g:title>Mochila leroy pequeña negro</g:title>
       <g:description>Stay bold, stay #Leroy. Compacta, stylish y con toda la actitud, esta mochila de ecocuero negro es ese go-to para todos los días. Su diseño casual y estructurado, con detalles en níquel y correas ajustables, son el equilibrio perfecto entre funcional y sofisticado. Con sus múltiples compartimentos (1 externo y 3 internos) #Leroy es una mochila negra con el espacio justo para llevar lo esencial, la definición de effortless. Variantes disponibles: Negro / PEQUEÑA.</g:description>
@@ -73830,10 +73745,10 @@
     <item>
       <g:id>14689491681644</g:id>
       <g:title>Cartera bandolera valencia mediana café</g:title>
-      <g:description>La bandolera #Valencia café es tu nueva compañera para un look clásico pero con mucho estilo. Con su cierre de botón magnético y 3 bolsillos interiores, tendrás todo a mano y súper organizado. Su confección en eco cuero texturizado y correa ajustable te permiten llevarla como y cuando quieras, adaptándose a tu estilo. ¡#Valencia está listísima para acompañarte en cualquier plan, sin perder el toque trendy! Variantes disponibles: Café / MEDIANA.</g:description>
+      <g:description>La bandolera #Valencia café es tu nueva compañera para un look clásico pero con mucho estilo. Con su cierre de botón magnético y 3 bolsillos interiores, tendrás todo a mano y súper organizado. Su confección en eco cuero texturizado y correa ajustable te permiten llevarla como y cuando quieras, adaptándose a tu estilo. ¡#Valencia está listísima para acompañarte en cualquier plan, sin perder el toque trendy!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-mediana-valencia-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424025410-1-2dd69501-da4f-42b9-b96b-e7e07854cebf.jpg?v=1741005598</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -74314,20 +74229,6 @@
       <g:sale_price>26990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9718851371323</g:id>
-      <g:title>Cartera bandolera bugi mediana negro</g:title>
-      <g:description>Como caída del cielo nuestra cartera bandolera Bugi. Confeccionada en Nylon, es de tamaño mediana y cuenta con un estilo para el día a día que marca tendencia. Posee tres bolsillos interiores, uno externo y uno en la parte trasera con cierre. Bugi es esa cartera que no puede faltar esta temporada.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-mediana-bugi-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40363887501-1-a04acb5e-911d-4732-a63a-245bdcdd3eff.jpg?v=1732739584</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>23990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
