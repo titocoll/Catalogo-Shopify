@@ -5,12 +5,26 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>14914654273900</g:id>
+      <g:title>Billetera guinea pequeña rosado claro</g:title>
+      <g:description>Delicate &amp;amp; stylish! La billetera pequeña Guinea en rosado claro es un must-have para quienes buscan practicidad con un toque femenino. Su diseño en ecocuero liso con herrajes en niquelado y su broche la hacen perfecta para llevar lo esencial. Subtle elegance! Variantes disponibles: Rosado Claro / Unica.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-guinea-rosado-claro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355483652-rosado-claro-1.jpg?v=1796834569</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
+      <g:sale_price>12990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>BILLETERA</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>15035742257516</g:id>
       <g:title>Cartera tote margot grande beige</g:title>
-      <g:description>La cartera tote Margot de Amphora es el accesorio versátil que toda mujer necesita. Confeccionada en PU de color beige, su amplio interior es perfecto para llevar todo lo que necesitas con un estilo impecable. Margot es la compañera ideal para el trabajo, el shopping o el fin de semana. Variantes disponibles: Beige / Unica.</g:description>
+      <g:description>La cartera tote Margot de Amphora es el accesorio versátil que toda mujer necesita. Confeccionada en PU de color beige, su amplio interior es perfecto para llevar todo lo que necesitas con un estilo impecable. Margot es la compañera ideal para el trabajo, el shopping o el fin de semana.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-margot-grande-beige</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423970005-beige-1.jpg?v=1796835900</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TOTE</g:product_type>
@@ -479,20 +493,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>9767981678907</g:id>
-      <g:title>Cartera tote vermel grande blanco crudo</g:title>
-      <g:description>Una cartera 100% atemporal. Conoce a nuestro bolso dos asas Vermel de Amphora, la cartera que se llevará todas las miradas con su look city casual. Confeccionado en PU graneado, cuenta con un tamaño grande ideal, con tres bolsillos internos y uno externo con cierre. Un modelo clásico con toque chic que se adapta a todo momento. Este bolso rompe temporadas y no puedes dejar de tenerlo. Vermel you are the perfect match! Variantes disponibles: Blanco Crudo / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-grande-vermel-blanco-crudo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40433903357-blanco-crudo-1.jpg?v=1796835637</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>46990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>9785684295995</g:id>
       <g:title>Mochila porta notebook keanu grande gris oscuro</g:title>
       <g:description>Mochila Porta Notebook keanu gris oscuro Variantes disponibles: Gris Oscuro / GRANDE.</g:description>
@@ -714,10 +714,10 @@
     <item>
       <g:id>9719011017019</g:id>
       <g:title>Mochila oriana grande negro especial</g:title>
-      <g:description>La mochila Oriana se transformará en tu mejor compañera. Este modelo de Amphora confeccionada en Pu mix, es ideal para acompañarte en tus clases. Confeccionada en un mix de PU, es cómoda, versátil y ligera. De tamaño grande, cuenta con el espacio suficiente para albergar todos tus objetos, ya que posee tres bolsillos interiores, cuatro exteriores y uno en su parte trasera. Viene con sus mangos regulables para mayor comodidad. Oriana es lo más cool. Variantes disponibles: Negro especial / Unica.</g:description>
+      <g:description>La mochila Oriana se transformará en tu mejor compañera. Este modelo de Amphora confeccionada en Pu mix, es ideal para acompañarte en tus clases. Confeccionada en un mix de PU, es cómoda, versátil y ligera. De tamaño grande, cuenta con el espacio suficiente para albergar todos tus objetos, ya que posee tres bolsillos interiores, cuatro exteriores y uno en su parte trasera. Viene con sus mangos regulables para mayor comodidad. Oriana es lo más cool.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-grande-oriana-negro-especial</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423898056-negro-especial-1.jpg?v=1796854608</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>46990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -1248,20 +1248,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423960044-rojo-oscuro-1.jpg?v=1796834427</g:image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14629036786028</g:id>
-      <g:title>Cartera bandolera poxy mediana blanco crudo</g:title>
-      <g:description>La bandolera Poxy es la cartera más práctica que podrás tener. Un complemento de Amphora perfecto hecha en Pu graneado de tamaño pequeña viene con correa ajustable estilo ethnic chic. Tiene tres bolsillos exteriores con cierre y tres bolsillos interiores para organizar todas tus cosas. Su herraje metálico contrasta con su textura que le entrega un toque de diseño urbano insuperable. Será tu mejor aliada para completar tu outfit más casual y salir a recorrer la ciudad. Variantes disponibles: Blanco Crudo / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-mediana-poxy-blanco-crudo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423808057-blanco-crudo-1.jpg?v=1796835259</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>29990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
@@ -23586,10 +23572,10 @@
     <item>
       <g:id>9767976206651</g:id>
       <g:title>Mochila con tapa samira mediana negro</g:title>
-      <g:description>La mochila Samira es el modelo de Pu graneado más cool y práctica que podrás tener. Este modelo de Amphora es un complemento perfecto para tus días de clases o reuniones con su espacio incluido para portar tus básicos. De tamaño mediana y con tapa, te sorprenderá con todos sus detalles. Cuenta con tres bolsillos interiores, uno exterior y uno en la parte trasera para organizar todos tus essentials. Además, posee sus correas ajustables para adaptarla a tu máxima comodidad y un botón imantado para su apertura. Go Samira! Variantes disponibles: Negro / Unica.</g:description>
+      <g:description>La mochila Samira es el modelo de Pu graneado más cool y práctica que podrás tener. Este modelo de Amphora es un complemento perfecto para tus días de clases o reuniones con su espacio incluido para portar tus básicos. De tamaño mediana y con tapa, te sorprenderá con todos sus detalles. Cuenta con tres bolsillos interiores, uno exterior y uno en la parte trasera para organizar todos tus essentials. Además, posee sus correas ajustables para adaptarla a tu máxima comodidad y un botón imantado para su apertura. Go Samira!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-con-tapa-mediana-samira-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423890901-negro-1.jpg?v=1796835325</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>29990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -27663,20 +27649,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14914654273900</g:id>
-      <g:title>Billetera guinea pequeña rosado claro</g:title>
-      <g:description>Delicate &amp;amp; stylish! La billetera pequeña Guinea en rosado claro es un must-have para quienes buscan practicidad con un toque femenino. Su diseño en ecocuero liso con herrajes en niquelado y su broche la hacen perfecta para llevar lo esencial. Subtle elegance! Variantes disponibles: Rosado Claro / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-guinea-rosado-claro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355483652-rosado-claro-1.jpg?v=1796834569</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:sale_price>12990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14732718768492</g:id>
       <g:title>Mochila galit mediana verde oliva</g:title>
       <g:description>Adventure ready! La mochila Galit en verde olivo es sinónimo de versatilidad. Su diseño en nylon liviano y resistente la convierte en el complemento perfecto para tu día a día. Con 32 cm de alto y 28 cm de ancho, ofrece el espacio ideal sin ser voluminosa. Sus correas ajustables y su cierre seguro la hacen cómoda y funcional. Perfect for everyday adventures! Variantes disponibles: Verde Oliva / Unica.</g:description>
@@ -29527,10 +29499,10 @@
     <item>
       <g:id>15062424355180</g:id>
       <g:title>Cartera bandolera mediana poxy</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-mediana-poxy</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423808057-blanco-crudo-1.jpg?v=1796835259</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>29990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -30849,7 +30821,7 @@
     <item>
       <g:id>15063030989164</g:id>
       <g:title>Mochila con tapa samira mediana</g:title>
-      <g:description> Variantes disponibles: Beige Oscuro / Unica, Negro / Unica.</g:description>
+      <g:description> Variantes disponibles: Beige Oscuro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-con-tapa-samira-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423890906-beige-oscuro-1.jpg?v=1796835164</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -31087,7 +31059,7 @@
     <item>
       <g:id>15063034397036</g:id>
       <g:title>Mochila oriana grande</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica, Negro especial / Unica.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-oriana-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423898057-blanco-crudo-1.jpg?v=1796835168</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -31255,10 +31227,10 @@
     <item>
       <g:id>15063036461420</g:id>
       <g:title>Cartera tote vermel grande</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-vermel-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40433903357-blanco-crudo-1.jpg?v=1796835637</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>46990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -32036,10 +32008,10 @@
     <item>
       <g:id>15063042687340</g:id>
       <g:title>Cartera bandolera italia pequeña</g:title>
-      <g:description> Variantes disponibles: Beige Oscuro / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-italia-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364016306-beige-oscuro-1.jpg?v=1796836138</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>26990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -33772,7 +33744,7 @@
     <item>
       <g:id>15064948015468</g:id>
       <g:title>Cartera bandolera voyage pequeña</g:title>
-      <g:description> Variantes disponibles: Blanco / Unica, Camel / Unica, Negro / Unica.</g:description>
+      <g:description> Variantes disponibles: Camel / Unica, Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-voyage-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106002-blanco-1.jpg?v=1796834621</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -35249,7 +35221,7 @@
     <item>
       <g:id>15064989860204</g:id>
       <g:title>Cartera tote margot grande</g:title>
-      <g:description> Variantes disponibles: Beige / Unica, Negro / Unica, Rojo Oscuro / Unica.</g:description>
+      <g:description> Variantes disponibles: Negro / Unica, Rojo Oscuro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-margot-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423970005-beige-1.jpg?v=1796835900</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -38812,10 +38784,10 @@
     <item>
       <g:id>15065630310764</g:id>
       <g:title>Tarjetero con monedero fabula</g:title>
-      <g:description></g:description>
+      <g:description> Variantes disponibles: Verde Claro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-con-monedero-fabula</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-7019552980005-1-96f71670-61bf-4153-946b-a57978bc5280.jpg?v=1776801028</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>14990.00 CLP</g:price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
@@ -39051,7 +39023,7 @@
     <item>
       <g:id>15065652363628</g:id>
       <g:title>Cinturon olea</g:title>
-      <g:description> Variantes disponibles: Burdeo / S, Burdeo / M, Burdeo / L, Negro / S, Negro / M.</g:description>
+      <g:description> Variantes disponibles: Burdeo / S, Burdeo / M, Burdeo / L, Negro / M.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-olea</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/oleab40345-burdeo-1.jpg?v=1796834693</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -44226,10 +44198,10 @@
     <item>
       <g:id>15043211788652</g:id>
       <g:title>Tarjetero con monedero fabula verde claro</g:title>
-      <g:description>Fabula suma el verde claro a su versión con función de monedero, en nylon de perfil clásico básico con cierre y herrajes niquelados. Un tono fresco con doble función. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual.</g:description>
+      <g:description>Fabula suma el verde claro a su versión con función de monedero, en nylon de perfil clásico básico con cierre y herrajes niquelados. Un tono fresco con doble función. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Variantes disponibles: Verde Claro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-con-monedero-fabula-verde-claro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7019552980036-verde-claro-1.jpg?v=1796835429</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>14990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TARJETERO</g:product_type>
@@ -57093,10 +57065,10 @@
     <item>
       <g:id>14914663874924</g:id>
       <g:title>Cartera bandolera voyage pequeña blanco</g:title>
-      <g:description>Voyage suma el blanco a su formato bandolera pequeña, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un tono cálido. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza. Variantes disponibles: Blanco / Unica.</g:description>
+      <g:description>Voyage suma el blanco a su formato bandolera pequeña, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un tono cálido. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-voyage-pequena-blanco</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106002-blanco-1.jpg?v=1796834621</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -58771,7 +58743,7 @@
     <item>
       <g:id>14914658042220</g:id>
       <g:title>Cinturón olea negro</g:title>
-      <g:description>Olea es un cinturón en PU liso negro, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Perfecto para renovar tu clóset con un accesorio que nunca pasa de moda. Variantes disponibles: Negro / S, Negro / M.</g:description>
+      <g:description>Olea es un cinturón en PU liso negro, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Perfecto para renovar tu clóset con un accesorio que nunca pasa de moda. Variantes disponibles: Negro / M.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-olea-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/oleab40301-negro-1.jpg?v=1796835586</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -64029,20 +64001,6 @@
       <g:sale_price>6990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>LONGSTRAP</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14881589952876</g:id>
-      <g:title>Cartera tote georgia grande beige</g:title>
-      <g:description>Con un look moderno, compacto y ultra funcional, este bolso es el regalo ideal para quienes aman lo práctico y con onda. Su correa ajustable permite llevarlo al hombro o cruzado, mientras que sus bolsillos frontales facilitan el acceso a lo esencial. Un must-have de temporada Amphora.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-georgia-grande-beige</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364080305-beige-1.jpg?v=1796834809</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>52990.00 CLP</g:price>
-      <g:sale_price>33990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -69938,10 +69896,10 @@
     <item>
       <g:id>14699690033516</g:id>
       <g:title>Cartera bandolera italia pequeña beige oscuro</g:title>
-      <g:description>Timeless essentials for everyday style. La bandolera Italia en beige oscuro es la fusión de simplicidad y estilo en un solo accesorio. Fabricada en ecocuero texturizado, con una tapa de cierre imantado, mantiene tus pertenencias seguras mientras te acompaña en cada movimiento. Su correa ajustable la hace ideal para llevar al hombro o cruzada según tu mood. Un toque effortless chic para cualquier día de la semana. Variantes disponibles: Beige Oscuro / Unica.</g:description>
+      <g:description>Timeless essentials for everyday style. La bandolera Italia en beige oscuro es la fusión de simplicidad y estilo en un solo accesorio. Fabricada en ecocuero texturizado, con una tapa de cierre imantado, mantiene tus pertenencias seguras mientras te acompaña en cada movimiento. Su correa ajustable la hace ideal para llevar al hombro o cruzada según tu mood. Un toque effortless chic para cualquier día de la semana.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-pequena-italia-beige-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364016306-beige-oscuro-1.jpg?v=1796836138</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>26990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -71818,10 +71776,10 @@
     <item>
       <g:id>14689491124588</g:id>
       <g:title>Cartera bandolera con tapa cecilia pequeña negro</g:title>
-      <g:description>Small bag, big impact. La bandolera Cecilia en negro es la elección ideal para quienes buscan un accesorio sofisticado y versátil. Su diseño en ecocuero, con tapa y cierre con botón imantado, le da un toque elegante, mientras que su tamaño compacto la hace perfecta para llevar lo esencial. Su correa ajustable permite adaptarla a cualquier estilo. #Cecilia ¡Llévala y redefine tu look! Variantes disponibles: Unica.</g:description>
+      <g:description>Small bag, big impact. La bandolera Cecilia en negro es la elección ideal para quienes buscan un accesorio sofisticado y versátil. Su diseño en ecocuero, con tapa y cierre con botón imantado, le da un toque elegante, mientras que su tamaño compacto la hace perfecta para llevar lo esencial. Su correa ajustable permite adaptarla a cualquier estilo. #Cecilia ¡Llévala y redefine tu look!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-pequena-cecilia-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40434033201-negro-1.jpg?v=1796835773</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -72765,10 +72723,10 @@
     <item>
       <g:id>14680439619948</g:id>
       <g:title>Cartera bandolera croacia pequeña taupe</g:title>
-      <g:description>La bandolera #Croacia combina un diseño clean y casual con detalles modernos. Fabricada en cuerina con un elegante acabado metalizado, esta cartera taupe es el match perfecto para un look effortless. Cuenta con 1 bolsillo exterior y 3 interiores para mantenerlo todo en orden sin perder estilo. Versátil y cómoda, #Croacia es esa bandolera by Amphora que no puede faltar en tu colección. Variantes disponibles: Unica.</g:description>
+      <g:description>La bandolera #Croacia combina un diseño clean y casual con detalles modernos. Fabricada en cuerina con un elegante acabado metalizado, esta cartera taupe es el match perfecto para un look effortless. Cuenta con 1 bolsillo exterior y 3 interiores para mantenerlo todo en orden sin perder estilo. Versátil y cómoda, #Croacia es esa bandolera by Amphora que no puede faltar en tu colección.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-pequena-croacia-taupe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664036408-taupe-1.jpg?v=1796834615</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
