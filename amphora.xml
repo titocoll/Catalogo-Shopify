@@ -5,6 +5,20 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>15014700810604</g:id>
+      <g:title>Cartera tote shopping patricia grande animal print</g:title>
+      <g:description>Partner in crime. Les presentamos a Patricia, el bolso de Amphora que combina con todo. Confeccionada en nylon en estampado animal print, , su estilo sport-chic la hace perfecta para cualquier momento del día. De tamaño grande, cuenta con tres bolsillos internos, uno externo y uno trasero, manteniendo tus esenciales organizados. Además, posee sus asas predominants y un strap ajustable para una mayor comodidad. Además, posee su cadena gold a un costado que le aporta un toque chic y moderno. Patricia es ideal… get it now! Variantes disponibles: Unica.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-shopping-patricia-grande-negro-especial</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042423110056-negro-especial-1.jpg?v=1796836155</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>42990.00 CLP</g:price>
+      <g:sale_price>40990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>TOTE</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>14914654273900</g:id>
       <g:title>Billetera guinea pequeña rosado claro</g:title>
       <g:description>Delicate &amp;amp; stylish! La billetera pequeña Guinea en rosado claro es un must-have para quienes buscan practicidad con un toque femenino. Su diseño en ecocuero liso con herrajes en niquelado y su broche la hacen perfecta para llevar lo esencial. Subtle elegance! Variantes disponibles: Rosado Claro / Unica.</g:description>
@@ -1519,10 +1533,10 @@
     <item>
       <g:id>15090560598380</g:id>
       <g:title>Mochila fabula verde claro</g:title>
-      <g:description>Fabula es una mochila de estilo sport casual, en nylon verde claro con cierre, herrajes niquelados, ideal para llevar al hombro. Un diseño pensado para quienes están siempre en movimiento y necesitan practicidad sin perder estilo. Variantes disponibles: Verde Claro / ST.</g:description>
+      <g:description>Fabula es una mochila de estilo sport casual, en nylon verde claro con cierre, herrajes niquelados, ideal para llevar al hombro. Un diseño pensado para quienes están siempre en movimiento y necesitan practicidad sin perder estilo.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-fabula-verde-claro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042427800036-verde-claro-1.jpg?v=1796835695</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -1615,10 +1629,10 @@
     <item>
       <g:id>14878522868076</g:id>
       <g:title>Cartera bandolera porta celular beatriz pequeña blanco crudo</g:title>
-      <g:description>Diseñada para acompañarte a todas partes. Beatriz es ese accesorio que mezcla funcionalidad y un diseño moderno para llevar tu celular con estilo. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Variantes disponibles: Blanco Crudo / Unica.</g:description>
+      <g:description>Diseñada para acompañarte a todas partes. Beatriz es ese accesorio que mezcla funcionalidad y un diseño moderno para llevar tu celular con estilo. Ideal para quienes buscan un diseño versátil que combine con cualquier look.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-porta-celular-beatriz-pequena-blanco-crudo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364093957-blanco-crudo-1.jpg?v=1796834740</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>24990.00 CLP</g:price>
       <g:sale_price>15990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -1873,7 +1887,7 @@
     <item>
       <g:id>15525000675692</g:id>
       <g:title>Sueco onyx cuero</g:title>
-      <g:description> Variantes disponibles: Negro / 35, Negro / 36, Negro / 37, Taupe / 35.</g:description>
+      <g:description> Variantes disponibles: Negro / 35, Negro / 36, Taupe / 35.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sueco-onyx-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/onyxz31001-negro-1.jpg?v=1796834938</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -6211,20 +6225,6 @@
       <g:sale_price>41990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>ZAPATO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15035744059756</g:id>
-      <g:title>Cinturón sofia rojo</g:title>
-      <g:description>Un toque cowboy chic reinventado. El cinturón Sofía de Amphora en rojo, mezcla vibra boho con actitud moderna gracias a su diseño lleno de detalles en plateado. Es ese acento justo que eleva cualquier look sin esfuerzo. Confeccionado en PU liso, suma carácter y es perfecto para complementar, por ejemplo, un outfit monocromático. Versátil, con personalidad y mucho estilo. Sofía es un must total. Variantes disponibles: Rojo / S.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cinturon-sofia-rojo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/sofiab48240-rojo-1.jpg?v=1796993929</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>18990.00 CLP</g:price>
-      <g:sale_price>10990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>CINTURON</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -15581,7 +15581,7 @@
     <item>
       <g:id>14879319556460</g:id>
       <g:title>Sueco onyx cuero negro</g:title>
-      <g:description>Mule Amphora Onyx con acabado en gamuza sintética y apliques metálicos, un diseño moderno y urbano. Un básico que se convierte en el complemento perfecto para tu estilo personal. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Variantes disponibles: Negro / 35, Negro / 36, Negro / 37.</g:description>
+      <g:description>Mule Amphora Onyx con acabado en gamuza sintética y apliques metálicos, un diseño moderno y urbano. Un básico que se convierte en el complemento perfecto para tu estilo personal. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Variantes disponibles: Negro / 35, Negro / 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-onyx-cuero-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/onyxz31001-negro-1.jpg?v=1796834938</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -25729,10 +25729,10 @@
     <item>
       <g:id>14881590444396</g:id>
       <g:title>Cartera bandolera jazmin grande rojo oscuro</g:title>
-      <g:description>Jazmin suma el rojo oscuro a su versión bandolera grande, de estilo sport casual en PU graneado con cierre y herrajes pintados en negro. Un básico que no puede faltar en tu colección, versátil para cualquier ocasión del día. Variantes disponibles: Rojo Oscuro / Unica.</g:description>
+      <g:description>Jazmin suma el rojo oscuro a su versión bandolera grande, de estilo sport casual en PU graneado con cierre y herrajes pintados en negro. Un básico que no puede faltar en tu colección, versátil para cualquier ocasión del día.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-jazmin-grande-rojo-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423888344-rojo-oscuro-1.jpg?v=1796836103</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>23990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -26109,20 +26109,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>46990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15014700810604</g:id>
-      <g:title>Cartera tote shopping patricia grande animal print</g:title>
-      <g:description>Partner in crime. Les presentamos a Patricia, el bolso de Amphora que combina con todo. Confeccionada en nylon en estampado animal print, , su estilo sport-chic la hace perfecta para cualquier momento del día. De tamaño grande, cuenta con tres bolsillos internos, uno externo y uno trasero, manteniendo tus esenciales organizados. Además, posee sus asas predominants y un strap ajustable para una mayor comodidad. Además, posee su cadena gold a un costado que le aporta un toque chic y moderno. Patricia es ideal… get it now! Variantes disponibles: Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-shopping-patricia-grande-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042423110056-negro-especial-1.jpg?v=1796836155</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>40990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TOTE</g:product_type>
       <g:condition>new</g:condition>
@@ -26541,7 +26527,7 @@
     <item>
       <g:id>15217988764012</g:id>
       <g:title>Zapato isabel cuero</g:title>
-      <g:description> Variantes disponibles: Camel / 37, Camel / 36, Camel / 39.</g:description>
+      <g:description> Variantes disponibles: Camel / 37, Camel / 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/zapato-isabel-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/a978c30b-3708-44e3-bf97-714cb6202829-p-isabelz26101-1-2407344a-12be-4b31-baec-0d238f932b82.jpg?v=1784667170</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -26583,7 +26569,7 @@
     <item>
       <g:id>15217987813740</g:id>
       <g:title>Banano ait</g:title>
-      <g:description> Variantes disponibles: Negro / ST, Burdeo / ST.</g:description>
+      <g:description> Variantes disponibles: Burdeo / ST.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/banano-ait</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/ait3701701-negro-1.jpg?v=1796503112</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -27593,20 +27579,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14881581597036</g:id>
-      <g:title>Cartera tote teri mediana rosa viejo</g:title>
-      <g:description>Diseñada para mujeres activas, la Teri Dos Asas es ideal para quienes buscan comodidad sin perder elegancia. Su color negro versátil y asas largas facilitan el uso en el hombro, con espacio suficiente para esenciales y más. Variantes disponibles: Rosa Viejo / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-teri-mediana-rosa-viejo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424086758-rosa-viejo-1.jpg?v=1796834364</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>46990.00 CLP</g:price>
-      <g:sale_price>27990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14914651193708</g:id>
       <g:title>Bolso playa giuliana mediana negro</g:title>
       <g:description>El bolso de playa Giuliana mediano ofrece el equilibrio ideal entre estilo y comodidad. Con diseño en rayas y asas en contraste, es perfecto para llevar lo esencial a la playa con un toque chic. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Variantes disponibles: Negro / Unica.</g:description>
@@ -28050,7 +28022,7 @@
     <item>
       <g:id>15193841664364</g:id>
       <g:title>Zapato isabel cuero camel</g:title>
-      <g:description>Isabel es un zapato en PU con acabado de cuero brillante camel, de perfil clásico básico. Un básico elegante que combina con todo, ideal para looks de oficina o formales. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: Camel / 37, Camel / 36, Camel / 39.</g:description>
+      <g:description>Isabel es un zapato en PU con acabado de cuero brillante camel, de perfil clásico básico. Un básico elegante que combina con todo, ideal para looks de oficina o formales. Cómodo para el uso diario y fácil de combinar con looks casuales o más formales. Variantes disponibles: Camel / 37, Camel / 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/zapato-isabel-cuero-camel</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/isabelz26107-camel-1_e8049356-8346-4700-98eb-1b8af42d8e3c.jpg?v=1796835640</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -28768,10 +28740,10 @@
     <item>
       <g:id>15193771311468</g:id>
       <g:title>Banano ait negro</g:title>
-      <g:description>Ait en negro es un banano de estilo urbano sport, confeccionado en nylon con forro de poliéster. Su cierre superior y los bolsillos —tres interiores y dos exteriores— permiten llevar lo esencial con las manos libres, ideal para el día a día activo. Variantes disponibles: Negro / ST.</g:description>
+      <g:description>Ait en negro es un banano de estilo urbano sport, confeccionado en nylon con forro de poliéster. Su cierre superior y los bolsillos —tres interiores y dos exteriores— permiten llevar lo esencial con las manos libres, ideal para el día a día activo.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/banano-ait-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/ait3701701-negro-1.jpg?v=1796503112</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>29990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Trinus</g:brand>
@@ -30335,7 +30307,7 @@
     <item>
       <g:id>15062504997228</g:id>
       <g:title>Mochila suiza mediana</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica, Plateado Oscuro / Unica.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-suiza-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40434034957-blanco-crudo-1.jpg?v=1796834935</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30709,7 +30681,7 @@
     <item>
       <g:id>15063030169964</g:id>
       <g:title>Cartera bandolera jazmin grande</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica, Rojo Oscuro / Unica.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-jazmin-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423888357-blanco-crudo-1.jpg?v=1796835144</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -33275,7 +33247,7 @@
     <item>
       <g:id>15064922161516</g:id>
       <g:title>Cartera tote teri mediana</g:title>
-      <g:description> Variantes disponibles: Rosa Viejo / Unica, Verde Oliva / Unica.</g:description>
+      <g:description> Variantes disponibles: Verde Oliva / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-teri-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40424086701-1-0938431f-f58a-40f0-9c0e-ce885a5c1f16.jpg?v=1757427226</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -33593,7 +33565,7 @@
     <item>
       <g:id>15064946508140</g:id>
       <g:title>Cartera bandolera porta celular beatriz pequeña</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica, Rojo / Unica.</g:description>
+      <g:description> Variantes disponibles: Rojo / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-porta-celular-beatriz-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364093957-blanco-crudo-1.jpg?v=1796834740</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -33744,7 +33716,7 @@
     <item>
       <g:id>15064948015468</g:id>
       <g:title>Cartera bandolera voyage pequeña</g:title>
-      <g:description> Variantes disponibles: Camel / Unica, Negro / Unica.</g:description>
+      <g:description> Variantes disponibles: Blanco / Unica, Camel / Unica, Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-voyage-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106002-blanco-1.jpg?v=1796834621</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -36020,10 +35992,10 @@
     <item>
       <g:id>15065137971564</g:id>
       <g:title>Cosmetiquero étoiles cuero</g:title>
-      <g:description> Variantes disponibles: Mix Colores / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cosmetiquero-etoiles-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80195446855-mix-color-1_5b61a667-d7e9-43f9-adbf-54f980c10535.jpg?v=1796834566</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>40990.00 CLP</g:price>
       <g:sale_price>28990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -42681,7 +42653,7 @@
     <item>
       <g:id>15089763746156</g:id>
       <g:title>Cinturon sofia</g:title>
-      <g:description> Variantes disponibles: Negro / L, Negro / M, Negro / S, Rojo / S.</g:description>
+      <g:description> Variantes disponibles: Negro / L, Negro / M, Negro / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-sofia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/sofiab48201-negro-1.jpg?v=1796835341</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -43190,7 +43162,7 @@
     <item>
       <g:id>15102087659884</g:id>
       <g:title>Mochila fabula</g:title>
-      <g:description> Variantes disponibles: Beige / ST, Verde Claro / ST.</g:description>
+      <g:description> Variantes disponibles: Beige / ST.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-fabula</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042427800005-beige-1.jpg?v=1796835550</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -57065,10 +57037,10 @@
     <item>
       <g:id>14914663874924</g:id>
       <g:title>Cartera bandolera voyage pequeña blanco</g:title>
-      <g:description>Voyage suma el blanco a su formato bandolera pequeña, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un tono cálido. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza.</g:description>
+      <g:description>Voyage suma el blanco a su formato bandolera pequeña, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un tono cálido. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza. Variantes disponibles: Blanco / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-voyage-pequena-blanco</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106002-blanco-1.jpg?v=1796834621</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -57171,20 +57143,6 @@
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TARJETERO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14914652111212</g:id>
-      <g:title>Mochila voyage mediana camel</g:title>
-      <g:description>Voyage suma el camel a su formato mochila mediana, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un color fresco. Un diseño pensado para quienes están siempre en movimiento y necesitan practicidad sin perder estilo.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-voyage-mediana-camel</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106107-camel-1.jpg?v=1796835286</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>49990.00 CLP</g:price>
-      <g:sale_price>34990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -73097,20 +73055,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14689480933740</g:id>
-      <g:title>Mochila suiza mediana plateado oscuro</g:title>
-      <g:description>Everyday freedom. La mochila Suiza en plateado oscuro suma estilo sin esfuerzo. Hecha en ecocuero liso, con cierre seguro y correas ajustables, te permite llevar lo que necesitas con total comodidad. Perfecta para moverte a tu ritmo y sin preocupaciones. Make it part of your everyday! Variantes disponibles: Plateado Oscuro / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-mediana-suiza-plateado-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40434034962-plateado-oscuro-1.jpg?v=1796835801</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14638461780332</g:id>
       <g:title>Mochila de viaje vesta grande negro</g:title>
       <g:description>Viaja con estilo y comodidad con la mochila de viaje Vesta Travel bag by Amphora, diseñada para cumplir con los requisitos de tamaño de cabina. Con una capacidad de 14 litros, es perfecta para escapadas o para usar en el día a día. Es impermeable y cuenta con una organización inteligente para guardar tu botella, zapatos y notebook. Además es ideal para transportar todo lo que necesitas con sus múltiples bolsillos en la parte delantera y trasera. ¿Lo mejor? Su diseño ergonómico, con correas ajustables y espalda acolchada y anti transpirable. &amp;lt;br&amp;gt;&amp;lt;br&amp;gt;Si buscabas una partner de viaje, Vesta es tu mejor opción. Get it know! Variantes disponibles: Negro / Unica.</g:description>
@@ -74129,10 +74073,10 @@
     <item>
       <g:id>9468467315003</g:id>
       <g:title>Cosmetiquero étoiles cuero mix color</g:title>
-      <g:description>Étoiles es un nuevo accesorio que viene a cargar de buenas energías tu cartera. Nuestro cosmetiquero tene un diseño externo con estampado de estrellas y mezcla de colores que te encantará. Es de cuero, tamaño grande y resalta en todo momento. Es funcional y cómodo! Love it! Variantes disponibles: Mix Colores / Unica.</g:description>
+      <g:description>Étoiles es un nuevo accesorio que viene a cargar de buenas energías tu cartera. Nuestro cosmetiquero tene un diseño externo con estampado de estrellas y mezcla de colores que te encantará. Es de cuero, tamaño grande y resalta en todo momento. Es funcional y cómodo! Love it!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cosmetiquero-ovalado-etoiles-mix-color</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80195446855-mix-color-1_5b61a667-d7e9-43f9-adbf-54f980c10535.jpg?v=1796834566</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>40990.00 CLP</g:price>
       <g:sale_price>28990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
