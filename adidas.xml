@@ -656,19 +656,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>535</g:id>
-      <g:title>Championes Questar 3 Running</g:title>
-      <g:description>Lleva tu entrenamiento al siguiente nivel. Estos tenis de running adidas te ofrecen una pisada más cómoda en tus carreras diarias gracias a la amortiguación Bounce que le inyecta energía a tu zancada. La parte superior de malla ligera y transpirable te brinda una gran ventilación sin sacrificar sujeción ni estabilidad. Este producto contiene al menos un 20 % de material reciclado. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADID8742-7-.</g:description>
-      <g:link>https://www.adidas.com.uy/championes-championes-questar-3-running-adid8742/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/302129/QUESTAR-3-W---0.jpg?v=638591566029270000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>5990.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Calzado &gt; Championes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>575</g:id>
       <g:title>Canillera Tiro Club</g:title>
       <g:description>CANILLERAS DE FÚTBOL DE PERFIL BAJO. Defiéndete sin sacrificar la movilidad. Estas canilleras adidas Tiro Club fueron diseñadas para los jugadores que prefieren la comodidad de las almohadillas que se incorporan a sus calcetines. Ligeras y flexibles, su placa protectora rígida incorpora un refuerzo interior de EVA que absorbe los impactos y perforaciones para una mayor ventilación. Variantes disponibles: ADIP3995-M, ADIP3995-L, ADIP3995-S.</g:description>
@@ -789,13 +776,26 @@
     <item>
       <g:id>726</g:id>
       <g:title>Sandalias Adilette 22</g:title>
-      <g:description>Para el diseño de estas sandalias adidas, nos basamos en mapas topográficos que ilustran expediciones a Marte y las etapas dimensionales de un nuevo planeta. Y las vibraciones futuristas no terminan allí. Están confeccionadas con material fabricado en parte a partir de caña de azúcar, un paso más en el camino hacia un futuro más sostenible. Úsalas en diversos terrenos, desde húmedos hasta secos. Estas sandalias están hechas con materiales naturales y renovables como parte de nuestro viaje para diseñar recursos finitos y ayudar a terminar con los desechos plásticos. Variantes disponibles: ADHP6522-4, ADHP6522-5, ADHP6522-6, ADHP6522-7, ADHP6522-8, ADHP6522-9, ADHP6522-10, ADHP6522-11.</g:description>
+      <g:description>Para el diseño de estas sandalias adidas, nos basamos en mapas topográficos que ilustran expediciones a Marte y las etapas dimensionales de un nuevo planeta. Y las vibraciones futuristas no terminan allí. Están confeccionadas con material fabricado en parte a partir de caña de azúcar, un paso más en el camino hacia un futuro más sostenible. Úsalas en diversos terrenos, desde húmedos hasta secos. Estas sandalias están hechas con materiales naturales y renovables como parte de nuestro viaje para diseñar recursos finitos y ayudar a terminar con los desechos plásticos. Variantes disponibles: ADHP6522-4, ADHP6522-5, ADHP6522-6, ADHP6522-7, ADHP6522-8, ADHP6522-9, ADHP6522-10.</g:description>
       <g:link>https://www.adidas.com.uy/sandalias-adilette-22-adhp6522/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/322361/Sandalias-Adilette-22---0.jpg?v=638647653098530000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>3690.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Sandalias</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>753</g:id>
+      <g:title>Remera Train Essentials</g:title>
+      <g:description>UNA REMERA DE ENTRENAMIENTO CON TECNOLOGÍA DE ABSORCIÓN HECHA PARCIALMENTE CON MATERIALES RECICLADOS. Entrená y vas a ver cómo mejora tu ánimo. Ponete esta remera de entrenamiento adidas y salí a conquistar la ciudad. El nuevo patrón Lift te da cobertura durante movimientos por encima de la cabeza, como press de hombros y pull-ups. La tecnología AEROREADY mantiene tu cuerpo seco y listo para el próximo reto. Detalles: Ajuste clásico Cuello redondo Tejido jersey 70 % poliéster reciclado, 30 % algodón AEROREADY Patrón New Lift Tejido transpirable</g:description>
+      <g:link>https://www.adidas.com.uy/remera-train-essentials-adim4373/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/324879/Remera-Train-Essentials---1.jpg?v=638778367037630000</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>1690.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -1689,7 +1689,7 @@
     <item>
       <g:id>1443</g:id>
       <g:title>Short Essentials Linear Logo</g:title>
-      <g:description>SHORTS TRANSPIRABLES CON FORRO INTERNO DE MALLA HECHOS CON MATERIALES RECICLADOS. Sin importar si estás descansando en casa o recorriendo la ciudad, estos shorts adidas son justo lo que necesitas. El tejido ligero y el corte clásico brindan comodidad en todo momento. El logo lineal de adidas en la pierna le imprime un toque deportivo a cualquier outfit. Este producto está hecho con materiales 100 % reciclados. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADJE9017-S, ADJE9017-M, ADJE9017-L.</g:description>
+      <g:description>SHORTS TRANSPIRABLES CON FORRO INTERNO DE MALLA HECHOS CON MATERIALES RECICLADOS. Sin importar si estás descansando en casa o recorriendo la ciudad, estos shorts adidas son justo lo que necesitas. El tejido ligero y el corte clásico brindan comodidad en todo momento. El logo lineal de adidas en la pierna le imprime un toque deportivo a cualquier outfit. Este producto está hecho con materiales 100 % reciclados. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADJE9017-S, ADJE9017-M.</g:description>
       <g:link>https://www.adidas.com.uy/short-essentials-linear-logo-adje9017/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/385967/Short-Adidas-Essentials-Linear-Logo---1.jpg?v=638804033883400000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2048,6 +2048,19 @@
       <g:price>2490.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Accesorios &gt; Mochilas</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>1623</g:id>
+      <g:title>Remera Future Icons 3 Rayas</g:title>
+      <g:description>UNA REMERA DE ALGODÓN SUAVE CON LAS 3 RAYAS EN UN DISEÑO ENVOLVENTE. Hazte notar con un diseño sencillo. Esta remera adidas de algodón suave luce las 3 Rayas de la parte frontal a la espalda, lo que le confiere un look audaz a la prenda. Combínala con un pantalón deportivo para entrenar o con unos jeans para salir a verte con tus amigos. Su comodidad y estilo harán que quieras ponértela una y otra vez.</g:description>
+      <g:link>https://www.adidas.com.uy/remera-future-icons-3-rayas-adjj4159/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/400760/M-FI-3S-REG-T---0.jpg?v=638828309148630000</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>2790.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -2867,7 +2880,7 @@
     <item>
       <g:id>1958</g:id>
       <g:title>Championes Questar 3</g:title>
-      <g:description>CHAMPIONES DE RUNNING CON AMORTIGUACIÓN HECHOS PARCIALMENTE CON MATERIALES RECICLADOS. Llevá tu entrenamiento al siguiente nivel. Estos championes de running adidas te ofrecen una pisada más cómoda en tus carreras diarias gracias a la amortiguación Bounce que le inyecta energía a tu zancada. La parte superior de malla ligera y transpirable te brinda una gran ventilación sin sacrificar sujeción ni estabilidad. Este producto contiene al menos un 20 % de material reciclado. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADJI4613-6-, ADJI4613-7-, ADJI4613-8.</g:description>
+      <g:description>CHAMPIONES DE RUNNING CON AMORTIGUACIÓN HECHOS PARCIALMENTE CON MATERIALES RECICLADOS. Llevá tu entrenamiento al siguiente nivel. Estos championes de running adidas te ofrecen una pisada más cómoda en tus carreras diarias gracias a la amortiguación Bounce que le inyecta energía a tu zancada. La parte superior de malla ligera y transpirable te brinda una gran ventilación sin sacrificar sujeción ni estabilidad. Este producto contiene al menos un 20 % de material reciclado. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADJI4613-6-, ADJI4613-7-.</g:description>
       <g:link>https://www.adidas.com.uy/championes-questar-3-adji4613/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/424238/QUESTAR-3-W---0.jpg?v=638875110116730000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2925,6 +2938,19 @@
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/428989/SAMBA-OG-W---0.jpg?v=638876840013400000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>6990.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Calzado &gt; Championes</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>1993</g:id>
+      <g:title>Championes Predator League</g:title>
+      <g:description>ALCANZÁ EL OBJETIVO CON ESTOS CHAMPIONES MULTITERRENO HECHOS PARCIALMENTE CON MATERIALES RECICLADOS. Entra en cada partido sabiendo que anotarás con los championes adidas Predator League para jóvenes, diseñados para anotar goles. El exterior Hybridfeel incorpora una textura 3D en toda la prenda y aletas Strikescale de gran agarre para ayudarte a manipular el balón durante los ataques. Su suela versátil te permite estar en el lugar y en el momento adecuados en una gran variedad de superficies. Este producto contiene al menos un 20 % de material reciclado. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos.</g:description>
+      <g:link>https://www.adidas.com.uy/championes-predator-league-adid3748/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/428921/PREDATOR-LEAGUE-FG-MG-J---0.jpg?v=638876839896770000</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>4890.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Championes</g:product_type>
       <g:condition>new</g:condition>
@@ -3306,19 +3332,6 @@
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/437515/CALZADO-F50-LEAGUE-FG-MG-J---0.jpg?v=638899946584900000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>4890.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Calzado &gt; Championes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>2120</g:id>
-      <g:title>Championes Supernova Stride 2.0</g:title>
-      <g:description>CHAMPIONES DE RUNNING CÓMODOS Y VERSÁTILES PARA TUS ENTRENAMIENTOS DIARIOS. Amarrate los cordones y salí a correr con estos adidas para running. La mediasuela híbrida Dreamstrike+ y EVA amortigua tus pasos y ayuda a brindar soporte en transiciones suaves del talón a la punta. El exterior de malla mantiene tus pies frescos y cómodos en todo momento.</g:description>
-      <g:link>https://www.adidas.com.uy/championes-supernova-stride-2-0-adjr2958/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/437243/SUPERNOVA-STRIDE-3---0.jpg?v=638899946266130000</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>6990.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Championes</g:product_type>
       <g:condition>new</g:condition>
@@ -3783,9 +3796,9 @@
     <item>
       <g:id>2249</g:id>
       <g:title>Canguro Essentials Logo</g:title>
-      <g:description>UN CANGURO CON GORRO CLÁSICO DE TACTO SUAVE Y SEDOSO. Este cómodo canguro con gorro es perfecto para todo tipo de atletas. Úsalo bajo una campera para solo dejar ver un poco del logo adidas Badge of Sport grande que luce con orgullo. O combínalo con unos pants deportivos con las 3 Franjas para un look adidas único. Sin importar si vas a la cancha o simplemente al sofá, esta sudadera con gorro adidas para jóvenes le imprime energía deportiva a tu look. Nuestros productos de algodón apoyan el cultivo de algodón sostenible. Detalles: Ajuste clásico Diseño sin cierre y con capucha Felpa francesa 77 % algodón, 23 % poliéster reciclado Bolsillo canguro Puños y dobladillo acanalados Producto hecho con Better Cotton Variantes disponibles: ADJE8889-L, ADJE8889-S, ADJE8889-XL.</g:description>
+      <g:description>UN CANGURO CON GORRO CLÁSICO DE TACTO SUAVE Y SEDOSO. Este cómodo canguro con gorro es perfecto para todo tipo de atletas. Úsalo bajo una campera para solo dejar ver un poco del logo adidas Badge of Sport grande que luce con orgullo. O combínalo con unos pants deportivos con las 3 Franjas para un look adidas único. Sin importar si vas a la cancha o simplemente al sofá, esta sudadera con gorro adidas para jóvenes le imprime energía deportiva a tu look. Nuestros productos de algodón apoyan el cultivo de algodón sostenible. Detalles: Ajuste clásico Diseño sin cierre y con capucha Felpa francesa 77 % algodón, 23 % poliéster reciclado Bolsillo canguro Puños y dobladillo acanalados Producto hecho con Better Cotton Variantes disponibles: ADJE8889-S, ADJE8889-XL.</g:description>
       <g:link>https://www.adidas.com.uy/canguro-essentials-logo-adje8889/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/491736/Buzo-Adidas-Essentials-Logo---JE8889---1.jpg?v=639117100974700000</g:image_link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/491877/Buzo-Adidas-Essentials-Logo---JE8889---1.jpg?v=639117100974830000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>3290.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
@@ -5277,6 +5290,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>2820</g:id>
+      <g:title>Championes Tokyo</g:title>
+      <g:description>CHAMPIONES DE PERFIL BAJO, SENCILLOS Y MODERNOS. Inspirados en los años 70 pero totalmente modernos, estos championes adidas combinan estilo deportivo retro con un diseño elegante y de perfil bajo. Presentan un exterior de cuero suave y duraderos suelas de caucho, ideales para hacer frente a lo que te depare el día. Con un diseño sencillo y plácido, los championes Tokyo dejan que tu estilo hable por vos.</g:description>
+      <g:link>https://www.adidas.com.uy/championes-tokyo-adjq7109/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/468978/CALZADO-ADIDAS-TOKYO-W---0.jpg?v=639016756105830000</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>5690.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Calzado &gt; Championes</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>2824</g:id>
       <g:title>Championes Japan Decon</g:title>
       <g:description>CHAMPIONES DE PIEL LISA INSPIRADOS EN LOS ARCHIVOS DE LOS 70. Los adidas Japan Decon es un homenaje a un estilo icónico de los 60. Esta versión deconstruida de la silueta clásica cuenta con un empeine de piel suave, liso y flexible. El borde doblado del detalle para los cordones es inconfundible y el forro de piel viste el pie con un aire de sofisticación. La suela de goma proporciona tracción y resistencia al desgaste para que no te detengas. Variantes disponibles: ADJQ8409-6-.</g:description>
@@ -5299,19 +5325,6 @@
       <g:price>3690.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Championes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>2832</g:id>
-      <g:title>Sandalias Adilette</g:title>
-      <g:description>SANDALIAS CÓMODAS PARA NIÑOS CON UNA PLANTILLA MOLDEADA. Inspirada en las clásicas sandalias Adilete, esta versión para niños es perfecta para los momentos de juego dentro y fuera del agua en los días soleados. La tira ajustable de cierre por contacto garantiza un ajuste perfecto. El exterior de secado rápido les permite jugar con total comodidad.</g:description>
-      <g:link>https://www.adidas.com.uy/sandalias-adilette-adih3634/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/469750/ADILETTE-SANDAL-K---0.jpg?v=639016829181700000</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>1790.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Calzado &gt; Sandalias</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5619,7 +5632,7 @@
     <item>
       <g:id>2870</g:id>
       <g:title>Sandalias Campus 00s</g:title>
-      <g:description>SANDALIAS DE ESPUMA CON EL LOGO CAMPUS 00 PARA UNA COMODIDAD ELEGANTE. Sandalias Campus 00s: el encuentro entre lo lúdico y lo práctico. Diseñadas para quienes adoptan un estilo de vida despreocupado, estas ojotas son tu elección para un estilo y una comodidad sin esfuerzo. Con un exterior de espuma suave de una pieza, ofrecen un corte ajustado para una comodidad versátil. La estructura de espuma se extiende a la suela, que presenta pequeñas ranuras que proporcionan un agarre sutil, lo que las hace ideales para llevarlas en casa o fuera de ella. El logo Campus 00 en la lengüeta añade un toque de la herencia clásica de adidas, mezclándose a la perfección con la estética moderna. Calzate estas ojotas y sentí el equilibrio entre estilo y comodidad. Tanto si estás descansando en casa como saliendo, estas ojotas están listas para acompañarte en tu viaje. Variantes disponibles: ADIH1626-4, ADIH1626-5, ADIH1626-6, ADIH1626-7, ADIH1626-8.</g:description>
+      <g:description>SANDALIAS DE ESPUMA CON EL LOGO CAMPUS 00 PARA UNA COMODIDAD ELEGANTE. Sandalias Campus 00s: el encuentro entre lo lúdico y lo práctico. Diseñadas para quienes adoptan un estilo de vida despreocupado, estas ojotas son tu elección para un estilo y una comodidad sin esfuerzo. Con un exterior de espuma suave de una pieza, ofrecen un corte ajustado para una comodidad versátil. La estructura de espuma se extiende a la suela, que presenta pequeñas ranuras que proporcionan un agarre sutil, lo que las hace ideales para llevarlas en casa o fuera de ella. El logo Campus 00 en la lengüeta añade un toque de la herencia clásica de adidas, mezclándose a la perfección con la estética moderna. Calzate estas ojotas y sentí el equilibrio entre estilo y comodidad. Tanto si estás descansando en casa como saliendo, estas ojotas están listas para acompañarte en tu viaje. Variantes disponibles: ADIH1626-4, ADIH1626-5, ADIH1626-6, ADIH1626-7.</g:description>
       <g:link>https://www.adidas.com.uy/sandalias-campus-00s-adih1626/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/471400/Sandalias-Adidas-Campus-00s---0.jpg?v=639023528833400000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -6113,19 +6126,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>2926</g:id>
-      <g:title>Guantes de Arquero de entrenamiento Predator</g:title>
-      <g:description>GUANTES DE ARQUERO DE CORTE POSITIVO, DISEÑADOS PARA ATAJADAS SEGURAS Y CON CONFIANZA. Detené todos los tiros con estos guantes de arquero adidas Predator Training para jóvenes. Perfectos para ejercitar tus habilidades entre los palos, ofrecen una palma de látex Soft Grip acolchada con un dorso flexible y un corte espacioso para los dedos. La tira para la muñeca que la envuelve con media vuelta te permite encontrar el ajuste perfecto para jugar sin distracciones.</g:description>
-      <g:link>https://www.adidas.com.uy/guantes-de-arquero-de-entrenamiento-predator-adjn5362/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/475183/PRED-GL-TRN-J---0.jpg?v=639040888953630000</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>2190.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Accesorios &gt; Guantes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>2927</g:id>
       <g:title>Mochila Adicolor</g:title>
       <g:description>EL ESTILO DEL TRÉBOL PARA TU DÍA A DÍA Esta mochila Adicolor de adidas te permite tener tus cosas siempre a mano, ya sea para ir al trabajo o explorar una nueva ciudad. Presenta un amplio compartimento principal, un bolsillo frontal y dos bolsillos laterales con cremallera para guardar objetos más pequeños. Los detalles ribeteados y el trébol serigrafiado rematan su estética deportiva clásica. Este producto se ha fabricado con al menos un 50% de materiales reciclados. Utilizando materiales reciclados, reducimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADJX0239-NS.</g:description>
@@ -6217,19 +6217,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>2956</g:id>
-      <g:title>Sandalias Samba Jane</g:title>
-      <g:description>LOS CLÁSICOS CHAMPIONES DE SAMBA, REINVENTADOS COMO MARY JANES. Las sandalias adidas Samba se modernizan y se integran con la estética Mary Jane de moda. Con una parte superior de cuero suave y las distintivas 3 rayas dentadas, estas sandalias de perfil bajo ofrecen una versión renovada de un estilo clásico. El suave forro de satén les da una sensación de lujo, y la suela de goma con agarre mantiene su estilo clásico. De zapatillas de interior a un básico de la moda urbana, el legado de las Samba sigue creciendo. Variantes disponibles: ADJR1402-6-.</g:description>
-      <g:link>https://www.adidas.com.uy/sandalias-samba-jane-adjr1402/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/475899/SAMBA-JANE-W---0.jpg?v=639041756653670000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>5990.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Calzado &gt; Championes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>2957</g:id>
       <g:title>Championes Breaknet 3.0</g:title>
       <g:description>UN CLÁSICO CONTEMPORÁNEO ELABORADO POR EXPERTOS PARA USARLAS A DIARIO. El juego nunca se detiene con estos adidas. Hechos para los que viven para el siguiente punto, la siguiente victoria, la siguiente vuelta de honor, su diseño elegante y sus raíces en la cancha te mantienen en la acción. El exterior de material sintético tiene revestimientos para añadir profundidad, y el forro interno suave y la plantilla de EVA mantienen tus pies cómodos todo el día. Atate los cordones y marcá el camino. Variantes disponibles: ADJQ5482-10-.</g:description>
@@ -6302,19 +6289,6 @@
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/478376/TIRO-DU-M-BC---0.jpg?v=639083911804700000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2790.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Accesorios &gt; Bolsos</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>2998</g:id>
-      <g:title>Bolso para Botines Tiro</g:title>
-      <g:description>BOLSO DEPORTIVO PEQUEÑO PARA CALZADO CON CIERRE DE CREMALLERA PARA ACCEDER FÁCILMENTE A TU EQUIPAMIENTO. Presentamos el BOLSO PARA BOTINES TIRO, diseñado para mantener tu equipamiento organizado y listo para la acción. Tanto si te diriges al entrenamiento o si te preparás para un partido, este BOLSO PARA BOTINES TIRO te ayudará a tener tus botines fácilmente accesibles. Fabricado con un cierre de cremallera y luciendo las 3 Franjas de adidas y el logotipo de las 3 Barras para darle un toque extra, este BOLSO PARA BOTINES TIRO ofrece un acceso rápido a tu equipamiento, para que puedas tomarlo y llevarlo fácilmente. Ideal tanto para equipos como para jugadores individuales, este BOLSO PARA BOTINES TIRO es un testimonio del compromiso de adidas con la calidad y el rendimiento. Únete a las filas de futbolistas que confían en adidas para sus necesidades deportivas. Adoptá el espíritu del juego y llevá tu equipamiento con confianza. Variantes disponibles: ADJY7993-NS.</g:description>
-      <g:link>https://www.adidas.com.uy/bolso-para-botines-tiro-adjy7993/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/478381/TIRO-SHOEBAG---0.jpg?v=639083911820770000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1090.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Accesorios &gt; Bolsos</g:product_type>
       <g:condition>new</g:condition>
@@ -6907,19 +6881,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>3085</g:id>
-      <g:title>Top deportivo de sujeción media con bolsillo</g:title>
-      <g:description>UN TOP DEPORTIVO CON CLIMACOOL PARA CORRER FRESCO Y SECO. Supera las carreras más exigentes sin perder el ritmo con el sujetador deportivo Running Pocket Medium Support. Diseñado para quienes exigen más de su equipo, ofrece un soporte medio para mantenerte cómoda y concentrada. Fresca. Seca. Lista. Climacool absorbe y dispersa el sudor para un rendimiento fresco, seco y sin distracciones desde la primera zancada hasta la última. Su tejido elástico permite que este sujetador adidas se adapte a tu figura para un ajuste sin rozaduras, lo que lo convierte en una opción fiable para carreras largas o entrenamientos intensos. Sus múltiples bolsillos ofrecen un práctico almacenamiento para que puedas tener a mano objetos de valor y geles energéticos. La próxima vez que sientas que necesitas un poco más de ayuda para alcanzar tus objetivos de fitness, elige un sujetador que te ofrezca soporte y estilo en un solo producto ligero. Variantes disponibles: ADKA2797-XL.</g:description>
-      <g:link>https://www.adidas.com.uy/top-deportivo-de-sujecion-media-con-bolsillo-adka2797/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/480014/ADI365-PKT-BRA---0.jpg?v=639084079125800000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>3390.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Bra</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>3087</g:id>
       <g:title>Bolso Adicolor Classic Diamond</g:title>
       <g:description>UN BOLSO PEQUEÑO ADIDAS ADICOLOR DISEÑADO PARA TU COMODIDAD Y ESTILO Este bolso adidas Adicolor mantiene tus objetos esenciales a la mano en todo momento. El compartimiento principal ofrece espacio suficiente para tu teléfono y billetera, mientras que el bolsillo más pequeño es perfecto para tus llaves o protector labial. El exterior de cuero sintético acolchado en forma de diamante imprime un toque de lujo al look deportivo clásico. Variantes disponibles: ADJD5548-NS.</g:description>
@@ -7221,7 +7182,7 @@
     <item>
       <g:id>3122</g:id>
       <g:title>Remera Essentials 3-Stripes</g:title>
-      <g:description>UNA REMERA DE ALGODÓN CON DETALLES DEPORTIVOS DE ADIDAS. Esta remera adidas es una prenda básica y versátil que combina con todo. Está confeccionada en tejido jersey de algodón suave para envolverte en comodidad en todo momento. Las 3 Tiras en los hombros y el logo de las 3 Barras bordado en el frente evocan el legado de adidas. Variantes disponibles: ADJW1953-S, ADJW1953-M, ADJW1953-L, ADJW1953-XL.</g:description>
+      <g:description>UNA REMERA DE ALGODÓN CON DETALLES DEPORTIVOS DE ADIDAS. Esta remera adidas es una prenda básica y versátil que combina con todo. Está confeccionada en tejido jersey de algodón suave para envolverte en comodidad en todo momento. Las 3 Tiras en los hombros y el logo de las 3 Barras bordado en el frente evocan el legado de adidas. Variantes disponibles: ADJW1953-S, ADJW1953-L.</g:description>
       <g:link>https://www.adidas.com.uy/remera-essentials-3-stripes-adjw1953/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/480815/M-3S-SJ-T-B---1.jpg?v=639301798598300000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -7239,19 +7200,6 @@
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/480728/M-3S-SJ-T-B---1.jpg?v=639301798611200000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>3126</g:id>
-      <g:title>Remera 3-Stripes</g:title>
-      <g:description>REMERA ELEGANTE CON CORTE CLÁSICO Y EL EMBLEMÁTICO DISEÑO DE LAS 3 TIRAS. Adicolor Sport reinventa un clásico con la remera de 3 Tiras, donde la comodidad diaria se une al emblemático legado de adidas. Diseñada para ofrecer comodidad, es tu prenda ideal desde el amanecer hasta que se encienden las luces de la calle, tanto si vas al gimnasio, a tomar un café o te abrigás para los días más fríos. Las llamativas 3 Tiras en las mangas aportan ese inconfundible toque deportivo, mientras que el corte clásico y el cuello redondo mantienen un estilo relajado y elegante sin complicaciones. Variantes disponibles: ADKE3538-S.</g:description>
-      <g:link>https://www.adidas.com.uy/remera-3-stripes-adke3538/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/480850/3S-TEE---1.jpg?v=639084854826100000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>2190.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
       <g:condition>new</g:condition>
@@ -9344,19 +9292,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>3390</g:id>
-      <g:title>Remera Blocked</g:title>
-      <g:description>CAMISETA DE AJUSTE HOLGADO CON LOGO BORDADO PARA UN ESTILO CÓMODO E INFORMAL. Con la REMERA BLOCKED HOLGADA, abrazamos nuestra emblemática herencia adidas Originals. De la colección Adicolor, es una celebración de nuestro ADN, que combina el logo clásico con el estilo contemporáneo. Con su corte holgado y su estructura en tejido de punto jersey, ofrece una sensación relajada y cómoda. El logotipo lineal bordado añade un toque de autenticidad, convirtiéndola en una pieza llamativa. Ya sea para ir al colegio o para disfrutar de un rato de ocio, esta prenda ofrece un look informal. Esta remera remasteriza la herencia con un toque moderno, ayudándote a mantenerte cómodo y elegante en marcha.</g:description>
-      <g:link>https://www.adidas.com.uy/remera-blocked-adkc8535/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/499467/ADKC8535-0002.jpg?v=639301801096600000</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>1490.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>3395</g:id>
       <g:title>Remera Chest Stripes</g:title>
       <g:description>UNA REMERA DE CORTE CLÁSICO CON ALGODÓN DE PRIMERA CALIDAD Esta remera Chest Stripes, que se inspira en la icónica línea horizontal que vimos en el Santiago Bernabéu, rinde homenaje al pasado al tiempo que mira hacia el futuro. La confección en punto suave ofrece un ajuste cómodo, por lo que es una opción fenomenal para el día a día. Las rayas en el pecho crean un diseño dinámico, que recuerda al estampado lleno de energía del 94, y el cuello redondo crea un look clásico. Esta remera está diseñada para quienes se acuerdan de sus orígenes y forma parte de la colección Originals, que rinde homenaje a la larga historia de adidas. Variantes disponibles: ADKE2130-S.</g:description>
@@ -9743,19 +9678,6 @@
       <g:price>3590.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Vestimenta &gt; Faldas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>3452</g:id>
-      <g:title>Musculosa Stadium</g:title>
-      <g:description>MUSCULOSA ENTALLADA, CON ESCOTE PROFUNDO Y DISEÑO POR ENCIMA DE LA CINTURA PARA UN LOOK CÓMODO E INFORMAL. La musculosa Stadium es una pieza imprescindible para un estilo de vida que celebra la energía vibrante de los amantes del deporte. Inspirada en la pasión y las tradiciones de los estadios, esta camiseta de tirantes está pensada para ofrecerte comodidad y estilo, tanto si animas desde las gradas como si disfrutas de un día fuera de casa. Confeccionada en tejido de punto sencillo, ofrece un corte entallado que aporta una silueta estilizada y cómoda. El escote profundo suma un toque de elegancia, mientras que el corte por encima de la cintura aporta frescor y confianza. Gracias a su confección en punto elástico, se ajusta al cuerpo y acompaña cada uno de tus movimientos. El estampado de goma mate y el logotipo de las 3 rayas aportan un aire moderno, convirtiéndola en una prenda versátil. Combínala con unos vaqueros o unas mallas de entrenamiento para irradiar seguridad y enfrentarte Variantes disponibles: ADKE9575-S.</g:description>
-      <g:link>https://www.adidas.com.uy/musculosa-stadium-adke9575/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/501547/ADKE9575-0002.jpg?v=639301801157700000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1790.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Musculosas</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -10999,7 +10921,7 @@
     <item>
       <g:id>3620</g:id>
       <g:title>Remera River Plate Originals</g:title>
-      <g:description>REMERA INSPIRADA EN EL FÚTBOL CON UN ESTILO RETRO PARA UN LOOK Y UN CARÁCTER ATEMPORALES. La remera River Plate Originals rinde homenaje al legado del club, combinando la estética vintage con la comodidad moderna en un diseño creado por adidas para aportar un toque deportivo a tu día a día. Confeccionada en tejido de punto jersey, ofrece una sensación suave y una experiencia de uso relajada, mientras que su ajuste slim fit crea una silueta elegante que combina fácilmente con tu armario. El distintivo de marca del Trifolio añade el toque característico de adidas a una prenda que aporta estilo, autenticidad y orgullo por River Plate, equilibrando la cultura del fútbol con la versatilidad cotidiana. Variantes disponibles: ADJZ6861-S, ADJZ6861-M, ADJZ6861-L, ADJZ6861-XL.</g:description>
+      <g:description>REMERA INSPIRADA EN EL FÚTBOL CON UN ESTILO RETRO PARA UN LOOK Y UN CARÁCTER ATEMPORALES. La remera River Plate Originals rinde homenaje al legado del club, combinando la estética vintage con la comodidad moderna en un diseño creado por adidas para aportar un toque deportivo a tu día a día. Confeccionada en tejido de punto jersey, ofrece una sensación suave y una experiencia de uso relajada, mientras que su ajuste slim fit crea una silueta elegante que combina fácilmente con tu armario. El distintivo de marca del Trifolio añade el toque característico de adidas a una prenda que aporta estilo, autenticidad y orgullo por River Plate, equilibrando la cultura del fútbol con la versatilidad cotidiana. Variantes disponibles: ADJZ6861-S, ADJZ6861-M, ADJZ6861-L.</g:description>
       <g:link>https://www.adidas.com.uy/-remera-river-plate-originals-adjz6861/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/507946/ADJZ6861-0002.jpg?v=639301801204530000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -11741,19 +11663,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>3694</g:id>
-      <g:title>Pelota UEFA Champions League Final Club</g:title>
-      <g:description>UNA PELOTA DE FÚTBOL CON CÁMARA DE BUTILO PARA UNA RETENCIÓN DE AIRE CONSISTENTE En lo que al fútbol concierne, la pelota UEFA Champions League Final Club es tu pase para los partidos recreativos más divertidos, ya que se ha diseñado para quienes adoran el deporte rey. La pelota consta de un resistente diseño cosido a máquina de tacto suave, que presenta una sensación natural en cada pase. La cámara de butilo que incorpora proporciona una retención de aire consistente y mantiene la forma y la firmeza. Esta pelota adidas, diseñado para el rendimiento y la fiabilidad, te permite disfrutar del deporte al máximo y perfeccionar tu técnica. Variantes disponibles: ADJX9090-5.</g:description>
-      <g:link>https://www.adidas.com.uy/pelota-uefa-champions-league-final-club-adjx9090/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/510889/UCL-CLB---0.jpg?v=639180963884800000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1490.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Accesorios &gt; Pelotas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>3697</g:id>
       <g:title>Pelota Messi Mini</g:title>
       <g:description>MINI PELOTA CON NÚCLEO DE ESPUMA PARA MAYOR PRACTICIDAD SIN NECESIDAD DE INFLADOR. Con la mini pelota Messi llevás en tus manos la inspiración del legendario Lionel Messi y la llave a la grandeza del fútbol. Esta mini pelota está diseñada para que jugadores de todas las edades entrenen sus habilidades y disfruten del deporte rey. Gracias a su núcleo de espuma totalmente moldeado, no necesitás un inflador de pelotas, por lo que siempre está listo para la acción. Los icónicos paneles estilo partido reflejan la esencia del juego profesional, para que te sientas como un profesional con cada patada. Y tanto si estás practicando tus regates como perfeccionando tus tiros, su práctico tamaño mini hace de esta pelota tu compañero ideal para alcanzar la excelencia en fútbol, ya sea en la cancha o en el patio. Confeccionada con precisión y pasión, este equipamiento de fútbol encarna el espíritu de Messi, animándote a superar tus límites y a abrazar la alegría del fútbol. Unite a los hinchas de fú Variantes disponibles: ADKA5265-1.</g:description>
@@ -11873,7 +11782,7 @@
     <item>
       <g:id>3715</g:id>
       <g:title>Remera Base Workout Essentials</g:title>
-      <g:description>REMERA DE CORTE CLÁSICO CON TECNOLOGÍA CLIMACOOL PARA UNA COMODIDAD FRESCA Y SECA. La remera BASE WORKOUT ESSENTIALS mantiene el entrenamiento sencillo con una prenda diseñada para ofrecer un rendimiento práctico que te ayude a sacar el máximo partido a tu entrenamiento. El tejido calado utiliza la tecnología Climacool de adidas para gestionar el sudor, gracias a materiales avanzados que evacuan y gestionan el sudor rápidamente para ayudarte a mantenerte fresco. Con sus líneas relajadas y modernas, esta camiseta ofrece un look sencillo y confiado. Arraigada en el deporte, lleva el ADN de adidas a una prenda que funciona tan bien en el gimnasio como en el uso diario. Variantes disponibles: ADKD5466-S, ADKD5466-L, ADKD5466-XL.</g:description>
+      <g:description>REMERA DE CORTE CLÁSICO CON TECNOLOGÍA CLIMACOOL PARA UNA COMODIDAD FRESCA Y SECA. La remera BASE WORKOUT ESSENTIALS mantiene el entrenamiento sencillo con una prenda diseñada para ofrecer un rendimiento práctico que te ayude a sacar el máximo partido a tu entrenamiento. El tejido calado utiliza la tecnología Climacool de adidas para gestionar el sudor, gracias a materiales avanzados que evacuan y gestionan el sudor rápidamente para ayudarte a mantenerte fresco. Con sus líneas relajadas y modernas, esta camiseta ofrece un look sencillo y confiado. Arraigada en el deporte, lleva el ADN de adidas a una prenda que funciona tan bien en el gimnasio como en el uso diario. Variantes disponibles: ADKD5466-S, ADKD5466-L.</g:description>
       <g:link>https://www.adidas.com.uy/remera-base-workout-essentials-adkd546/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/512228/ADKD5466-0002.jpg?v=639301801298070000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -12191,6 +12100,19 @@
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/512832/Championes-Adidas-F50-Club-Pasto-Sint-Atilde--copy-tico----0.jpg?v=639184253272430000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>4290.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Calzado &gt; Championes</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>3763</g:id>
+      <g:title>Championes Lite Racer 4.0</g:title>
+      <g:description>Estilizados y elegantes, estos championes adidas son perfectas para tu día a día. Una mediasuela Cloudfoam ofrece comodidad tanto en tus paseos matutinos como en tus momentos más ocupados. El exterior se siente ligero y el forro interno suave abraza tu pie y lo sujeta mientras te mueves de un sitio a otro. Este producto contiene al menos un 20 % de material reciclado. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos.</g:description>
+      <g:link>https://www.adidas.com.uy/championes-lite-racer-4-0-adjr2300/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/513649/LITE-RACER-4-0---0.jpg?v=639184253698330000</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>2990.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Championes</g:product_type>
       <g:condition>new</g:condition>
@@ -14765,9 +14687,9 @@
     <item>
       <g:id>4118</g:id>
       <g:title>Championes Japan</g:title>
-      <g:description>CHAMPIONES REEDITADAS QUE CONMEMORAN EL EVENTO DEPORTIVO MUNDIAL CELEBRADO EN JAPÓN EN 1964. Es como llevar un pedazo de historia en los pies. Estos championes adidas Japan son una reedición de un modelo de 1964 que apareció en el catálogo del evento deportivo mundial celebrado ese año en Japón. Si bien conservan la mayor fidelidad posible al diseño original de perfil bajo, presentan detalles que las distinguen, como la puntera en forma de T con doble costura. Variantes disponibles: ADIH1600-6, ADIH1600-7-, ADIH1600-8.</g:description>
+      <g:description>CHAMPIONES REEDITADAS QUE CONMEMORAN EL EVENTO DEPORTIVO MUNDIAL CELEBRADO EN JAPÓN EN 1964. Es como llevar un pedazo de historia en los pies. Estos championes adidas Japan son una reedición de un modelo de 1964 que apareció en el catálogo del evento deportivo mundial celebrado ese año en Japón. Si bien conservan la mayor fidelidad posible al diseño original de perfil bajo, presentan detalles que las distinguen, como la puntera en forma de T con doble costura. Variantes disponibles: ADIH1600-7-, ADIH1600-8.</g:description>
       <g:link>https://www.adidas.com.uy/championes-japan-adih1600-/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/534730/Championes-Adidas-Japan---0.jpg?v=639199100708330000</g:image_link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/535069/Championes-Adidas-Japan---0.jpg?v=639199100884570000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>5990.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
@@ -15675,19 +15597,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>4235</g:id>
-      <g:title>Pantalón Spacer</g:title>
-      <g:description>PANTALÓN DE CORTE HOLGADO PARA UNA COMODIDAD RELAJADA Y UN ESTILO MODERNO. Inspirado en la cultura universal del chándal, desde las calles de Londres hasta la costa este de Estados Unidos, el pantalón Spacer ofrece calidez para el día a día y un aire relajado para un look urbano moderno. Está confeccionado con un tejido afelpado de tacto suave, y tiene un corte holgado para facilitar la comodidad y la libertad de movimiento. Con el estilo atemporal de adidas, te ayudará a mantener la frescura de tu look. Este llamativo pantalón es ideal para quienes valoran el confort y la clase. En la ciudad, en el gimnasio o en una reunión con amigos, se convertirán en una prenda básica de tu vestuario diario. Variantes disponibles: ADKR9176-M.</g:description>
-      <g:link>https://www.adidas.com.uy/pantalon-spacer-adkr9176/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/541116/SPACER-PANT---1.jpg?v=639225835512730000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>4290.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Pantalones</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>4237</g:id>
       <g:title>Pantalón Essentials Holgado</g:title>
       <g:description>PANTALÓN DE AJUSTE HOLGADO DE UNA AGRADABLE TELA POLAR PARA ESTAR CÓMODA Y RELAJADA. Disfrutá de un estilo natural con el pantalón Essentials holgado de tela fleece, diseñado para quienes valoran la confianza sobria y honran la herencia deportiva. Este pantalón combina una silueta relajada con un toque moderno para usarlo todos los días. El ajuste holgado está pensado para que caiga suelto sobre el cuerpo, lo cual ofrece libertad de movimiento tanto si salís como si te relajás en casa. El suave tejido polar proporciona una sensación envolvente que prioriza la comodidad sin sacrificar el estilo. adidas te ofrece un pantalón lo suficientemente versátil para salidas informales y reuniones sociales. Combinálo con tus zapatillas favoritas y una remera básica para un look ideal. Variantes disponibles: ADKR3608-XS, ADKR3608-S, ADKR3608-M, ADKR3608-L.</g:description>
@@ -16536,7 +16445,7 @@
     <item>
       <g:id>4344</g:id>
       <g:title>Conjunto Deportivo Dayready</g:title>
-      <g:description>VESTITE Y REPRESENTÁ A ADIDAS CON ESTE CONJUNTO DEPORTIVO FABRICADO CON MATERIALES RECICLADOS. Este conjunto deportivo adidas te permite afrontar el fin de semana con estilo. Su confección en tejido de tricot es suave y lisa, para que estés cómodo tanto si hacés recados como si te encontrás con amigos. Un cordón de ajuste en la cintura elástica te permite personalizar el ajuste. Este producto está fabricado con 100 % materiales reciclados. Al reutilizar materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADJI8858-XL, ADJI8858-L, ADJI8858-S.</g:description>
+      <g:description>VESTITE Y REPRESENTÁ A ADIDAS CON ESTE CONJUNTO DEPORTIVO FABRICADO CON MATERIALES RECICLADOS. Este conjunto deportivo adidas te permite afrontar el fin de semana con estilo. Su confección en tejido de tricot es suave y lisa, para que estés cómodo tanto si hacés recados como si te encontrás con amigos. Un cordón de ajuste en la cintura elástica te permite personalizar el ajuste. Este producto está fabricado con 100 % materiales reciclados. Al reutilizar materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADJI8858-XL, ADJI8858-L.</g:description>
       <g:link>https://www.adidas.com.uy/conjunto-deportivo-dayready-adji8858/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/547188/M-3S-TR-TT-TS---0.jpg?v=639227513577770000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -18200,7 +18109,7 @@
     <item>
       <g:id>4512</g:id>
       <g:title>Pantalón Essentials Lifestyle Parachute</g:title>
-      <g:description>Este pantalón adidas es perfecto para usar con comodidad y estilo. El tejido se siente suave y cómodo, y el corte holgado te permite moverte con libertad. Las clásicas 3 Tiras en los costados se destacan sin importar si estás descansando o en movimiento. Combina este versátil pantalón con tu remera favorita para un outfit perfecto y descomplicado. Este producto está hecho con materiales 100 % reciclados. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADKT0575-XS, ADKT0575-S, ADKT0575-M.</g:description>
+      <g:description>Este pantalón adidas es perfecto para usar con comodidad y estilo. El tejido se siente suave y cómodo, y el corte holgado te permite moverte con libertad. Las clásicas 3 Tiras en los costados se destacan sin importar si estás descansando o en movimiento. Combina este versátil pantalón con tu remera favorita para un outfit perfecto y descomplicado. Este producto está hecho con materiales 100 % reciclados. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADKT0575-XS, ADKT0575-S.</g:description>
       <g:link>https://www.adidas.com.uy/pantalon-essentials-lifestyle-parachute-adkt0575/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/554087/W-3S-WV-PT---1.jpg?v=639256986406300000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -19357,9 +19266,9 @@
     <item>
       <g:id>4614</g:id>
       <g:title>Camiseta Messi Tiro League</g:title>
-      <g:description>UNA CAMISETA CON TECNOLOGÍA CLIMACOOL QUE MANTIENE EL CUERPO FRESCO Y SECO. Si tu pequeño hincha vive el fútbol a flor de piel, la camiseta Messi Tiro League es para él. Inspirada en el legado de Messi, es mucho más que una prenda: es una declaración dentro y fuera de la cancha. La tecnología Climacool absorbe y dispersa el sudor para mantener el cuerpo fresco y seco. El corte clásico da libertad de movimiento y el cuello redondo acanalado aporta un toque futbolero. El logo exclusivo de Messi y su icónico número 10 en la espalda se reconocen al instante y rinden homenaje a uno de los grandes. Variantes disponibles: ADKG3567-M, ADKG3567-XL, ADKG3567-XS, ADKG3567-S, ADKG3567-2XS.</g:description>
+      <g:description>UNA CAMISETA CON TECNOLOGÍA CLIMACOOL QUE MANTIENE EL CUERPO FRESCO Y SECO. Si tu pequeño hincha vive el fútbol a flor de piel, la camiseta Messi Tiro League es para él. Inspirada en el legado de Messi, es mucho más que una prenda: es una declaración dentro y fuera de la cancha. La tecnología Climacool absorbe y dispersa el sudor para mantener el cuerpo fresco y seco. El corte clásico da libertad de movimiento y el cuello redondo acanalado aporta un toque futbolero. El logo exclusivo de Messi y su icónico número 10 en la espalda se reconocen al instante y rinden homenaje a uno de los grandes. Variantes disponibles: ADKG3567-XL, ADKG3567-XS, ADKG3567-S, ADKG3567-2XS.</g:description>
       <g:link>https://www.adidas.com.uy/camiseta-messi-tiro-league-adkg3567/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/560179/Camiseta-Adidas-Messi-Tiro-League---ADKG3567---0.jpg?v=639271897984870000</g:image_link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/560183/Camiseta-Adidas-Messi-Tiro-League---ADKG3567---0.jpg?v=639271898041830000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2490.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
@@ -19403,19 +19312,6 @@
       <g:price>5590.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Championes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>4618</g:id>
-      <g:title>Gorra Sport Trucker Climacool</g:title>
-      <g:description>ESTILO Y COMODIDAD, SIEMPRE A LA CABEZA. Esta gorra de training adidas te da cobertura y estilo en el gimnasio y fuera de él. La tecnología CLIMACOOL aleja el sudor de la piel para mantenerte fresco y seco, y las perforaciones láser favorecen la ventilación. Este producto está fabricado con al menos un 50% de materiales reciclados. Al usar materiales reciclados, reducimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADJE3926-OSFW.</g:description>
-      <g:link>https://www.adidas.com.uy/gorra-sport-trucker-climacool-adje3926/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/560734/Gorra-Adidas-Sport-Trucker-Climacool---ADJE3926---0.jpg?v=639271910463800000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1890.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Accesorios &gt; Gorros</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -20040,19 +19936,6 @@
       <g:price>2790.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Vestimenta &gt; Pantalones</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>4672</g:id>
-      <g:title>Remera Climacool Sereno 3 Tiras</g:title>
-      <g:description>UNA REMERA FRESCA CON TECNOLOGÍA CLIMACOOL Y LAS 3 TIRAS. Descubrí el futuro de la ropa deportiva con la remera Climacool Sereno 3 Tiras. Ya sea para el gimnasio o para salir a dar una vuelta, las icónicas 3 Tiras te dan estilo todo el día. La tecnología Climacool ayuda a mantenerte fresco y seco, y el tejido de punto doble es cómodo y resistente. Variantes disponibles: ADJZ0228-S.</g:description>
-      <g:link>https://www.adidas.com.uy/remera-climacool-sereno-3-tiras-adjz0228/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/562855/Remera-Adidas-Climacool-Sereno-3-Tiras---ADJZ0228---1.jpg?v=639277489777000000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1390.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -21047,9 +20930,9 @@
     <item>
       <g:id>4755</g:id>
       <g:title>Short Denim Tiro Medio</g:title>
-      <g:description>UN SHORT DE JEAN HOLGADO CON ESTILO URBANO. Inspirado en la energía y la estética de las comunidades de Estados Unidos, el short de jean de tiro medio de adidas lleva el estilo urbano un paso más allá. Combina el denim clásico con un corte holgado y actual, cómodo para los días de calor. Variantes disponibles: ADKQ6478-10, ADKQ6478-8, ADKQ6478-6, ADKQ6478-4, ADKQ6478-0, ADKQ6478-2.</g:description>
+      <g:description>UN SHORT DE JEAN HOLGADO CON ESTILO URBANO. Inspirado en la energía y la estética de las comunidades de Estados Unidos, el short de jean de tiro medio de adidas lleva el estilo urbano un paso más allá. Combina el denim clásico con un corte holgado y actual, cómodo para los días de calor. Variantes disponibles: ADKQ6478-8, ADKQ6478-6, ADKQ6478-4, ADKQ6478-0, ADKQ6478-2.</g:description>
       <g:link>https://www.adidas.com.uy/short-denim-tiro-medio-adkq6478/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/565957/Short-Adidas-Denim-Tiro-Medio---ADKQ6478---1.jpg?v=639278727028730000</g:image_link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/565962/Short-Adidas-Denim-Tiro-Medio---ADKQ6478---1.jpg?v=639278727081800000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>5290.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
@@ -21522,19 +21405,6 @@
       <g:price>2490.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Vestimenta &gt; Canguros</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>4794</g:id>
-      <g:title>Remera 3-Stripes</g:title>
-      <g:description>UNA ELEGANTE REMERA DE CORTE CLÁSICO CON LAS ICÓNICAS 3 BANDAS. Adicolor Sport reinventa un clásico con la remera 3-Stripes, donde la comodidad diaria se une al icónico legado de adidas. Hecha para la comodidad, es tu prenda imprescindible desde primera hora hasta la noche, tanto si vas al gimnasio como si salís a tomar algo o la combinás en capas en días más frescos. Las atrevidas 3 bandas en las mangas aportan ese inconfundible toque deportivo, mientras que el corte clásico y el cuello redondo mantienen el estilo relajado y fácil de llevar. Variantes disponibles: ADKE3537-S.</g:description>
-      <g:link>https://www.adidas.com.uy/remera-3-stripes-adke3537/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/567507/Remera-Adidas-3-Stripes---ADKE3537---1.jpg?v=639298392750630000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>2190.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -23270,9 +23140,9 @@
     <item>
       <g:id>4932</g:id>
       <g:title>Short Seasonal Essentials Satin</g:title>
-      <g:description>UN SHORT DE RASO LIVIANO Y CON BRILLO. El short Seasonal Essentials de raso le da un aire elegante a tu look deportivo de verano. Su corte holgado y la cintura elástica lo hacen cómodo, y el tejido liviano es ideal para los días de calor. Variantes disponibles: ADKS7930-L, ADKS7930-M, ADKS7930-S, ADKS7930-XS, ADKS7930-2XS.</g:description>
+      <g:description>UN SHORT DE RASO LIVIANO Y CON BRILLO. El short Seasonal Essentials de raso le da un aire elegante a tu look deportivo de verano. Su corte holgado y la cintura elástica lo hacen cómodo, y el tejido liviano es ideal para los días de calor. Variantes disponibles: ADKS7930-M, ADKS7930-S, ADKS7930-XS, ADKS7930-2XS.</g:description>
       <g:link>https://www.adidas.com.uy/short-seasonal-essentials-satin-adks7930/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/573777/Short-Adidas-Seasonal-Essentials-Satin---ADKS7930---0.jpg?v=639312990011730000</g:image_link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/573778/Short-Adidas-Seasonal-Essentials-Satin---ADKS7930---0.jpg?v=639312990044830000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2190.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
@@ -23329,19 +23199,6 @@
       <g:price>4590.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Vestimenta &gt; Camperas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>4937</g:id>
-      <g:title>Pantalón Seasonal Essentials Satin</g:title>
-      <g:description>UN PANTALÓN DE RASO HOLGADO CON UN BRILLO SUTIL. El pantalón Seasonal Essentials de raso le da un aire elegante a tu look deportivo. Su corte holgado y la cintura elástica lo hacen cómodo, y el tejido liviano cae muy bien. Variantes disponibles: ADKV6852-S, ADKV6852-XS.</g:description>
-      <g:link>https://www.adidas.com.uy/pantalon-seasonal-essentials-satin-adkv6852/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/573855/Pantal-oacute-n-Adidas-Seasonal-Essentials-Satin---ADKV6852---0.jpg?v=639312991143870000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>3390.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Pantalones</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -23517,7 +23374,7 @@
     <item>
       <g:id>4951</g:id>
       <g:title>Championes Adizero Dropset Pro Trainer</g:title>
-      <g:description>VELOCIDAD Y ESTABILIDAD PARA ENTRENAR SIN LÍMITES. Los championes de training Adizero Dropset Pro están inspirados en atletas profesionales, para que rindas al máximo tanto en el gimnasio como el día de la carrera. La capellada de malla técnica con zonas de apoyo y la tecnología Climacool te mantienen fresca, y la suela con caucho Continental™ te da un agarre confiable. Variantes disponibles: ADKH6712-6, ADKH6712-7, ADKH6712-8, ADKH6712-5-, ADKH6712-6-, ADKH6712-7-, ADKH6712-8-.</g:description>
+      <g:description>VELOCIDAD Y ESTABILIDAD PARA ENTRENAR SIN LÍMITES. Los championes de training Adizero Dropset Pro están inspirados en atletas profesionales, para que rindas al máximo tanto en el gimnasio como el día de la carrera. La capellada de malla técnica con zonas de apoyo y la tecnología Climacool te mantienen fresca, y la suela con caucho Continental™ te da un agarre confiable. Variantes disponibles: ADKH6712-6, ADKH6712-7, ADKH6712-8, ADKH6712-5-, ADKH6712-6-, ADKH6712-7-.</g:description>
       <g:link>https://www.adidas.com.uy/championes-adizero-dropset-pro-trainer-adkh6712/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/574356/Championes-Adidas-Adizero-Dropset-Pro-Trainer---ADKH6712---0.jpg?v=639313173856370000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -24323,7 +24180,7 @@
     <item>
       <g:id>5015</g:id>
       <g:title>Championes Handball Spezial</g:title>
-      <g:description>UN ÍCONO DE 1979 CON ACTITUD VINTAGE Y COMODIDAD ACTUAL. Inspirados en el modelo original de 1979, los championes Handball Spezial reinterpretan el estilo retro con una mezcla de actitud vintage y comodidad de hoy. La capellada de gamuza, las 3 Tiras y la suela de goma les dan un look tan atemporal como actual, fácil de combinar con cualquier outfit. Variantes disponibles: ADLB5349-9, ADLB5349-7-, ADLB5349-8, ADLB5349-7, ADLB5349-5-, ADLB5349-8-, ADLB5349-6-, ADLB5349-6.</g:description>
+      <g:description>UN ÍCONO DE 1979 CON ACTITUD VINTAGE Y COMODIDAD ACTUAL. Inspirados en el modelo original de 1979, los championes Handball Spezial reinterpretan el estilo retro con una mezcla de actitud vintage y comodidad de hoy. La capellada de gamuza, las 3 Tiras y la suela de goma les dan un look tan atemporal como actual, fácil de combinar con cualquier outfit. Variantes disponibles: ADLB5349-9, ADLB5349-7-, ADLB5349-8, ADLB5349-7, ADLB5349-8-, ADLB5349-6-, ADLB5349-6.</g:description>
       <g:link>https://www.adidas.com.uy/championes-handball-spezial-adlb5349/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/578117/Championes-Adidas-Handball-Spezial---ADLB5349---0.jpg?v=639324128342800000</g:image_link>
       <g:availability>in_stock</g:availability>
