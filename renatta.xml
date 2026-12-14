@@ -5,6 +5,32 @@
     <link>https://renattandgo.cl</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>8617137143908</g:id>
+      <g:title>TOP ENCAJE BLANCO</g:title>
+      <g:description>Romántico y fresco al estilo Renatta&amp;amp;Go, este top blanco sin mangas tiene puntillas delanteras y botones. En algodón 100%, es suave, liviano y respirable, con fit regular cómodo para el calor. Úsalo con jeans, faldas largas o pantalones de lino y sandalias para un look de verano con un toque femenino y artesanal. Variantes disponibles: XS, S.</g:description>
+      <g:link>https://renattandgo.cl/products/top-puntillas-blanco-57457</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57457-blanco-1.jpg?v=1794396772</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>32990.00 CLP</g:price>
+      <g:brand>Renatta&amp;Go</g:brand>
+      <g:product_type>Tops</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>10329887572068</g:id>
+      <g:title>TOP STRAPLESS COSTURAS</g:title>
+      <g:description>Para destacar en tus salidas, Renatta&amp;amp;Go propone este top strapless verde con brillo, costuras marcadas y elástico en la espalda. En viscosa y poliamida, es suave y de buen calce, pensado para mantenerse en su lugar con comodidad. Úsalo con pantalones de tiro alto, faldas midi o jeans y tacos para un look de noche con un toque sofisticado. Variantes disponibles: XS, M, L.</g:description>
+      <g:link>https://renattandgo.cl/products/top-palabra-de-honor-costuras-1</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57441-verde-1.jpg?v=1794396764</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>45990.00 CLP</g:price>
+      <g:brand>Renatta&amp;Go</g:brand>
+      <g:product_type>Tops</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>8513268318308</g:id>
       <g:title>AROS LARGOS CÍRCULOS</g:title>
       <g:description>Elegantes y modernos como los accesorios de renatta&amp;amp;go, estos aros largos dorados tienen formas circulares y cierre de mariposa. En latón 100%, son resistentes, livianos y con un brillo dorado que destaca el rostro. Úsalos con vestidos, blusas lisas o poleras básicas para un look de día o de fiesta con un toque geométrico. Variantes disponibles: U.</g:description>
@@ -159,20 +185,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8513277395044</g:id>
-      <g:title>BLUSA NIDO DE ABEJA CUELLO ESTAMPADA</g:title>
-      <g:description>Con la mirada vintage de renatta&amp;amp;go, esta blusa granate de manga larga con estampado floral tiene nido de abeja y cuello alto. En algodón con elastano, es suave, cómoda y con leve elasticidad, con manga larga que abriga con ligereza. Úsala con jeans, pantalones de pana o faldas largas para un look casual de otoño.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-nido-de-abeja-cuello-estampada-granate-57015</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57015-granate-1.jpg?v=1795523852</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>49990.00 CLP</g:price>
-      <g:sale_price>39990.00 CLP</g:sale_price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8513258913892</g:id>
       <g:title>BLUSA RAYAS VUELO</g:title>
       <g:description>Con el gusto por el color de renatta&amp;amp;go, esta blusa morada a rayas de manga larga tiene volante en el cuello y botones delanteros. En algodón 100%, es suave, fresca y respirable, con un volante que suaviza el escote. Úsala con jeans, pantalones blancos o faldas lisas para un look casual con un toque vintage y femenino. Variantes disponibles: M.</g:description>
@@ -202,7 +214,7 @@
     <item>
       <g:id>10329888784484</g:id>
       <g:title>BLUSA MANGA CORTA RAYAS</g:title>
-      <g:description>Romántica y versátil al estilo renatta&amp;amp;go, esta blusa azul oscuro de manga corta tiene cuello alto y volantes en las mangas. En algodón, poliéster y elastano, es cómoda, fresca y con leve elasticidad. Úsala con jeans, pantalones blancos o faldas midi para un look de oficina o casual con un toque femenino. Variantes disponibles: XS, S, L.</g:description>
+      <g:description>Romántica y versátil al estilo renatta&amp;amp;go, esta blusa azul oscuro de manga corta tiene cuello alto y volantes en las mangas. En algodón, poliéster y elastano, es cómoda, fresca y con leve elasticidad. Úsala con jeans, pantalones blancos o faldas midi para un look de oficina o casual con un toque femenino. Variantes disponibles: XS, S.</g:description>
       <g:link>https://renattandgo.cl/products/blusa-manga-corta-rayas</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57993-azul-oscuro-1.jpg?v=1795523958</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -440,22 +452,10 @@
       <g:link>https://renattandgo.cl/products/falda-canesu-asimetrico</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57337-verde-oscuro-1.jpg?v=1795523848</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>26390.00 CLP</g:price>
+      <g:price>32990.00 CLP</g:price>
+      <g:sale_price>26390.00 CLP</g:sale_price>
       <g:brand>Renatta Chile</g:brand>
       <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329812435044</g:id>
-      <g:title>PAREO ESTAMPADO AFRICANO CON FRANJA</g:title>
-      <g:description>El espíritu viajero de renatta&amp;amp;go se siente en este pareo beige con estampado de inspiración africana y cenefa en los costados. En algodón 100%, es liviano, suave y de secado rápido, con forma rectangular que puedes anudar como falda, vestido o pañuelo. Úsalo sobre tu traje de baño con sandalias para un look de playa con un toque étnico.</g:description>
-      <g:link>https://renattandgo.cl/products/pareo-estampado-africano-cenefa</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/56949-beige-1.jpg?v=1795000536</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Pareos</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -766,19 +766,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>10329784942692</g:id>
-      <g:title>PAREO ESTAMPADO CÍRCULOS CON FRANJA</g:title>
-      <g:description>El espíritu viajero de renatta&amp;amp;go se siente en este pareo café con estampado de círculos y cenefa en los costados. En algodón 100%, es liviano, suave y de secado rápido, con forma rectangular que puedes anudar como falda, vestido o pañuelo. Úsalo sobre tu traje de baño con sandalias y sombrero para un look de playa con un toque bohemio.</g:description>
-      <g:link>https://renattandgo.cl/products/pareo-estampado-circulos-cenefa</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/56951-marron-1.jpg?v=1795000519</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Pareos</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>10329806078052</g:id>
       <g:title>TOP CORSET MANGA CORTA ESTAMPADO</g:title>
       <g:description>Romántico y favorecedor al estilo renatta&amp;amp;go, este top corsetero beige con estampado floral tiene mangas cortas abullonadas. En algodón 100%, es suave, fresco y respirable, con un corte tipo corsé que entalla la cintura. Úsalo con jeans, faldas largas o pantalones blancos para un look de verano con un toque vintage y femenino. Variantes disponibles: XS, S.</g:description>
@@ -1033,32 +1020,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57786-1-6a0d5793-2fe8-47a2-9ad6-bcf41e156c8e.jpg?v=1790687008</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329886359652</g:id>
-      <g:title>BLUSA MANGAS CALADAS</g:title>
-      <g:description>Romántica y fresca como el verano de renatta&amp;amp;go, esta blusa blanca sin mangas tiene volante y troquelados. En algodón 100%, es suave, respirable y liviana, con calados que aportan textura y un volante que suma movimiento. Úsala con jeans, pantalones de lino o faldas largas y sandalias para un look de verano artesanal.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-mangas-troqueladas-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-58040-1-2a54cd8a-e8d8-4491-a1a8-770aa9d0aa1e.jpg?v=1790687241</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329869877348</g:id>
-      <g:title>BLUSA MANGAS CALADAS</g:title>
-      <g:description>Romántica y fresca como el verano de renatta&amp;amp;go, esta blusa azul claro sin mangas tiene volante y troquelados. En algodón 100%, es suave, liviana y respirable, con calados que aportan textura y ligereza. Úsala con jeans blancos, pantalones de lino o faldas largas y sandalias para un look de verano con un toque femenino.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-mangas-troqueladas</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-58041-1-97cb3a81-0749-4ded-b4b1-881b1388717a.jpg?v=1790687019</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Blusas</g:product_type>
       <g:condition>new</g:condition>
@@ -1327,7 +1288,7 @@
     <item>
       <g:id>8715459756132</g:id>
       <g:title>TOP TIRITAS DETALLE ONDAS</g:title>
-      <g:description>Fresco y delicado como el verano de renatta&amp;amp;go, este top azul oscuro de tiritas en viscosa y lino tiene detalle de ondas. Es liviano, respirable y con caída suave, con ondas que aportan textura y un aire romántico. Úsalo con pantalones de lino, faldas largas o jeans blancos y sandalias para un look de verano con un toque femenino. Variantes disponibles: XS, S, M, L.</g:description>
+      <g:description>Fresco y delicado como el verano de renatta&amp;amp;go, este top azul oscuro de tiritas en viscosa y lino tiene detalle de ondas. Es liviano, respirable y con caída suave, con ondas que aportan textura y un aire romántico. Úsalo con pantalones de lino, faldas largas o jeans blancos y sandalias para un look de verano con un toque femenino. Variantes disponibles: XS, S, L.</g:description>
       <g:link>https://renattandgo.cl/products/top-tirantes-detalle-ondas</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57642-azul-oscuro-1.jpg?v=1794396932</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2729,19 +2690,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>10329883148388</g:id>
-      <g:title>BLUSA MANGA CORTA</g:title>
-      <g:description>Romántica y fresca al estilo renatta&amp;amp;go, esta blusa blanca de manga corta tiene textura nido de abeja en cuello y mangas. En algodón con elastano, es suave, respirable y con leve elasticidad, con detalles que aportan un aire delicado. Úsala con jeans, faldas midi o pantalones de lino para un look casual de verano con un toque femenino.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-manga-corta</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57808-1-dc29868e-27da-49ce-b954-5881e922d7d5.jpg?v=1790687113</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>10329716228196</g:id>
       <g:title>TOP TEJIDO MANGA CORTA CALADOS DELANTEROS</g:title>
       <g:description>Con el gusto por el color de renatta&amp;amp;go, este top de punto coral de manga corta tiene troquelados delanteros. En acrílico 100%, es suave, liviano y cómodo, con calados que aportan textura y dejan respirar la piel. Úsalo con jeans, pantalones blancos o faldas midi para un look casual de primavera con un toque retro y alegre. Variantes disponibles: L, XL.</g:description>
@@ -2783,10 +2731,10 @@
     <item>
       <g:id>10329882951780</g:id>
       <g:title>TOP BOTONES FORRADOS VUELO</g:title>
-      <g:description>Con la esencia romántica de renatta&amp;amp;go, este top sin mangas en algodón 100% suma botones forrados a tono y un sutil vuelo en cuello, sisas y bastilla. Es fresco, liviano y respirable, y su blanco luminoso lo vuelve un básico con encanto para el verano. Úsalo con jeans, pantalones de lino o faldas midi para un look casual con un toque femenino. Variantes disponibles: L.</g:description>
+      <g:description>Con la esencia romántica de renatta&amp;amp;go, este top sin mangas en algodón 100% suma botones forrados a tono y un sutil vuelo en cuello, sisas y bastilla. Es fresco, liviano y respirable, y su blanco luminoso lo vuelve un básico con encanto para el verano. Úsalo con jeans, pantalones de lino o faldas midi para un look casual con un toque femenino.</g:description>
       <g:link>https://renattandgo.cl/products/top-botones-forrados-volante</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57773-1-dfc87dc4-5ecd-4359-8888-90df6b227019.jpg?v=1790687102</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>32990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Tops</g:product_type>
@@ -2937,19 +2885,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>10329875972196</g:id>
-      <g:title>TOP STRAPLESS COSTURAS</g:title>
-      <g:description>Para tus salidas, renatta&amp;amp;go propone este top strapless café con brillo, costuras marcadas y elástico en la espalda. En viscosa y poliamida, es suave, con brillo sutil y buen calce, pensado para mantenerse en su lugar. Úsalo con pantalones de tiro alto, faldas midi o jeans y tacos para un look de noche con un toque elegante.</g:description>
-      <g:link>https://renattandgo.cl/products/top-palabra-de-honor-costuras</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57710-marron-1.jpg?v=1794396866</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>45990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>10329891143780</g:id>
       <g:title>TOP TEJIDO MANGA CORTA CALADOS DELANTEROS</g:title>
       <g:description>Con la textura artesanal de renatta&amp;amp;go, este top de punto verde de manga corta tiene troquelados delanteros. En acrílico 100%, es suave, liviano y cómodo, con calados que aportan textura y dejan respirar la piel. Úsalo con jeans, pantalones blancos o faldas midi para un look casual de primavera con un toque retro y alegre. Variantes disponibles: XS, S, XL.</g:description>
@@ -3015,19 +2950,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>10329888915556</g:id>
-      <g:title>TOP TIRITAS ESCOTE ESPALDA</g:title>
-      <g:description>Para tus salidas de verano, renatta&amp;amp;go propone este top de gasa granate de tiritas con escote en la espalda con botones. En poliéster 100%, es liviano, fluido y fácil de cuidar, con una espalda que suma un detalle sensual. Úsalo con pantalones blancos, faldas lisas o jeans y sandalias de taco para un look de noche con un toque romántico.</g:description>
-      <g:link>https://renattandgo.cl/products/top-tirantes-escote-espalda</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-58023-1-48336e99-3fb3-403f-9337-bd3ee6f95ce5.jpg?v=1790687405</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>45990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>10329798770788</g:id>
       <g:title>POLERA TIRITAS RAYAS</g:title>
       <g:description>Fresca y relajada al estilo renatta&amp;amp;go, esta polera de tiritas a rayas café y blanco combina viscosa y elastano. Es suave, elástica y liviana, con un calce que acompaña la figura y un estampado atemporal. Úsala con jeans, faldas lisas o pantalones de lino y sandalias para un look casual de verano con un toque marinero. Variantes disponibles: XS, S, M, L, XL.</g:description>
@@ -3063,19 +2985,6 @@
       <g:price>12990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Pendientes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329789857892</g:id>
-      <g:title>FALDA FLUIDA RAYAS</g:title>
-      <g:description>Con el gusto por el color de renatta&amp;amp;go, esta falda larga amarilla a rayas tiene caída fluida y pretina elasticada. En viscosa, lyocell y lino, es liviana, fresca y suave, con largo maxi que aporta movimiento. Úsala con poleras blancas, tops de tiritas o blusas lisas y sandalias para un look de verano con un toque bohemio y alegre.</g:description>
-      <g:link>https://renattandgo.cl/products/falda-fluida-rayas</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57803-1-b71f37a5-ebbb-4a4e-a790-e97632e4bb52.jpg?v=1790686929</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Faldas</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3171,19 +3080,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>10329885999204</g:id>
-      <g:title>TOP CUELLO SUBIDO LÁGRIMA ESTAMPADO FLORAL</g:title>
-      <g:description>Con la mirada original de renatta&amp;amp;go, este top sin mangas color crudo con estampado floral tiene cruce delantero con ribete y cuello alto con botón y lágrima. En poliéster 100%, es liviano, fluido y fácil de cuidar. Úsalo con pantalones de vestir, jeans o faldas midi para un look de oficina de verano con un toque sofisticado.</g:description>
-      <g:link>https://renattandgo.cl/products/top-cuello-subido-lagrima-estampado-floral</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-58061-1-dd99c4a8-3985-4345-b2f5-3c9f91e62b09.jpg?v=1790687230</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>49990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>10329889472612</g:id>
       <g:title>CHAQUETA BOTONES TAPETA ESTAMPADO</g:title>
       <g:description>Con un aire utilitario muy renatta&amp;amp;go, esta chaqueta estampada en tonos verdes tiene botones delanteros y tapas en los hombros. En algodón 100%, es cómoda, resistente y respirable, ideal para la media estación. Úsala con jeans, pantalones rectos o vestidos lisos y botines para un look casual con un toque urbano y colorido. Variantes disponibles: XS, S.</g:description>
@@ -3230,19 +3126,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57068-1-5092b29b-9a04-481d-b51d-71ed5173b4a9.jpg?v=1790686991</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329884688484</g:id>
-      <g:title>TOP FRUNCIDOS BOTONES</g:title>
-      <g:description>Femenino y versátil al estilo renatta&amp;amp;go, este top café sin mangas tiene volantes, fruncidos y botones delanteros. En viscosa y nylon, es suave, fluido y liviano, con fruncidos que entallan y volantes que aportan movimiento. Úsalo con jeans, pantalones de lino o faldas midi para un look casual de verano con un toque romántico.</g:description>
-      <g:link>https://renattandgo.cl/products/top-fruncidos-botones</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57735-1-f96e8d58-93ef-482a-a23b-216a98db4bff.jpg?v=1790687177</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Tops</g:product_type>
       <g:condition>new</g:condition>
@@ -3360,19 +3243,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57765-1-b3a69b02-abf8-40cf-84b3-ec909bb5e61a.jpg?v=1790687282</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>45990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329882886244</g:id>
-      <g:title>BLUSA ESCOTE CUADRADO ENCAJE</g:title>
-      <g:description>Romántica y fresca al estilo renatta&amp;amp;go, esta blusa blanca de manga francesa tiene escote cuadrado y puntillas. En algodón 100%, es suave, respirable y cómoda, con un escote que estiliza el cuello y puntillas de acabado delicado. Úsala con jeans, faldas largas o pantalones de lino para un look casual de verano con un toque vintage.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-escote-cuadrado-puntillas-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57511-1-93e600c9-9cd2-4a09-b456-bc9716ec3830.jpg?v=1790687099</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Blusas</g:product_type>
       <g:condition>new</g:condition>
@@ -3576,7 +3446,7 @@
     <item>
       <g:id>10329713082468</g:id>
       <g:title>BLUSA ENCAJE VUELO DELANTERO</g:title>
-      <g:description>Romántica y fresca al estilo renatta&amp;amp;go, esta blusa rosa tiene puntillas, volante en delantero y cuello y botones. En algodón 100%, es suave, liviana y respirable, con detalles que aportan un acabado artesanal. Úsala con jeans, pantalones blancos o faldas lisas para un look casual de verano con un toque vintage y femenino. Variantes disponibles: XS, S, M, L, XL.</g:description>
+      <g:description>Romántica y fresca al estilo renatta&amp;amp;go, esta blusa rosa tiene puntillas, volante en delantero y cuello y botones. En algodón 100%, es suave, liviana y respirable, con detalles que aportan un acabado artesanal. Úsala con jeans, pantalones blancos o faldas lisas para un look casual de verano con un toque vintage y femenino. Variantes disponibles: XS, S, M, L.</g:description>
       <g:link>https://renattandgo.cl/products/blusa-puntillas-volante-delantero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57766-1-62f4f40f-cea5-4a1b-8546-ca2f289c8376.jpg?v=1790686772</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3602,7 +3472,7 @@
     <item>
       <g:id>10329713311844</g:id>
       <g:title>JEANS DESFLECADOS RAYAS</g:title>
-      <g:description>Colores, texturas y actitud: así son estos jeans multicolor de renatta&amp;amp;go, con rayas estampadas y bastilla y bolsillos desflecados. En algodón con elastano, son cómodos, resistentes y con leve elasticidad para el uso diario. Úsalos con poleras lisas, blusas blancas y zapatillas para un look casual de verano con un toque setentero y divertido. Variantes disponibles: 32, 38, 42.</g:description>
+      <g:description>Colores, texturas y actitud: así son estos jeans multicolor de renatta&amp;amp;go, con rayas estampadas y bastilla y bolsillos desflecados. En algodón con elastano, son cómodos, resistentes y con leve elasticidad para el uso diario. Úsalos con poleras lisas, blusas blancas y zapatillas para un look casual de verano con un toque setentero y divertido. Variantes disponibles: 32, 42.</g:description>
       <g:link>https://renattandgo.cl/products/jeans-desflecados-rayas</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57680-1-8a2651ab-d6c1-4bcd-96c9-88cfa8bf2a0f.jpg?v=1790686792</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3665,19 +3535,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8715461984356</g:id>
-      <g:title>TOP TEJIDO DETALLES ONDULADOS</g:title>
-      <g:description>Con el cuidado por los tejidos que distingue a renatta&amp;amp;go, este top de punto beige de tiritas en viscosa y lino tiene ribetes ondulados. Es liviano, de caída suave y textura natural, fresco sobre la piel en los días de sol. Úsalo con pantalones de lino, faldas de gasa o shorts claros para un look de verano con un toque romántico.</g:description>
-      <g:link>https://renattandgo.cl/products/top-punto-detalles-ondulados-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57701-1-2a51850c-9a4f-4dd5-824f-5954b71678e6.jpg?v=1788358900</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>45990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>10329889931364</g:id>
       <g:title>JEANS BRILLOS LATERALES</g:title>
       <g:description>Para brillar con estilo, como propone renatta&amp;amp;go, estos jeans antracita tienen detalles de brillo en los costados. En algodón 100%, son resistentes y cómodos, con la textura clásica del denim y un toque luminoso. Úsalos con poleras negras, blusas lisas o sweaters y botines para un look de noche con un toque rockero. Variantes disponibles: 32, 34, 36, 38, 40, 42.</g:description>
@@ -3687,19 +3544,6 @@
       <g:price>65990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Pantalones</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329889734756</g:id>
-      <g:title>TOP CUELLO SUBIDO LÁGRIMA RAYAS</g:title>
-      <g:description>Con la mirada original de renatta&amp;amp;go, este top sin mangas blanco a rayas negras tiene cruce delantero con ribete y cuello alto con botón y lágrima. En viscosa, poliéster y lino, es liviano, fresco y de caída suave. Úsalo con pantalones negros, jeans o faldas lisas para un look de oficina de verano con un toque gráfico.</g:description>
-      <g:link>https://renattandgo.cl/products/top-cuello-subido-lagrima-rayas</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57718-1-f8416c42-3837-4a05-bdec-6963be1aef4e.jpg?v=1790687465</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>49990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3795,19 +3639,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8715459264612</g:id>
-      <g:title>CAMISA MANGA CORTA CALADOS</g:title>
-      <g:description>Con el gusto artesanal de renatta&amp;amp;go, esta camisa café de manga corta tiene troquelados y botones delanteros. En algodón 100%, es suave, fresca y respirable, con calados que aportan textura y ligereza. Úsala con jeans, pantalones blancos o faldas largas para un look casual de verano con un toque bohemio.</g:description>
-      <g:link>https://renattandgo.cl/products/camisa-manga-corta-troquelados</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57693-1-83cf2f65-ba49-48bb-aef1-fb97b51eed0f.jpg?v=1788358825</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8683517345892</g:id>
       <g:title>CAMISA MANGA CORTA CALADOS</g:title>
       <g:description>El gusto artesanal de renatta&amp;amp;go aparece en esta camisa blanca de manga corta con troquelados y botones delanteros. En algodón 100%, es suave, fresca y respirable, con calados que aportan textura y ligereza. Úsala con jeans, pantalones de lino o faldas largas para un look casual de verano con un toque bohemio. Variantes disponibles: BLANCO / M.</g:description>
@@ -3886,32 +3717,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8683517149284</g:id>
-      <g:title>BLUSA NIDO DE ABEJA BOTONES DELANTERO</g:title>
-      <g:description>Romántica y fresca como el ADN de renatta&amp;amp;go, esta blusa blanca sin mangas tiene textura nido de abeja, volantes y botones delanteros. En algodón 100%, es suave, respirable y liviana, con volantes que aportan movimiento. Úsala con jeans, faldas largas o pantalones de lino para un look casual de verano con un toque femenino.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-nido-de-abeja-botones-delantero-blanco-57598</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57598-1-9fc5c93b-f929-4bb8-b2e5-751d7dcd68c8.jpg?v=1787088696</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8715459887204</g:id>
-      <g:title>TOP CORSET STRAPLESS</g:title>
-      <g:description>Romántico y favorecedor al estilo renatta&amp;amp;go, este top corsetero strapless morado con estampado floral tiene cortes que entallan la silueta. En algodón 100%, es suave, fresco y respirable, con un corte tipo corsé que marca la cintura. Úsalo con jeans, faldas lisas o pantalones blancos para un look de verano con un toque femenino.</g:description>
-      <g:link>https://renattandgo.cl/products/top-corsetero-palabra-de-honor</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57616-1-c5434168-e45f-4502-a540-43a655e96188.jpg?v=1788358847</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>10329890717796</g:id>
       <g:title>PANTALÓN ÉTNICO TYE DYE</g:title>
       <g:description>Colores y espíritu libre: así es este pantalón largo multicolor de renatta&amp;amp;go con estampado étnico tie dye, cierre y botón. En algodón 100%, es fresco, cómodo y respirable, perfecto para los días de calor. Úsalo con poleras blancas, tops lisos y sandalias planas para un look de verano con un toque bohemio y festivalero. Variantes disponibles: 32, 34, 36, 38, 40, 42.</g:description>
@@ -3938,19 +3743,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8715457626212</g:id>
-      <g:title>FALDA COSTURAS CONTRASTE</g:title>
-      <g:description>Versátil y luminosa al estilo renatta&amp;amp;go, esta falda larga color crudo tiene costuras en contraste. En poliéster 100%, es liviana, fácil de cuidar y con caída fluida, con costuras que aportan un detalle gráfico y un largo maxi que estiliza. Úsala con poleras básicas, blusas o sweaters finos y sandalias o zapatillas para un look casual moderno.</g:description>
-      <g:link>https://renattandgo.cl/products/falda-costuras-contraste</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57633-1-4ec57f42-549d-4ca5-9445-f4dc608ddedd.jpg?v=1788358792</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Faldas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8715459919972</g:id>
       <g:title>VESTIDO ELASTICADO VUELOS</g:title>
       <g:description>Romántico y veraniego al estilo renatta&amp;amp;go, este vestido largo azul a rayas combina nido de abeja en el busto y volantes en las tiritas y la falda. En algodón y poliéster, es liviano, cómodo y fácil de cuidar, con un fruncido que se ajusta al cuerpo. Úsalo con sandalias planas y un sombrero para un look de verano con un toque femenino. Variantes disponibles: AZUL / S, AZUL / M.</g:description>
@@ -3973,19 +3765,6 @@
       <g:price>32990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>TOPS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8715461886052</g:id>
-      <g:title>TOP ESCOTE EN V VUELOS</g:title>
-      <g:description>Romántico y fresco como el ADN de renatta&amp;amp;go, este top blanco tiene escote en V y volantes en el delantero y las mangas. En algodón 100%, es suave, liviano y respirable, con volantes que aportan movimiento. Úsalo con jeans, faldas largas o pantalones de lino y sandalias para un look de verano con un toque femenino.</g:description>
-      <g:link>https://renattandgo.cl/products/top-escote-pico-volantes</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57631-1-20634d4b-d335-4d27-bdf2-f86109a6fd5b.jpg?v=1788358897</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4133,19 +3912,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8617139404900</g:id>
-      <g:title>POLERA HALTER CRUZADA BLANCO</g:title>
-      <g:description>Coqueta y fresca como el verano de renatta&amp;amp;go, esta polera blanca tiene escote halter con lazo al cuello, cruce delantero y elástico en la bastilla. En algodón con elastano, es suave y cómoda, con un calce que marca la silueta. Úsala con jeans, faldas de color o shorts y sandalias para un look de verano con un toque sensual. Variantes disponibles: L.</g:description>
-      <g:link>https://renattandgo.cl/products/camiseta-halter-cruzada-blanco-57562</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57562-1-40b87d2a-b50f-40ae-ab97-a5a657b9ca00.jpg?v=1783454463</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>25990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Camisetas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8617142026340</g:id>
       <g:title>PANTALÓN PRETINA LAZADA BANDANA AZUL</g:title>
       <g:description>Fiel a la frescura de renatta&amp;amp;go, este pantalón wide leg con estampado bandana azul tiene doble pretina y lazo lateral. En algodón 100%, es cómodo y respirable, con tiro medio y largo completo que estilizan la silueta. Úsalo con poleras blancas, tops lisos y sandalias para un look de verano con un toque marinero y relajado. Variantes disponibles: 34, 36, 38, 40.</g:description>
@@ -4172,19 +3938,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8617138520164</g:id>
-      <g:title>TOP TEJIDO DETALLE RIB MORADO</g:title>
-      <g:description>Con el gusto por el color de renatta&amp;amp;go, este top de punto morado sin mangas tiene escote redondo y terminaciones acanaladas. En algodón y acrílico, es suave, cómodo y ligeramente abrigador, con fit regular que acompaña la figura. Úsalo con jeans, pantalones grises o faldas midi para un look casual de media estación con un toque alegre.</g:description>
-      <g:link>https://renattandgo.cl/products/top-punto-detalle-rib-morado-57603</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57603-1-335bf808-0c01-4315-a205-19f8e48c4a1e.jpg?v=1783454465</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8617137078372</g:id>
       <g:title>POLERA ABERTURA ESPALDA BLANCO</g:title>
       <g:description>Un básico con detalle, al estilo renatta&amp;amp;go: esta polera blanca sin mangas tiene abertura en la espalda y botón en el cuello. En algodón 100%, es suave, respirable y cómoda, con una espalda descubierta que suma un toque especial. Úsala con jeans, faldas largas o pantalones de lino para un look de verano con un toque femenino. Variantes disponibles: S, XL.</g:description>
@@ -4207,19 +3960,6 @@
       <g:price>32990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Camisetas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8715458773092</g:id>
-      <g:title>BLUSA CRUZADA VUELOS</g:title>
-      <g:description>Femenina y fresca al estilo renatta&amp;amp;go, esta blusa blanca sin mangas tiene escote en V cruzado y volantes. En algodón 100%, es suave, respirable y liviana, con escote cruzado que estiliza el torso y volantes que suman movimiento. Úsala con jeans, pantalones de lino o faldas midi para un look casual de verano con un toque romántico.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-cruzada-volantes</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57601-1-3df45ee8-870a-4c57-8f56-118dbfe220a0.jpg?v=1788358809</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4265,7 +4005,7 @@
     <item>
       <g:id>10329888489572</g:id>
       <g:title>FALDA FLUIDA SATINADA</g:title>
-      <g:description>Elegante y cómoda al estilo renatta&amp;amp;go, esta falda fluida satinada café tiene pretina elasticada. En poliéster 100%, es suave, con brillo sutil y caída fluida, con un largo que aporta movimiento. Úsala con sweaters, blusas o poleras básicas y tacos o zapatillas para un look de oficina o de salida con un toque sofisticado. Variantes disponibles: S, M.</g:description>
+      <g:description>Elegante y cómoda al estilo renatta&amp;amp;go, esta falda fluida satinada café tiene pretina elasticada. En poliéster 100%, es suave, con brillo sutil y caída fluida, con un largo que aporta movimiento. Úsala con sweaters, blusas o poleras básicas y tacos o zapatillas para un look de oficina o de salida con un toque sofisticado. Variantes disponibles: M.</g:description>
       <g:link>https://renattandgo.cl/products/falda-fluida-satinada-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57525-1-b5612bfa-7fac-4c4a-9b5f-0b98be58c1df.jpg?v=1790687378</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4406,19 +4146,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8617138225252</g:id>
-      <g:title>TOP VUELO ESTAMPADO MORADO</g:title>
-      <g:description>Para tus noches de fiesta, renatta&amp;amp;go propone este top crop morado de tiritas estampado, con vuelo en la bastilla y cierre con lágrima y botón. En poliéster con fibras metalizadas, es liviano y con brillo sutil. Combínalo con la pieza a tono para un total look de fiesta, o úsalo con jeans y tacos para un estilo coqueto.</g:description>
-      <g:link>https://renattandgo.cl/products/top-vuelo-estampado-morado-57520</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57520-1-57e5c365-8400-4f11-b035-7a3d30501c38.jpg?v=1783454459</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>45990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8617138847844</g:id>
       <g:title>POLERA TIRITAS BOTONES BLANCO</g:title>
       <g:description>Un básico con detalle, muy renatta&amp;amp;go: esta polera blanca de tiritas con cuello redondo tiene botones delanteros. En algodón 100%, es suave, fresca y respirable, ideal para los días de calor. Úsala con jeans, shorts o faldas largas y sandalias para un look casual de verano con un toque relajado y luminoso. Variantes disponibles: XS.</g:description>
@@ -4428,19 +4155,6 @@
       <g:price>25990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Camisetas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8683517706340</g:id>
-      <g:title>BLUSA VUELO CUELLO CUADRILLÉ</g:title>
-      <g:description>Con la mirada vintage de renatta&amp;amp;go, esta blusa café de cuadros vichy tiene cuello amplio con volante y botones delanteros. En poliéster y algodón, es suave, cómoda y fácil de cuidar, con manga larga y un cuello que aporta un aire retro. Úsala con jeans, pantalones lisos o faldas midi para un look casual de otoño femenino.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-volante-cuello-vichy-marron-57546</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57546-1-b8759399-e046-47ce-b44b-699a2ebc6099.jpg?v=1787088741</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4521,32 +4235,6 @@
       <g:price>75990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Faldas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8617138389092</g:id>
-      <g:title>POLERA MANGA CORTA ELASTICADA AZUL MARINO</g:title>
-      <g:description>Un básico con detalle, al estilo renatta&amp;amp;go: esta polera azul marino de manga corta con cuello redondo tiene elásticos fruncidos. En algodón 100%, es suave, respirable y cómoda, con fruncidos que marcan la silueta. Úsala con jeans, faldas blancas o pantalones de lino para un look casual de verano con un toque marinero.</g:description>
-      <g:link>https://renattandgo.cl/products/camiseta-manga-corta-gomas-azul-marino-57444</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57444-1-1c8d886c-e546-4cc6-adb1-45cf3c15c7a5.jpg?v=1783454407</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Camisetas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8617139798116</g:id>
-      <g:title>POLERA MANGA CORTA ELASTICADA BLANCO</g:title>
-      <g:description>Un básico con detalle, al estilo renatta&amp;amp;go: esta polera blanca de manga corta con cuello redondo tiene elásticos fruncidos. En algodón 100%, es suave, respirable y cómoda, con fruncidos que marcan la silueta. Úsala con jeans, faldas de color o pantalones de lino para un look casual de verano con un toque femenino.</g:description>
-      <g:link>https://renattandgo.cl/products/camiseta-manga-corta-gomas-blanco-57443</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57443-1-fda56932-7f82-4c98-a201-a26f28435821.jpg?v=1783454442</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Camisetas</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4644,19 +4332,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8617137537124</g:id>
-      <g:title>VESTIDO JAPO CUADROS ROSA</g:title>
-      <g:description>Fresco y femenino como el verano de renatta&amp;amp;go, este vestido largo rosa de cuadros tiene manga corta, cuello mao y lazos delanteros. En lyocell y poliéster, es suave, liviano y de caída fluida, con largo maxi que estiliza la figura. Úsalo con sandalias planas o zapatillas blancas para un look de verano con un toque romántico.</g:description>
-      <g:link>https://renattandgo.cl/products/vestido-japo-cuadros-rosa-57440</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57440-1-7c4161ac-bc59-42e3-81a1-9839aaa01eb5.jpg?v=1783454384</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>75990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Vestidos</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8617141862500</g:id>
       <g:title>TOP ENCAJE CAFÉ</g:title>
       <g:description>Romántico y fresco al estilo renatta&amp;amp;go, este top café sin mangas tiene puntillas delanteras y botones. En algodón 100%, es suave, liviano y respirable, con fit regular cómodo para el calor. Úsalo con jeans, faldas largas o pantalones de lino y sandalias para un look de verano con un toque femenino y artesanal. Variantes disponibles: XS.</g:description>
@@ -4697,19 +4372,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8617141895268</g:id>
-      <g:title>TOP LAZADA GRIS OSCURO</g:title>
-      <g:description>Romántico y fácil de llevar, como el ADN de renatta&amp;amp;go, este top antracita de manga corta tiene escote redondo y lazo delantero a tono. En algodón 100%, es suave, fresco y respirable, con fit regular cómodo para el día a día. Úsalo con jeans, faldas largas o pantalones de lino para un look casual con un toque femenino. Variantes disponibles: S.</g:description>
-      <g:link>https://renattandgo.cl/products/top-lazada-antracita-57456</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57456-1-55f310ec-8983-4921-acb5-3b570d84a24e.jpg?v=1783454455</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8643850535012</g:id>
       <g:title>BLUSA ESCOTE NIDO DE ABEJA</g:title>
       <g:description>Romántica y versátil al estilo renatta&amp;amp;go, esta blusa blanca de manga larga tiene escote con nido de abeja. En algodón 100%, es suave, fresca y respirable, con un escote fruncido que aporta textura y un aire delicado. Úsala con jeans, faldas largas o pantalones de lino para un look casual de media estación con un toque bohemio. Variantes disponibles: S, XL.</g:description>
@@ -4745,19 +4407,6 @@
       <g:price>39990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8617138126948</g:id>
-      <g:title>TOP LAZADA BLANCO</g:title>
-      <g:description>Romántico y fácil de llevar, como el ADN de renatta&amp;amp;go, este top blanco de manga corta tiene escote redondo y lazo delantero a tono. En algodón 100%, es suave, fresco y respirable, con fit regular cómodo para el calor. Úsalo con jeans, faldas largas o pantalones de lino para un look casual de verano con un toque femenino.</g:description>
-      <g:link>https://renattandgo.cl/products/top-lazada-blanco-57455</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57455-1-af21c5c7-c87e-4367-ac39-0046c624e6a4.jpg?v=1783454451</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Tops</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4934,19 +4583,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8715461525604</g:id>
-      <g:title>CINTURÓN PIEL LISO HEBILLA</g:title>
-      <g:description>Clásico y versátil como los accesorios de renatta&amp;amp;go, este cinturón liso negro de cuero tiene hebilla plateada. En cuero 100%, es resistente, flexible y durable, con un diseño liso que combina con todo tu clóset. Úsalo con jeans, pantalones de vestir o vestidos para marcar la cintura en un look casual o de oficina atemporal.</g:description>
-      <g:link>https://renattandgo.cl/products/cinturon-piel-liso-hebilla</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57348-1-4ce9a7e0-c1ec-49ed-ae35-3f18fbc316e7.jpg?v=1788358882</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Cinturones</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>10329885147236</g:id>
       <g:title>FALDA FLUIDA</g:title>
       <g:description>Elegante y fluida, como la versión más sobria de renatta&amp;amp;go, esta falda larga negra tiene cierre lateral. En rayón 100%, es suave, liviana y de caída fluida, con largo maxi que aporta movimiento y estiliza. Úsala con poleras básicas, tops de tiritas o sweaters finos y sandalias o botines para un look versátil con un toque minimalista. Variantes disponibles: XS, S, M, L, XL.</g:description>
@@ -5008,19 +4644,6 @@
       <g:price>65990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Tops</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8662222995556</g:id>
-      <g:title>POLERA TANK VUELO</g:title>
-      <g:description>Un básico con encanto, al estilo renatta&amp;amp;go: esta polera tank color topo tiene volante en cuello y sisas. En algodón con elastano, es suave, fresca y con leve elasticidad, con volantes que suman un detalle romántico. Úsala con jeans, shorts o faldas y sandalias para un look casual de verano con un toque delicado.</g:description>
-      <g:link>https://renattandgo.cl/products/camiseta-tank-volante-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57406-1-1fb18f34-4b92-4f76-a1f9-a85ff7e7efea.jpg?v=1785932193</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Camisetas</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5345,7 +4968,7 @@
     <item>
       <g:id>10329891176548</g:id>
       <g:title>PANTALÓN ESTRELLAS TRASERAS</g:title>
-      <g:description>Un color que marca presencia, muy renatta&amp;amp;go: estos jeans fucsia tienen costura delantera y estrellas pespunteadas en la parte trasera. En algodón con elastano, son cómodos, resistentes y con leve elasticidad. Úsalos con poleras blancas, blusas lisas o sweaters neutros y zapatillas para un look casual con un toque juvenil y atrevido. Variantes disponibles: 32, 34, 36, 38, 40, 42.</g:description>
+      <g:description>Un color que marca presencia, muy renatta&amp;amp;go: estos jeans fucsia tienen costura delantera y estrellas pespunteadas en la parte trasera. En algodón con elastano, son cómodos, resistentes y con leve elasticidad. Úsalos con poleras blancas, blusas lisas o sweaters neutros y zapatillas para un look casual con un toque juvenil y atrevido. Variantes disponibles: 32, 34, 36, 38, 40.</g:description>
       <g:link>https://renattandgo.cl/products/pantalon-estrellas-traseras-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57228-1-4d59e5e2-eae0-45ae-b9f0-bbaa1a5b7446.jpg?v=1790687557</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5392,20 +5015,6 @@
       <g:price>25990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Camisetas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8513267040356</g:id>
-      <g:title>CARTERA MINI TACHAS</g:title>
-      <g:description>Con la actitud rockera de renatta&amp;amp;go, esta cartera mini negra de cuero tiene asa larga y tachuelas. En cuero 100%, es resistente, durable y con tachuelas que aportan carácter, ideal para llevar lo esencial. Úsala cruzada o al hombro con jeans, vestidos o looks de noche para un estilo casual con un toque sofisticado.</g:description>
-      <g:link>https://renattandgo.cl/products/bolso-mini-tachuelas-negro-57227</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57227-1-a7fd4899-33e2-4e56-bf2c-d431d6c772ba.jpg?v=1776176066</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>49990.00 CLP</g:price>
-      <g:sale_price>39990.00 CLP</g:sale_price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Mini</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5550,7 +5159,7 @@
     <item>
       <g:id>10329815056484</g:id>
       <g:title>JEANS VIVO CONTRASTE</g:title>
-      <g:description>Con detalles que marcan la diferencia, como le gustan a renatta&amp;amp;go, estos jeans wide leg beige tienen ribete en contraste y presillas con botón en la pretina. En algodón 100%, son resistentes y cómodos, con una pierna ancha que estiliza. Úsalos con blusas blancas, poleras de color y sandalias para un look de verano con un toque original. Variantes disponibles: 34, 36, 38, 40.</g:description>
+      <g:description>Con detalles que marcan la diferencia, como le gustan a renatta&amp;amp;go, estos jeans wide leg beige tienen ribete en contraste y presillas con botón en la pretina. En algodón 100%, son resistentes y cómodos, con una pierna ancha que estiliza. Úsalos con blusas blancas, poleras de color y sandalias para un look de verano con un toque original. Variantes disponibles: 36, 38, 40.</g:description>
       <g:link>https://renattandgo.cl/products/jeans-vivo-contraste</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57253-1-b45b1365-c5a3-4584-a8ea-6adeaf81e9eb.jpg?v=1790686958</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5597,19 +5206,6 @@
       <g:sale_price>26390.00 CLP</g:sale_price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Camisetas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329884786788</g:id>
-      <g:title>JEANS BORDADOS FLORES LATERALES</g:title>
-      <g:description>Con alma bohemia, renatta&amp;amp;go presenta estos jeans wide leg azules con flores en los costados, cierre y botón delantero. En algodón 100%, son resistentes, cómodos y con la textura clásica del denim, con una pierna ancha que estiliza la silueta. Úsalos con poleras blancas, blusas lisas y sandalias para un look de verano con un toque romántico y artesanal.</g:description>
-      <g:link>https://renattandgo.cl/products/jeans-bordados-flores-laterales</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57252-1-27b5bf35-b76b-4614-b365-45a192f72b33.jpg?v=1790687190</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>75990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Pantalones</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -6649,7 +6245,7 @@
     <item>
       <g:id>10329890521188</g:id>
       <g:title>BLUSA CUADRILLÉ CONTRASTE</g:title>
-      <g:description>Con la mirada retro de renatta&amp;amp;go, esta blusa de manga corta combina cuadros vichy en blanco, negro y rosa con puntillas negras. En algodón 100%, es suave, fresca y respirable, con detalles que aportan un acabado delicado. Úsala con jeans, faldas negras o pantalones blancos para un look casual con un toque vintage. Variantes disponibles: XS, L.</g:description>
+      <g:description>Con la mirada retro de renatta&amp;amp;go, esta blusa de manga corta combina cuadros vichy en blanco, negro y rosa con puntillas negras. En algodón 100%, es suave, fresca y respirable, con detalles que aportan un acabado delicado. Úsala con jeans, faldas negras o pantalones blancos para un look casual con un toque vintage. Variantes disponibles: XS.</g:description>
       <g:link>https://renattandgo.cl/products/blusa-cuadros-vichy-contraste</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-56948-1-bd856ce1-287a-45b6-95ea-d4873f0096da.jpg?v=1790687502</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -6890,19 +6486,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>10329888850020</g:id>
-      <g:title>CAMISA SIN MANGAS PLIEGUES</g:title>
-      <g:description>Fiel a la naturalidad de renatta&amp;amp;go, esta camisa blanca sin mangas se define por los pliegues en los hombros y la botonadura delantera. En algodón 100%, es fresca, suave y respirable, con una estructura que le da un aire pulcro y elegante. Úsala con pantalones de lino, jeans o faldas midi para un look de oficina de verano con un toque sofisticado.</g:description>
-      <g:link>https://renattandgo.cl/products/camisa-sin-mangas-pliegues-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/56882-blanco-1.jpg?v=1796914003</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8617136259172</g:id>
       <g:title>BLUSA TEJIDO RÚSTICO MANGA ABULLONADA BLANCA</g:title>
       <g:description>Con la textura natural que distingue a renatta&amp;amp;go, esta blusa blanca en tejido rústico tiene mangas cortas abullonadas. En poliéster 100%, es liviana, fácil de cuidar y mantiene su forma, con mangas con volumen que suman un aire femenino. Úsala con jeans, faldas largas o pantalones de lino para un look casual de verano con un toque bohemio. Variantes disponibles: S.</g:description>
@@ -6956,19 +6539,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8617139732580</g:id>
-      <g:title>CAMISA SIN MANGAS PLIEGUES ESTAMPADO FLORAL FUCSIA</g:title>
-      <g:description>Con el gusto por el color de renatta&amp;amp;go, esta camisa sin mangas fucsia con estampado floral tiene pliegues en los hombros y botones delanteros. En algodón 100%, es fresca, suave y respirable, con una estructura que le da un aire pulcro. Úsala con pantalones blancos, jeans o faldas lisas para un look de verano con un toque alegre.</g:description>
-      <g:link>https://renattandgo.cl/products/camisa-sin-mangas-pliegues-estampado-floral-fucsia-56880</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-56880-1-47370eae-ba15-4169-8fd8-63c92b675a16.jpg?v=1783453867</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8617141534820</g:id>
       <g:title>LLAVERO BORLAS MULTICOLOR</g:title>
       <g:description>Alegre y original como los accesorios de renatta&amp;amp;go, este llavero largo multicolor tiene borlas de colores. En vidrio, acero y algodón, es resistente, liviano y con borlas que aportan movimiento y color. Úsalo colgado en tu cartera, mochila o llavero para sumar un detalle divertido con un toque bohemio a tu día a día. Variantes disponibles: U.</g:description>
@@ -6988,19 +6558,6 @@
       <g:link>https://renattandgo.cl/products/blusa-pliegues-delanteros-botones</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-56877-1-0bd33888-1ed0-4027-b64d-96df78e9e514.jpg?v=1790686795</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329714458724</g:id>
-      <g:title>BLUSA SIN MANGAS PECHERA</g:title>
-      <g:description>La mirada vintage de renatta&amp;amp;go se nota en esta blusa café sin mangas con pechera de volantes y pliegues, cuello camisero con vuelo y botones. En algodón 100%, es suave, fresca y respirable, con detalles que aportan textura. Úsala con pantalones de vestir, jeans o faldas midi para un look de oficina con un toque romántico.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-sin-mangas-pechera</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-56875-1-4c1bc807-d8ae-451d-a435-d70b7e691dab.jpg?v=1790686842</g:image_link>
-      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Blusas</g:product_type>
@@ -7323,19 +6880,6 @@
       <g:price>39990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Pantalones</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>10329886163044</g:id>
-      <g:title>BLUSA MANGA CORTA ENCAJE DELANTERO</g:title>
-      <g:description>Romántica y delicada al estilo renatta&amp;amp;go, esta blusa rosa palo de manga corta tiene puntillas, cuello redondo y cierre trasero con lágrima y botón. En algodón 100%, es suave, fresca y respirable, con detalles que aportan un acabado artesanal. Úsala con jeans, faldas blancas o pantalones de lino para un look casual con un toque vintage.</g:description>
-      <g:link>https://renattandgo.cl/products/blusa-manga-corta-puntillas-delantero</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-56847-1-7cee2e17-942e-4424-ac29-e212e9fa12cf.jpg?v=1790687237</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>32990.00 CLP</g:price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Blusas</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -8400,20 +7944,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8513269760100</g:id>
-      <g:title>CINTURÓN PIEL APLIQUES</g:title>
-      <g:description>Con el espíritu bohemio de renatta&amp;amp;go, este cinturón de cuero azul petróleo tiene apliques y tachuelas plata vieja. En cuero 100%, es resistente, flexible y durable, con detalles que aportan un acabado artesanal. Úsalo con jeans, vestidos largos o pantalones de lino para un look casual con un toque colorido y rockero.</g:description>
-      <g:link>https://renattandgo.cl/products/cinturon-apliques-azul-oscuro-56307</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-56307-1-bbbe7d73-0087-4c53-82ca-d9be22a8bf79.jpg?v=1776176136</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>31990.00 CLP</g:sale_price>
-      <g:brand>Renatta&amp;Go</g:brand>
-      <g:product_type>Cinturones</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8513286013028</g:id>
       <g:title>CINTURÓN PIEL PLACAS</g:title>
       <g:description>Con el espíritu bohemio de renatta&amp;amp;go, este cinturón café de cuero tiene apliques metálicos. En cuero 100%, es resistente, flexible y durable, con placas que aportan brillo y personalidad. Úsalo con jeans, vestidos largos o pantalones de lino para marcar la cintura en un look casual con un toque artesanal y moderno. Variantes disponibles: 80, 85, 90.</g:description>
@@ -8811,7 +8341,8 @@
       <g:link>https://renattandgo.cl/products/top-corsetero-2</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57343-beige-1.jpg?v=1794396718</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>26390.00 CLP</g:price>
+      <g:price>32990.00 CLP</g:price>
+      <g:sale_price>26390.00 CLP</g:sale_price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
