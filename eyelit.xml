@@ -423,7 +423,7 @@
       <g:availability>in_stock</g:availability>
       <g:price>65000.00 ARS</g:price>
       <g:brand>Eyelit</g:brand>
-      <g:product_type>Pijamas</g:product_type>
+      <g:product_type>N/A</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -576,7 +576,7 @@
     <item>
       <g:id>7773193306225</g:id>
       <g:title>Bóxer de algodón 651</g:title>
-      <g:description>Algodón de tacto suave, resistente, transpirable y duradero. Acompaña cada movimiento sin ajustar ni generar roces, con apertura en la bragueta. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: gris / L00, gris / M00, gris / XL0, gris / XXL, azul marino / L00, azul marino / XL0.</g:description>
+      <g:description>Algodón de tacto suave, resistente, transpirable y duradero. Acompaña cada movimiento sin ajustar ni generar roces, con apertura en la bragueta. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: gris / L00, gris / XL0, gris / XXL, azul marino / L00, azul marino / XL0.</g:description>
       <g:link>https://eyelit.com.ar/products/boxer-de-algodon-651</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0651P0A.12.2.jpg?v=1784913223</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1963,7 +1963,7 @@
     <item>
       <g:id>7488153452657</g:id>
       <g:title>Bóxer de algodón 525</g:title>
-      <g:description>Tejido de algodón elastizado, suave y de calce parejo. Se adapta al cuerpo con libertad de movimiento, sin apriete ni roces. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: gris / L00, gris / M00, gris / S00, gris / XL0, gris / XXL, azul marino / L00, azul marino / M00, azul marino / S00, azul marino / XL0, azul marino / XXL, negro / L00, negro / M00, negro / S00, negro / XL0, negro / XXL.</g:description>
+      <g:description>Tejido de algodón elastizado, suave y de calce parejo. Se adapta al cuerpo con libertad de movimiento, sin apriete ni roces. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: gris / L00, gris / M00, gris / S00, gris / XL0, azul marino / L00, azul marino / M00, azul marino / S00, azul marino / XL0, azul marino / XXL, negro / L00, negro / M00, negro / S00, negro / XL0, negro / XXL.</g:description>
       <g:link>https://eyelit.com.ar/products/boxer-de-algodon-525</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0525P0A.12.2.jpg?v=1758291226</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3962,7 +3962,7 @@
     <item>
       <g:id>4576896942193</g:id>
       <g:title>Soquete de vestir 3371</g:title>
-      <g:description>Tejido de algodón suave, resistente y duradero. De calce firme, no se resbala ni aprieta el pie. En color liso, una opción práctica para sumar variedad al cajón de medias. Cómodo para el uso diario, en casa o al aire libre. Variantes disponibles: azul marino / 000, negro / 000, marron / 000, beige / 000, gris jaspe / 000, Habano / 000.</g:description>
+      <g:description>Tejido de algodón suave, resistente y duradero. De calce firme, no se resbala ni aprieta el pie. En color liso, una opción práctica para sumar variedad al cajón de medias. Cómodo para el uso diario, en casa o al aire libre. Variantes disponibles: azul marino / 000, negro / 000, marron / 000, beige / 000, gris jaspe / 000.</g:description>
       <g:link>https://eyelit.com.ar/products/3371-soquete-algodon-de-vestir</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/products/3371P2G.08.1.jpg?v=1621895479</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4256,7 +4256,7 @@
     <item>
       <g:id>4640825770097</g:id>
       <g:title>Pack X12 Slip 1333</g:title>
-      <g:description>Tejido de tacto suave, resistente y de buena caída. De calce ceñido, acompaña el cuerpo sin marcar. En diseño a rayas, una opción clásica para renovar el cajón sin complicaciones. Cómodo para el uso diario, dentro o fuera de casa. Variantes disponibles: varios / 003, varios / 004, varios / 005, varios / 006.</g:description>
+      <g:description>Tejido de tacto suave, resistente y de buena caída. De calce ceñido, acompaña el cuerpo sin marcar. En diseño a rayas, una opción clásica para renovar el cajón sin complicaciones. Cómodo para el uso diario, dentro o fuera de casa. Variantes disponibles: varios / 003, varios / 004, varios / 005.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x12-slip-de-algodon-1333</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/1333P0X.99.1_0da7426d-4568-4f9a-985a-9c367aa3f4f4.png?v=1727355311</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4639,7 +4639,7 @@
       <g:price>39980.00 ARS</g:price>
       <g:sale_price>37981.00 ARS</g:sale_price>
       <g:brand>Eyelit</g:brand>
-      <g:product_type>Bombacha</g:product_type>
+      <g:product_type>N/A</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
