@@ -58,19 +58,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965349310621</g:id>
-      <g:title>CALCETINES RAYAS BORDADO CALAVERA</g:title>
-      <g:description>Calcetines confeccionados en mezcla de algodón orgánico. Diseño a rayas. Detalle de calavera bordada en contraste. Largo alto.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/65455-scstripes-long-socks-ss26-navy</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65455navy-1-bb186f59-9b21-452f-ba27-76ce4bdc5daf.jpg?v=1786062773</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8948097843357</g:id>
       <g:title>PERFUME SCALPERS CLÁSICO WOMAN 100 ml</g:title>
       <g:description>Eau de Parfum. Fragancia creada especialmente para la colección de mujer de Scalpers: abre con kumquat, pimienta rosa y frambuesa. En el corazón, un acorde floral de peonía rosa y jazmín. El fondo, suave y envolvente, se completa con notas de bayas de vainilla.Su alta concentración de esencia aromática, aporta una fijación notable y una duración prolongada Variantes disponibles: Única.</g:description>
@@ -221,20 +208,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8451003875485</g:id>
-      <g:title>JEANS MOTIVOS ÉTNICOS BORDADOS</g:title>
-      <g:description>Jeans con detalle bordados de motivos étnicos. Confeccionado en 100% Algodón Corte culotte Cierre con botón y cremallera Bolsillos laterales Bolsillos traseros parche Trabillas en cintura Variantes disponibles: MAUVE / 42.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/44516-brodie-etnic-denim-ss24-mauve-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/DMADRE-IDA-SS24-2.jpg?v=1726573605</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>95990.00 CLP</g:price>
-      <g:sale_price>77990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type>Pantalon denim</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965377294493</g:id>
       <g:title>TOP CALADO BORDADOS</g:title>
       <g:description>Top confeccionado en 100% algodón de tejido calado con bordados. Escote recto y tirantes finos ajustables. Estructura ajustada al pecho con vuelo en el cuerpo. Parte trasera ajustable con lazada y elástico. Forro interior. Variantes disponibles: BLACK / L.</g:description>
@@ -242,19 +215,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66354black-1-2f11532d-ddf2-4e3a-b3c2-3c4ad7662358.jpg?v=1786061495</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>69990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965350752413</g:id>
-      <g:title>PANTALÓN LINO BOOTCUT</g:title>
-      <g:description>Pantalón confeccionado en lino. Corte bootcut, relaxed fit. Estampado floral. Cierre oculto con cremallera y corchete. Bolsillos delanteros horizontales. Pinzas traseras.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66640-scprint-linen-bootcut-pant-ss26-multicolor</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66640multicolor-1-c0852f3d-3fbe-40f8-a4cc-acccf441339a.jpg?v=1786060707</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>89990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -388,10 +348,10 @@
     <item>
       <g:id>8849876615325</g:id>
       <g:title>GORRA DENIM EFECTO LAVADO</g:title>
-      <g:description>Gorra de seis paneles con visera. Efecto ligeramente lavado. Ajuste en la parte posterior. Logo en parte frontal y trasera. Variantes disponibles: UNICA.</g:description>
+      <g:description>Gorra de seis paneles con visera. Efecto ligeramente lavado. Ajuste en la parte posterior. Logo en parte frontal y trasera.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/62558-scskullbasic-cap-aw2526-black</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/62558-black-1.jpg?v=1794489193</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
@@ -694,20 +654,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8548222599325</g:id>
-      <g:title>POLERA CELEBRATION LT</g:title>
-      <g:description>Polera Celebration Lt de Scalpers para hombre. Pertenece a la categoría Poleras Manga Corta / Cuello Redondo. Temporada SS26-A. Color: ANTHRACITE. Celebration lt tee , Scalpers es una marca de moda española que ofrece todo tipo de productos para hombres y mujeres. Nos destacamos por nuestro logo de calavera y por nuestro espíritu rebelde. Nuestra ropa está diseñada para ser de un estilo ajustado. Si prefieres un estilo relajado, elige una talla mayor.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/60340-celebration-lt-tee-aw2425-anthracite</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/60340-anthracite-p-1-e700d0b1-d3c1-41d7-b399-fc4a57f63a7c.png?v=1756818558</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>34990.00 CLP</g:price>
-      <g:sale_price>27990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type>Camiseta</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965353930909</g:id>
       <g:title>BOLSO SHOPPER PIEL SERRAJE</g:title>
       <g:description>Bolso shopper confeccionado en 100% serraje. Doble asa de hombro. Cierre doble mediante mosquetón y botón imantado en laterales. Calavera metalizada en frontal. Alto: 56cm / Largo: 32cm / Ancho: 18cm Variantes disponibles: única.</g:description>
@@ -757,20 +703,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>32990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8686848901277</g:id>
-      <g:title>VAQUEROS CULOTTE EFECTO LAVADO</g:title>
-      <g:description>Pantalones Culotte confeccionados en 100% Algodón Orgánico . Dos bolsillos frontales. Dos bolsillos posteriores con solapa. Detalle de costuras. Efecto lavado. Cierre por botón y cremallera en frontal.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/58561-scculotte-washed-denim-pant-ss25-mustard</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/58561-mustard-1.jpg?v=1794491665</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>79990.00 CLP</g:price>
-      <g:sale_price>64990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -3403,7 +3335,7 @@
     <item>
       <g:id>8682507632797</g:id>
       <g:title>POLERÓN CAPUCHA PRINT CREMALLERA</g:title>
-      <g:description>Sudadera con capucha confeccionada en algodón 100% . Cierre con cremallera y detalle de cordones en capucha con ojales a contraste. Regular Fit. Print frontal en pecho y print trasero con contorno bordado. Bolsillos laterales y manga larga con puños acabaos en rib. Variantes disponibles: NAVY / 10, NAVY / 14.</g:description>
+      <g:description>Sudadera con capucha confeccionada en algodón 100% . Cierre con cremallera y detalle de cordones en capucha con ojales a contraste. Regular Fit. Print frontal en pecho y print trasero con contorno bordado. Bolsillos laterales y manga larga con puños acabaos en rib. Variantes disponibles: NAVY / 10.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/57183-scbay-zip-hoodie-kids-ss25-navy</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/76a51efc-5bf5-4ef7-981f-c734a9d62747-57183-navy-p-1.jpg?v=1783034920</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5068,20 +5000,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8852012400797</g:id>
-      <g:title>GORRA DE PANA LOGO</g:title>
-      <g:description>Gorra confeccionada en algodón. Logo bordado a tono en zona delantera y atrás. Tamaño ajustable.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/62563-scskullcorduroy-cap-aw2526-ecru</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/62563-ecru-1.jpg?v=1794489266</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>34990.00 CLP</g:price>
-      <g:sale_price>27990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8548212834461</g:id>
       <g:title>ZAPATOS ANTE CORDONES PIEL</g:title>
       <g:description>Zapatos Ante Cordones Piel de Scalpers para hombre. Pertenece a la categoría Zapatos Hombre / Zapatos Casuales. Temporada AW25. Color: BROWN. Zapatos confeccionados en 100% piel terminada en ante. Cierre con cordones de piel, suela de goma con plataforma y detalle de pespuntes a contraste. , Scalpers es una marca de moda española que ofrece todo tipo de productos para hombres y mujeres. Nos destacamos por nuestro logo de calavera y por nuestro espíritu rebelde. Nuestra ropa está diseñada para ser de un estilo ajustado. Si prefieres un estilo relajado, elige una talla mayor. Variantes disponibles: BROWN / 45.</g:description>
@@ -5208,19 +5126,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66208multicolor-1-1e65a16c-0386-48be-bd45-d0145f495de6.jpg?v=1786061455</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>79990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965373427869</g:id>
-      <g:title>TOALLA LOGO BICOLOR SCALPERS</g:title>
-      <g:description>Toalla de playa bicolor confeccionada en 100% algodón. Detalle calavera y logo a tono. Alto: 180cm / Ancho: 100cm.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/68773-scskull-bicolor-towel-ss26-khaki</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-68773khaki-1-e425148c-53c4-42e3-abaa-9874eb6c0422.jpg?v=1786062368</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>55990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -5955,19 +5860,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965382144157</g:id>
-      <g:title>CAMISA LINO SLIM FIT</g:title>
-      <g:description>Camisa confeccionada en 100% lino. Slim fit. Cuello camisero y manga larga con puños abotonados. Estampado a rayas.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/65567-scsailor-linen-shirt-ss26-navystripes</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65567navyandstripes-1-9ab45a87-c98b-409b-ba5a-082410d3dd61.jpg?v=1786063189</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>89990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965382504605</g:id>
       <g:title>CAMISETA ESTAMPADO CHILLIES</g:title>
       <g:description>Camiseta confeccionada en 100% algodón. Relaxed fit. Cuello redondo y manga corta. Estampado trasero y detalle en el pecho. Variantes disponibles: KHAKI / M, KHAKI / L, KHAKI / XL, KHAKI / XXL.</g:description>
@@ -6215,19 +6107,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965373919389</g:id>
-      <g:title>BOLSO SHOPPER TRENZADO</g:title>
-      <g:description>Bolso tipo shopper trenzado. Doble asa y cierre con cordón. Detalle calavera metálica. Alto: 26cm / Ancho: 35cm/ Profundidad: 12cm/ Asa: 70cm.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66516-scraf-sp-bag-ss26-black</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66516black-1-372b3772-6d38-4af3-8b6b-47e7e4eea388.jpg?v=1790335247</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>99990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965374247069</g:id>
       <g:title>POLERA ALGODÓN BOLSILLO</g:title>
       <g:description>Polera confeccionada en 100% algodón de tejido texturizado. Cuello de polo con botones. Manga larga. Bolsillo delantero tipo parche. Variantes disponibles: NAVY / S.</g:description>
@@ -6412,10 +6291,10 @@
     <item>
       <g:id>8965369102493</g:id>
       <g:title>BOLSO SHOPPER CONTRASTE</g:title>
-      <g:description>Bolso shopper confeccionado en algodón con detalles en piel a contraste. Doble asa. Cierre con lazada en la parte superior. Bolsillo interior con cremallera. Detalle calavera metálica. Alto: 17cm / Ancho: 34cm / Profundidad: 5.5cm Variantes disponibles: UNICA.</g:description>
+      <g:description>Bolso shopper confeccionado en algodón con detalles en piel a contraste. Doble asa. Cierre con lazada en la parte superior. Bolsillo interior con cremallera. Detalle calavera metálica. Alto: 17cm / Ancho: 34cm / Profundidad: 5.5cm</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/66582-scfab-leather-sp-bag-ss26-natural</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66582natural-1-b568eb5b-fcb2-400e-8379-30d5caa2321d.jpg?v=1790335205</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>99990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
@@ -6599,19 +6478,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-67639navy-1-b62491b1-b28c-4901-88c2-170ab7352872.jpg?v=1786062243</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>69990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965361369245</g:id>
-      <g:title>AMERICANA TRAJE LINO</g:title>
-      <g:description>Americana confeccionada en tejido principal lino de la casa Tes. di Sondrio. Regular fit. Cuello con solapa de muesca y ojal. Manga larga con puño abotonado. Cierre mediante dos botones. Dos bolsillos de parche. Bolsillo interior. Dos aberturas en la parte posterior. Forro interior. Esta prenda forma parte de un traje.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/65339-scfirenze-linen-blazer-ss26-cream</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65339cream-1-6b84c779-b50d-41a8-92db-75e868886edd.jpg?v=1786062285</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>199990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -6865,19 +6731,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965355962525</g:id>
-      <g:title>CARTERA 100% PIEL</g:title>
-      <g:description>Cartera confeccionada en 100% piel. Compartimentos interiores. Detalle logo grabado. Variantes disponibles: UNICA.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/65568-scnicholas-ng-free-wallet-ss26-darkblue</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65568darkandblue-1-5b8aa3eb-5941-4344-b12e-03a2530e1176.jpg?v=1786061725</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>49990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965354127517</g:id>
       <g:title>BLAZER CROP JACQUARD</g:title>
       <g:description>Blazer confeccionada en tejido jacquard. Corte crop, cuello con solapas integrado con el cierre cruzado. Mangas largas, rectas y espalda lisa. Interior forrado. Variantes disponibles: PEACH / XS.</g:description>
@@ -6924,19 +6777,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66377coral-1-7fe6993d-2b45-4026-84ee-807bcf5f1e37.jpg?v=1786060712</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>99990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965353046173</g:id>
-      <g:title>CINTURÓN TRENZADO ELÁSTICO</g:title>
-      <g:description>Cinturón confeccionado en tejido elástico con detalles en ante y hebilla metálica.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/67660-scelastic-suede-belt-ss26-navy</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-67660navy-1-302175f4-bf80-4428-8421-9d9343303046.jpg?v=1786062820</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>69990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -7023,7 +6863,7 @@
     <item>
       <g:id>8965349998749</g:id>
       <g:title>CAMISA LINO LOOSE FIT</g:title>
-      <g:description>Camisa confeccionada en 100% lino. Loose fit. Cuello camisero y manga larga con puños abotonados. Bolsillo delantero tipo parche. Cierre frontal con botones. Variantes disponibles: TAUPE / 40, TAUPE / 41, TAUPE / 42, TAUPE / 43.</g:description>
+      <g:description>Camisa confeccionada en 100% lino. Loose fit. Cuello camisero y manga larga con puños abotonados. Bolsillo delantero tipo parche. Cierre frontal con botones. Variantes disponibles: TAUPE / 40, TAUPE / 42, TAUPE / 43.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/65503-scloose-linen-resort-shirt-ss26-taupe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65503taupe-1-49355c5d-9a6b-44be-b2cc-70fbf7cac8d9.jpg?v=1786062803</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -7190,19 +7030,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965346459805</g:id>
-      <g:title>PANTALÓN DETALLES PERFORADO</g:title>
-      <g:description>Pantalón de traje confeccionado en tejido fluido. Slim fit, tiro medio-alto. Detalles perforados y abalorios en el bajo. Cierre frontal oculto.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66317-scstuds-suit-pant-ss26-ecru</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66317ecru-1-497307ca-1522-474d-ab96-7029d1af999c.jpg?v=1786062725</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>99990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965346558109</g:id>
       <g:title>CARTERA 100% PIEL</g:title>
       <g:description>Cartera confeccionada en 100% piel. Compartimentos interiores. Detalle logo grabado. Variantes disponibles: UNICA.</g:description>
@@ -7223,19 +7050,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66203animalandprint-1-1503adea-a30c-4a69-8384-21652bb859d8.jpg?v=1786061641</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>79990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965345247389</g:id>
-      <g:title>VESTIDO LENCERO DETALLE ENCAJE</g:title>
-      <g:description>Vestido midi lencero. Escote en pico. Tirantes finos. Detalle de encaje.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66631-scinsertlace-dress-ss26-lightyellow</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66631lightandyellow-1-9b0881b4-5c61-443a-9a70-b25f47be8e10.jpg?v=1786062727</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>99990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -7535,19 +7349,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65511mint-1-0ac8eabd-4bf9-4dcc-874b-570e4512e656.jpg?v=1786061027</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>89990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965334139037</g:id>
-      <g:title>FALDA VICHY FRUNCIDA</g:title>
-      <g:description>Falda confeccionada en 100% lino con estampado vichy. Cintura media con fruncido central. Caída recta y abertura delantera central. Pinzas traseras.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66269-sclinencheck-skirt-ss26-camelcheck</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66269camelandcheck-1-c4c3e84d-e86c-4aec-be82-7ad6163834dc.jpg?v=1786062546</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>79990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -8116,20 +7917,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>9051810922653</g:id>
-      <g:title>SNEAKERS ETIQUETA LOGO DETALLES METALIZADOS</g:title>
-      <g:description>Sneakers confeccionadas en piel con detalles metalizados. Cierre con cordones a tono, suela de goma especial y detalle de etiqueta lateral de logo.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/48014-miko-sneakers-woman-aw2425-beigegold</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-48014beigeandgold-1-41b3f6bd-1f61-4ea6-9af4-675737adb6c0.jpg?v=1790010916</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>99990.00 CLP</g:price>
-      <g:sale_price>77990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>9051811086493</g:id>
       <g:title>SNEAKERS ETIQUETA LOGO DETALLES METALIZADOS</g:title>
       <g:description>Sneakers confeccionadas en piel con detalles metalizados. Cierre con cordones a tono, suela de goma especial y detalle de etiqueta lateral de logo. Variantes disponibles: OFF WHITE PINK / 38, OFF WHITE PINK / 37.</g:description>
@@ -8371,19 +8158,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965363564701</g:id>
-      <g:title>CAMISA 100% LINO</g:title>
-      <g:description>Camisa confeccionada en tejido 100% Lino. Manga larga. Cierre mediante abotonadura frontal. Cierre en puños ajustable mediante botón. Monograma bordado en parte frontal. Detalle de etiqueta con logo en lateral.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/57294-scfancy-linen-shirt-ss25-bluecheck</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-57294blueandcheck-1-5be29cef-05bf-403a-a935-ab5459289318.jpg?v=1782366013</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>89990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>9032999567517</g:id>
       <g:title>CORBATA CALAVERAS</g:title>
       <g:description>Corbata con motivo de calaveras confeccionada en tejido 100% seda. Variantes disponibles: UNICA.</g:description>
@@ -8412,7 +8186,7 @@
     <item>
       <g:id>8965385060509</g:id>
       <g:title>BÓXER CALAVERAS</g:title>
-      <g:description>Bóxer confeccionado en 100% algodón . Motivo de calaveras. Cinturilla elástica. Detalle de etiqueta en cintura. *Este producto no tiene cambios ni devoluciones. Variantes disponibles: GREY STRIPES / S, GREY STRIPES / M, GREY STRIPES / L, GREY STRIPES / XL, GREY STRIPES / XXL.</g:description>
+      <g:description>Bóxer confeccionado en 100% algodón . Motivo de calaveras. Cinturilla elástica. Detalle de etiqueta en cintura. *Este producto no tiene cambios ni devoluciones. Variantes disponibles: GREY STRIPES / S, GREY STRIPES / M, GREY STRIPES / L, GREY STRIPES / XXL.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/65430-scskull-boxer-ss26-greystripes</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65430greyandstripes-1-bd4f0081-b504-4e9a-a394-cd0cf39393f1.jpg?v=1786061569</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8568,10 +8342,10 @@
     <item>
       <g:id>8965383520413</g:id>
       <g:title>CAMISETA MANGA CALADA</g:title>
-      <g:description>Camiseta confeccionada en 100% algodón. Cuello redondo y mangas cortas abullonadas con detalles cal a dos. Variantes disponibles: BLACK / XS.</g:description>
+      <g:description>Camiseta confeccionada en 100% algodón. Cuello redondo y mangas cortas abullonadas con detalles cal a dos.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/66219-scemb-puff-tee-ss26-black</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66219black-1-1a0e58f4-57e5-4584-be2d-6941065a70a3.jpg?v=1786060954</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
@@ -9398,19 +9172,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965365465245</g:id>
-      <g:title>BAILARINAS TRENZADAS CONTRASTE</g:title>
-      <g:description>Bailarinas confeccionadas en tejido trenzado bicolor. Cierre con doble hebilla. Ribetes en contraste.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66444-scbicolordoublestrap-slipper-ss26-blacknatural</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66444blackandnatural-1-04077069-6fe5-498a-bb73-c7a5d8c12bd1.jpg?v=1786061363</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>89990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965365792925</g:id>
       <g:title>ZAPATILLAS DEPORTIVAS METALIZADAS</g:title>
       <g:description>Zapatilla confeccionada en mezcla de ante con acabado metalizado. D etalle de logo en lateral y lengüeta. Calavera estampada en talón. Cierre mediante cordones a tono. Variantes disponibles: SILVER / 37, SILVER / 38, SILVER / 39, SILVER / 40, SILVER / 41.</g:description>
@@ -9530,10 +9291,10 @@
     <item>
       <g:id>8965364121757</g:id>
       <g:title>POLO TRICOT BOTONES</g:title>
-      <g:description>Polo confeccionado en mezcla de algodón y lino. Tejido acanalado. Cuello de polo y manga corta. Cierre frontal con botones. Acabados en canalé. Variantes disponibles: NAVY / L.</g:description>
+      <g:description>Polo confeccionado en mezcla de algodón y lino. Tejido acanalado. Cuello de polo y manga corta. Cierre frontal con botones. Acabados en canalé.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/65493-scornos-ss-polo-tricot-ss26-navy</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65493navy-1-7c6b4669-90b5-4391-85dc-e956b69b8278.jpg?v=1786062281</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>89990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
@@ -10310,7 +10071,7 @@
     <item>
       <g:id>8965353668765</g:id>
       <g:title>CAMISETA ALGODÓN REGULAR FIT</g:title>
-      <g:description>Camiseta confeccionada en 100% algodón. Regular fit. Cuello redondo y manga corta. Print trasero y detalle en el pecho. Variantes disponibles: WHITE / 4, WHITE / 6, WHITE / 10, WHITE / 12, WHITE / 14, WHITE / 16.</g:description>
+      <g:description>Camiseta confeccionada en 100% algodón. Regular fit. Cuello redondo y manga corta. Print trasero y detalle en el pecho. Variantes disponibles: WHITE / 4, WHITE / 6, WHITE / 10, WHITE / 14, WHITE / 16.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/65839-scbrand-tee-kids-ss26-white</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65839white-1-b6436ab6-9186-4482-abda-ae74c35a2978.jpg?v=1786062149</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -11095,19 +10856,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66243pink-1-b18dea37-f69c-4093-ac69-481e7a56df12.jpg?v=1786060588</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>49990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965342625949</g:id>
-      <g:title>VESTIDO MIDI ESTAMPADO CUADROS</g:title>
-      <g:description>Vestido midi confeccionado en tejido estampado a cuadros. Cuello redondo y manga corta. Caída fluida. Costura central y cierre con cremallera oculta en la parte trasera.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66601-scchecks-dress-ss26-greencheck</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66601greenandcheck-1-4ff89ef7-9116-4fbb-a5cf-ab8467d26b89.jpg?v=1786061607</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>89990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -11973,20 +11721,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>9033003073693</g:id>
-      <g:title>SNEAKERS ANTE CALAVERA</g:title>
-      <g:description>Sneakers confeccionadas en ante con calavera lateral a tono. Combinación de colores y materiales en el corte. Suela en phylon y TPR. Cierre mediante cordones. Detalle de logo bordado a tono en talón. Etiqueta con logo en lengüeta. Variantes disponibles: OFF WHITE PURPLE / 36, OFF WHITE PURPLE / 37, OFF WHITE PURPLE / 38, OFF WHITE PURPLE / 39, OFF WHITE PURPLE / 40, OFF WHITE PURPLE / 41.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/62005-scharry-sneakers-aw2526-offwhitepurple</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-62005offwhiteandpurple-1-45ac5b06-25b5-4168-8b06-636e4e97bcda.jpg?v=1787926664</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>95990.00 CLP</g:price>
-      <g:sale_price>77990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>9032998977693</g:id>
       <g:title>CORBATA CALAVERAS</g:title>
       <g:description>Corbata con motivo de calaveras confeccionada en tejido 100% seda. Variantes disponibles: UNICA.</g:description>
@@ -12404,19 +12138,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965342462109</g:id>
-      <g:title>VESTIDO PUNTO CALADO</g:title>
-      <g:description>Vestido confeccionado en mezcla de algodón. Slim Fit. Tejido en punto calado. Cuello redondo. Sin mangas. Falda midi. Detalle en pico en cuello y bajos.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66402-scpointelle-knit-dress-ss26-offwhite</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66402offandwhite-1-22e92489-845c-4903-9457-eaafcdd1bcbf.jpg?v=1786060565</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>79990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965343379613</g:id>
       <g:title>CAMISETA BORDADA EFECTO WASHED</g:title>
       <g:description>Camiseta confeccionada en 100% algodón . Cuello redondo acanalado. Regular fit. Efecto lavado. Calavera bordada a contraste en pecho. Variantes disponibles: LIGHT BLUE / L, LIGHT BLUE / XL, LIGHT BLUE / XXL.</g:description>
@@ -12495,19 +12216,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965339414685</g:id>
-      <g:title>VESTIDO MIDI MANGAS ABULLONADAS</g:title>
-      <g:description>Vestido confeccionado en tejido calado con bordados en contraste. Corte midi, regular fit. Escote cuadrado y manga corta abullonada. Cuerpo entallado y falda de caída amplia. Fruncido elástico en la espalda. Cierre con cremallera invisible en el lateral.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66404-scpuff-emb-dress-ss26-offwhite</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66404offandwhite-1-786b2013-c0d6-4eac-9e55-f1f6a82c96b2.jpg?v=1786062643</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>149990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965341380765</g:id>
       <g:title>CAMISETA MANGA SISA PRINT</g:title>
       <g:description>Camiseta confeccionada en 100% algodón. Regular Fit. Cuello redondo y manga sisa. Clavera estampada en la parte delantera. Variantes disponibles: WHITE / XS, WHITE / S, WHITE / L.</g:description>
@@ -12541,19 +12249,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66022duck-1-0d64fec2-2600-4077-a52d-a09ce067954a.jpg?v=1786062506</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965336203421</g:id>
-      <g:title>POLO DE PIQUÉ BORDADO CONTRASTE</g:title>
-      <g:description>Polo de piqué confeccionado en 100% algodón . Manga corta. Regular fit. Tapeta de dos botones. Calavera bordada a tono en pecho. Cuello y puños acanalados.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/65577-scbasic-contrast-polo-ss26-darkduck</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65577darkandduck-1-b66bcfcb-b6be-422c-8184-c304e359dd33.jpg?v=1786061032</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>55990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -12749,19 +12444,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66242white-1-716d9af6-199b-46c7-ad77-51e38c5f827f.jpg?v=1786062714</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>29990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965385093277</g:id>
-      <g:title>TOP ASIMÉTRICO TIE-DYE</g:title>
-      <g:description>Top confeccionado en tejido fluido. Cuello asimétrico. Detalle lazada en cintura. Estampado tie-dye.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66372-sctiedye-print-top-ss26-peach</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66372peach-1-63167a34-301a-45e4-8bd7-12d1244393d3.jpg?v=1786062504</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>69990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -13238,7 +12920,7 @@
     <item>
       <g:id>8965347737757</g:id>
       <g:title>SNEAKERS CUERO CALAVERA</g:title>
-      <g:description>Sneakers confeccionadas en cuero con talón en ante a contraste. Calavera lateral a tono, detalle logo en lengüeta y cierre con cordones. Suela TPR. Variantes disponibles: White Blue / 43, White Blue / 45.</g:description>
+      <g:description>Sneakers confeccionadas en cuero con talón en ante a contraste. Calavera lateral a tono, detalle logo en lengüeta y cierre con cordones. Suela TPR. Variantes disponibles: White Blue / 45.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/61381-scbasket-sneakers-aw2526-whiteblue</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-61381whiteandblue-1-f06cf65f-2376-4dc1-b24a-a91464d232b7.jpg?v=1786062072</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -13589,7 +13271,7 @@
     <item>
       <g:id>8965350949021</g:id>
       <g:title>ZAPATILLA GLITTER ANIMAL PRINT</g:title>
-      <g:description>Zapatillas con glitter y acabados en serraje. Calavera lateral a contraste. Talón con motivo animal print. Lengüeta con logotipo. Cierre mediante cordones a tono. Variantes disponibles: SILVER / 28, SILVER / 32, SILVER / 33, SILVER / 34, SILVER / 35, SILVER / 37.</g:description>
+      <g:description>Zapatillas con glitter y acabados en serraje. Calavera lateral a contraste. Talón con motivo animal print. Lengüeta con logotipo. Cierre mediante cordones a tono. Variantes disponibles: SILVER / 28, SILVER / 32, SILVER / 33, SILVER / 35, SILVER / 37.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/66120-scgala-gliter-sneakers-girls-ss26-silver</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66120silver-1-09a698c6-98a9-4590-981a-56b1e15013a6.jpg?v=1786061706</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -14766,19 +14448,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8965364252829</g:id>
-      <g:title>CHALECO DENIM STUDS</g:title>
-      <g:description>Chaleco denim confeccionado en 100% algodón con detalles de studs. Corte regular fit, manga en sisa, escote de pico y cierre mediante botones ocultos.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66263-scstuds-color-denim-vest-ss26-lightpink</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66263lightandpink-1-3e913b37-6583-4160-a43f-021cac78c2bb.jpg?v=1786061328</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>69990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8965360615581</g:id>
       <g:title>ZAPATILLA CALAVERA LATERAL</g:title>
       <g:description>Zapatilla con calavera lateral a contraste con acabado metalizado. Cierre con cordones a contraste, suela TPR y detalle en lengüeta de etiqueta con logo. Variantes disponibles: BLUE / 37, BLUE / 38, BLUE / 39, BLUE / 40.</g:description>
@@ -14929,19 +14598,6 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-61379white-1-321a08f2-d446-47fb-94f5-3d1aaea328ca.jpg?v=1786061992</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>99990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8965334892701</g:id>
-      <g:title>BOLSO BANDOLERA PIEL RELIEVE</g:title>
-      <g:description>Bolso confeccionado en 100% piel. Estampado en relieve. Forro interior en serraje. Doble correa. Compartimento interior con cierre por cremallera. Calavera metálica en solapa con cierre por botón magnético. Alto: 17cm / Largo: 23cm / Ancho: 7cm</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/66520-sctulum-bag-ss26-black</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66520black-1-1e2f9a12-0d06-4b7d-b420-85c36beb3d42.jpg?v=1790078288</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>159990.00 CLP</g:price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -17096,32 +16752,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8948097450141</g:id>
-      <g:title>PERFUME THE BAND FOR HIM EDP 50 ml</g:title>
-      <g:description>Eau de Parfum. Fragancia floral, ambarada y gourmand: abre con pimienta rosa, pimienta negra y mandarina. En el corazón, rosa turquía, heliotropo y un acorde affogato. El fondo, cálido y envolvente, combina ládano, sándalo y ambertonic.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/99969-perfume-the-band-for-him-edp-50-ml</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/49a60e50ed9d539e-web-1600-3bb66462-6660-4122-a962-824993165da6.jpg?v=1793968257</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>62990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8948097155229</g:id>
-      <g:title>PERFUME HERYTHE WILD FLOW EDP 50 ml</g:title>
-      <g:description>Eau de Parfum. Fragancia floral, amaderada y afrutada: abre con grosella negra, frambuesa y mandarina. En el corazón, orquídea púrpura, flor de dalia y rosa silvestre. El fondo, envolvente y adictivo, combina musgo, ámbar moderno, almizcle y caramelo salado.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/99860-perfume-herythe-wild-flow-edp-50-ml</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-99860transparent-1-26962acb-ecd7-4872-ad07-e1dfa0335cc3.jpg?v=1781205982</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>59990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8948096925853</g:id>
       <g:title>PERFUME BOXING CLUB 125 ml</g:title>
       <g:description>Eau de Parfum. Fragancia fougère, ambarada y especiada: abre con bergamota, pimienta blanca y cardamomo. En el corazón, iris, hojas de violeta y ruibarbo. El fondo, cálido y elegante, combina vetiver, haba tonka y madera de cachemira. Variantes disponibles: Única.</g:description>
@@ -17156,20 +16786,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>65990.00 CLP</g:price>
       <g:sale_price>52990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8548153884829</g:id>
-      <g:title>POLERÓN CALAVERA BORDADO</g:title>
-      <g:description>POLERON CALAVERA BORDADA de Scalpers. Pertenece a la categoría Ropa Hombre / Polerones. Temporada AW25. Color: LIGHT DUCK. Sudadera confeccionada en 100% algodón BCI. Regular fit, cuello redondo y manga larga. Calavera bordada a tono. Scalpers es una marca de moda española que ofrece todo tipo de productos para hombres y mujeres. Nos destacamos por nuestro logo de calavera y por nuestro espíritu rebelde. Nuestra ropa está diseñada para ser de un estilo ajustado. Si prefieres un estilo relajado, elige una talla mayor.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/48439-fade-sweater-aw2425-lightduck</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/48439-light-duck-1.jpg?v=1794487322</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>59990.00 CLP</g:price>
-      <g:sale_price>47090.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -17407,20 +17023,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>24490.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8548179574941</g:id>
-      <g:title>CAMISA CUELLO BOTONES CALAVERA</g:title>
-      <g:description>Camisa confeccionada en 100% algodón . Regular fit, cuello con botones y cierre con botones. Manga larga terminada en puño con botones y bolsillo con calavera a tono.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/48392-new-forest-bd-shirt-aw2425-green</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/fa26fae2-26d7-4916-9a84-9ca16144b949-48392-green-p-1.jpg?v=1741020634</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>64990.00 CLP</g:price>
-      <g:sale_price>50990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -18309,20 +17911,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8548154704029</g:id>
-      <g:title>ZAPATILLAS CALAVERA LATERAL</g:title>
-      <g:description>Sneakers con calavera lateral a contraste confeccionadas en ante y nylon. Cierre con cordones a tono, suela de eva y TPR y detalle en lengüeta de etiqueta con logo.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/48192-harry-sneakers-woman-aw2425-offwhite</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/9e1dfe73-36ec-4102-aaa2-78410f30117b-48192-offwhite-s-1.jpg?v=1776878850</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>89990.00 CLP</g:price>
-      <g:sale_price>73090.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8387015377053</g:id>
       <g:title>SLIP ALGODÓN LISO</g:title>
       <g:description>Calzoncillos tipo slip. Confeccionados en 100% Algodón Cinturilla elástica Detalle de etiqueta con logo *Esta prenda no tiene ni cambios ni devoluciones. Variantes disponibles: WHITE / S, WHITE / XXL.</g:description>
@@ -18407,20 +17995,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8548193173661</g:id>
-      <g:title>PANTALÓN ANKLE FLARE CUADROS</g:title>
-      <g:description>Pantalón de cuadros. Corte Ankle Flare. Cierre con cremallera lateral.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/44801-lime-check-pant-aw2425-lime</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/3c465a90-a362-4dd5-916e-0682e8321a17-44801-lime-p-2.jpg?v=1741019910</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>89990.00 CLP</g:price>
-      <g:sale_price>73090.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8548228366493</g:id>
       <g:title>CHAQUETA BOMBER BOLSILLOS</g:title>
       <g:description>Chaqueta tipo bomber confeccionada en mezcla de algodón, Corte Regular Fit, cuello clásico con doble cierre de cremallera, snaps y botón. Manga larga con ribetes en los puños. Bolsillos con tapeta y botones y entrada lateral. Variantes disponibles: TAUPE / M, TAUPE / L, TAUPE / XXL.</g:description>
@@ -18443,20 +18017,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>89990.00 CLP</g:price>
       <g:sale_price>73090.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8548192780445</g:id>
-      <g:title>CAMISA CALAVERA CUELLO BOTONES</g:title>
-      <g:description>Camisa con calavera bordada a contraste en pecho confeccionada en 100% algodón. Regular fit, cuello con botones y cierre con botones. Manga larga acabada en puño con botones.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/48394-new-oxford-bd-shirt-aw2425-mustardstripes</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/b21c0c19-c5b6-4204-b669-b168531070ae-48394-mustardstripes-p-3.jpg?v=1741019901</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>64990.00 CLP</g:price>
-      <g:sale_price>51990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -18513,20 +18073,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>79990.00 CLP</g:price>
       <g:sale_price>63990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8548254449821</g:id>
-      <g:title>POLO BÁSICO CALAVERA</g:title>
-      <g:description>A veces lo que marca la diferencia no es la tendencia del mes, sino una pieza que sabe ocupar su lugar sin pedir foco. Si cuando quieres solvencia: prendas que funcionan en reuniones y en el after, esta propuesta encaja con la manera Scalpers de entender la ciudad. El polo «Polo Básico Calavera» equilibra lo relajado y lo cuidado: útil, versátil, con aire adulto. El guiño gráfico llega con la contención de quien ya no necesita estridencia para decirse. En Scalpers creemos en el armario como relato corto: pocas piezas, bien elegidas, con actitud.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/48455-basic-polo-i-aw2425-blue</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/8be001bb-9c03-4999-9679-e34c7900f907-48455-blue-p-1.jpg?v=1741019795</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>54990.00 CLP</g:price>
-      <g:sale_price>43990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -20488,20 +20034,6 @@
       <g:sale_price>71990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type>Pantalon</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8471005757597</g:id>
-      <g:title>SWEATER CROCHET</g:title>
-      <g:description>Jersey en crochet. Confeccionado en mezcla de algodón Corte Regular fit Escote de pico Manga larga</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/44409-pointelle-long-jumper-ss24-ecru</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/ed055500-db77-411c-a30b-0f64785afefa-44409-ecru-p-1_dbecdcbb8126123cff6634ecb302b9ec.jpg?v=1742482497</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>79990.00 CLP</g:price>
-      <g:sale_price>64990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type>Jersey</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -27437,7 +26969,7 @@
     <item>
       <g:id>8852026425501</g:id>
       <g:title>SCPLAINASY TEE</g:title>
-      <g:description>Camiseta confeccionada en 100% algodón. Escote asimétrico y manga corta. Acabado en rib en escote. Variantes disponibles: S, M, L, XL.</g:description>
+      <g:description>Camiseta confeccionada en 100% algodón. Escote asimétrico y manga corta. Acabado en rib en escote. Variantes disponibles: M, L, XL.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/62055-scplainasy-tee-aw2526-white</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/bdaefb95-f5a1-401b-8922-3aedef522e95-62055-white-p-2.jpg?v=1786059668</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -28675,19 +28207,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8849538187421</g:id>
-      <g:title>BOXER CALAVERAS</g:title>
-      <g:description>Calzoncillos boxer con estampado de calavera all over. Confeccionados en algodón ligeramente elástico Cinturilla elástica. *Esta prenda no tiene cambio ni devolución. Variantes disponibles: GRIS / S, GRIS / M, GRIS / L, GRIS / XL, GRIS / XXL.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/50487-nos-just-skull-boxer-nos-greymelange</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/50487-greymelange-s-1_e49b485c-5ec3-45dc-9174-dcbb12cdba98-f6317ef3-5463-4a27-9282-f10b764fda79.png?v=1786055970</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8849875894429</g:id>
       <g:title>POLERA TEXTURA</g:title>
       <g:description>Camiseta confeccionada en mezcla de algodón ligeramente elástica con textura crinkle. Corte sim fit, cuello redondo y manga corta con ligera hombrera. Variantes disponibles: PEACH / XS.</g:description>
@@ -29214,20 +28733,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>79990.00 CLP</g:price>
       <g:sale_price>64990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8849536221341</g:id>
-      <g:title>SNEAKERS CALAVERA ANTE</g:title>
-      <g:description>Sneakers con calavera lateral y acabados en ante a contraste. Cierre con cordones a contraste. Talón con detalle de logo engomado a contraste. Etiqueta con logo en lengüeta. Variantes disponibles: KHAKI / 40, KHAKI / 41, KHAKI / 44.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/60976-scharry-sneakers-aw2526-khaki</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-60976khaki-1-6641df6a-d892-4a19-87de-0c88fb4c7f16.jpg?v=1782509503</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>95990.00 CLP</g:price>
-      <g:sale_price>77990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -31207,20 +30712,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>8756489420957</g:id>
-      <g:title>POLERA RÚSTICA RAYAS</g:title>
-      <g:description>Lo que nos define es una elegancia con nervio: ni exhibición, ni timidez. Aquí se nota esa línea, pensada para el día a día real y para esas ocasiones en las que quieres verte tú, no un maniquí. Una polera —polera rústica rayas— para días rápidos, con la calma de quien ya resolvió el fondo del armario. Además, suma un material que atiende a criterios más responsables sin renunciar al tacto, para que el conjunto se sienta resuelto de verdad. El resultado es una pieza que se deja mirar de cerca: proporción cuidada, actitud visible, sin volverse manifiesto. Si algo define a la marca es esa mezcla de respeto por el oficio y ganas de mover la ciudad con estilo.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/55913-scstripes-patch-tee-ss25-melon</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/8cc77137-3a31-48e8-9e50-c027138fb1b7-55913-melon-p-1.jpg?v=1760973535</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>32990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>8754013896861</g:id>
       <g:title>CAMISA RAYAS CLÁSICA</g:title>
       <g:description>Camisa de rayas confeccionada en 100% algodón. Regular fit, cuello italiano y cierre con botones. Manga larga terminada en puño con botones. Variantes disponibles: LIGHT BLUE STRIPES / 38.</g:description>
@@ -31513,7 +31004,7 @@
     <item>
       <g:id>8724090388637</g:id>
       <g:title>BAÑADOR ESTAMPADO FLORES</g:title>
-      <g:description>Bañador confeccionado en tejido técnico. Cintura elástica ajustable con cordón. Bolsillos laterales y detalle de bolsillo trasero de plastrón. Forro interior. Variantes disponibles: LIGHT BLUE / S, LIGHT BLUE / L, LIGHT BLUE / XL, LIGHT BLUE / XXL.</g:description>
+      <g:description>Bañador confeccionado en tejido técnico. Cintura elástica ajustable con cordón. Bolsillos laterales y detalle de bolsillo trasero de plastrón. Forro interior. Variantes disponibles: LIGHT BLUE / S, LIGHT BLUE / L, LIGHT BLUE / XXL.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/57816-scbaker-swimsuit-ss25-lightblue</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/a4453300-2326-4ad4-be3a-f429af168366-57816-lightblue-p-1.jpg?v=1759776674</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -32099,20 +31590,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>79990.00 CLP</g:price>
       <g:sale_price>64990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8697053053085</g:id>
-      <g:title>AMERICANA 100% LINO</g:title>
-      <g:description>Blazer regular fit confeccionada en 100% Lino. Cuello con solapas de pico y manga larga. Bolsillos en pecho y cadera. Cierre frontal de botonadura.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/55719-scmaverick-linen-jacket-ss25-khaki</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/a7fccc35-dc32-4b64-9391-a7e6a390ff98-55719-khaki-s-1.jpg?v=1756910405</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>189990.00 CLP</g:price>
-      <g:sale_price>151990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -32728,20 +32205,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>279990.00 CLP</g:price>
       <g:sale_price>223990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8696433574045</g:id>
-      <g:title>GAFAS DE SOL CALAVERA ESTAMPADO</g:title>
-      <g:description>Gafas de sol. Estampado. Detalle de calavera metalizada a contraste en el lateral de la patilla.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/59939-belleville-02-ss25-2</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-599392-1-9ebfc62a-10d5-4a10-9927-9692d8579c21.jpg?v=1788534636</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>110990.00 CLP</g:price>
-      <g:sale_price>88790.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -33374,7 +32837,7 @@
     <item>
       <g:id>8697007374493</g:id>
       <g:title>SNEAKERS CALAVERA LATERAL</g:title>
-      <g:description>Forma y sujeción en equilibrio, con identidad Scalpers. Sneakers con calavera lateral a contraste confeccionadas en ante y nylon. Cierre con cordones a tono, suela de eva y TPR y detalle en lengüeta de etiqueta personalizada. Sneakers con calavera lateral a contraste confeccionadas en ante y nylon Cierre con cordones a tono, suela de eva y TPR y detalle en lengüeta de etiqueta personalizada Variantes disponibles: INDIGO / 40, INDIGO / 41, INDIGO / 42, INDIGO / 43, INDIGO / 44, INDIGO / 45.</g:description>
+      <g:description>Forma y sujeción en equilibrio, con identidad Scalpers. Sneakers con calavera lateral a contraste confeccionadas en ante y nylon. Cierre con cordones a tono, suela de eva y TPR y detalle en lengüeta de etiqueta personalizada. Sneakers con calavera lateral a contraste confeccionadas en ante y nylon Cierre con cordones a tono, suela de eva y TPR y detalle en lengüeta de etiqueta personalizada Variantes disponibles: INDIGO / 40, INDIGO / 41, INDIGO / 42, INDIGO / 43, INDIGO / 45.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/58018-nos-harry-sneakers-ss25-indigo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/58018-indigo-s-1_a3fab96c-e125-48f7-beb1-fe989586ac5a-376388a3-3c2e-420c-aecf-96f143338a47.png?v=1783034530</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -33615,20 +33078,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
-      <g:brand>scalperscompany</g:brand>
-      <g:product_type></g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>8697005473949</g:id>
-      <g:title>PANTALÓN PINZAS LINO</g:title>
-      <g:description>Pantalón confeccionado en tejido 100% lino. Corte Regular Fit con pinzas, cierre con botón y cremallera y bolsillos laterales. Detalles de trabillas.</g:description>
-      <g:link>https://cl-scalperscompany-com.myshopify.com/products/55720-scfirenze-linnen-pants-ss25-navy</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/96ed5f8b-dbe7-48bc-81da-3d9a8b47b8d8-55720-navy-p-1.jpg?v=1756827615</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>99990.00 CLP</g:price>
-      <g:sale_price>69990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -34342,7 +33791,7 @@
     <item>
       <g:id>8696451203229</g:id>
       <g:title>CAMISA LINO CALAVERA</g:title>
-      <g:description>SCVINTAGE LINEN SE SHIRT de Scalpers para hombre. Pertenece a la categoría Camisas / Camisas casuales. Temporada SS26. Color: LIGHT GREY. Scvintage linen se shirt Scalpers es una marca de moda española que ofrece todo tipo de productos para hombres y mujeres. Nos destacamos por nuestro logo de calavera y por nuestro espíritu rebelde. Variantes disponibles: LIGHT GREY / 39, LIGHT GREY / 40, LIGHT GREY / 41, LIGHT GREY / 44.</g:description>
+      <g:description>SCVINTAGE LINEN SE SHIRT de Scalpers para hombre. Pertenece a la categoría Camisas / Camisas casuales. Temporada SS26. Color: LIGHT GREY. Scvintage linen se shirt Scalpers es una marca de moda española que ofrece todo tipo de productos para hombres y mujeres. Nos destacamos por nuestro logo de calavera y por nuestro espíritu rebelde. Variantes disponibles: LIGHT GREY / 39, LIGHT GREY / 41, LIGHT GREY / 44.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/57298-scvintage-linen-se-shirt-ss25-lightgrey</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/114be970-f911-4c53-bd9e-8bd795ae6025-57298-lightgrey-p-1.jpg?v=1756820944</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -34846,7 +34295,7 @@
     <item>
       <g:id>8696441438365</g:id>
       <g:title>CAMISETA LOGO CONTRASTE</g:title>
-      <g:description>CAMISETA LOGO CONTRASTE de Scalpers para hombre. Pertenece a la categoría Poleras Manga Corta / Cuello Redondo. Temporada SS26. Color: WHITE. Scbrand tee Scalpers es una marca de moda española que ofrece todo tipo de productos para hombres y mujeres. Nos destacamos por nuestro logo de calavera y por nuestro espíritu rebelde. Variantes disponibles: WHITE / M, WHITE / L, WHITE / XL, WHITE / XXL.</g:description>
+      <g:description>CAMISETA LOGO CONTRASTE de Scalpers para hombre. Pertenece a la categoría Poleras Manga Corta / Cuello Redondo. Temporada SS26. Color: WHITE. Scbrand tee Scalpers es una marca de moda española que ofrece todo tipo de productos para hombres y mujeres. Nos destacamos por nuestro logo de calavera y por nuestro espíritu rebelde. Variantes disponibles: WHITE / L, WHITE / XL, WHITE / XXL.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/57922-scbrand-tee-ss25-white</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/743c8f9b-67cc-4112-a406-ec69847062a3-57922-white-p-1.jpg?v=1756818937</g:image_link>
       <g:availability>in_stock</g:availability>
