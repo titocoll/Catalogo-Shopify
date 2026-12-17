@@ -127,19 +127,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15035738718572</g:id>
-      <g:title>Cartera corte oval vanity pequeña blanco crudo</g:title>
-      <g:description>Vanity is a fashion statement. Confeccionada en PU liso color blanco, esta bandolera de Amphora es sinónimo de elegancia y sofisticación. Llena de detalles en dorado, cuenta con espacio suficiente para llevar tus esenciales de manera organizada, sin perder estilo ni durabilidad. Además, incluye mango y strap, para llevarla en la mano o cruzada según tu preferencia. Su diseño elegante y minimalista se adapta a tu rutina diaria, convirtiéndose en la cartera bandolera perfecta para quienes buscan un accesorio diferente y que eleve cualquier look. Vanity no puede faltar en tu colección. Variantes disponibles: Blanco Crudo / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-corte-oval-vanity-pequena-blanco-crudo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423580057-blanco-crudo-1.jpg?v=1796834575</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>38990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>CORTE OVAL</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14693764301164</g:id>
       <g:title>Mochila con tapa bissau mediana blanco crudo</g:title>
       <g:description>Stay light, move free! La mochila Bissau en blanco crudo es un básico que no pasa desapercibido. Su tapa con broche imantado y su interior espacioso hacen de esta mochila un must para el día a día. Los tirantes ajustables permiten llevarla con comodidad, mientras que su color aporta un aire fresco y versátil. ¡Your everyday go-to Variantes disponibles: Blanco Crudo / Unica.</g:description>
@@ -1356,10 +1343,10 @@
     <item>
       <g:id>15257609175404</g:id>
       <g:title>Billetera prisma mediana mix color</g:title>
-      <g:description>Prisma suma el mix color a su formato billetera mediana, un básico fácil de combinar con cualquier look. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Mide 16 x 12 x 2 cm (ancho x alto x fuelle), con cierre y forro interior. Variantes disponibles: Mix Colores / Unica.</g:description>
+      <g:description>Prisma suma el mix color a su formato billetera mediana, un básico fácil de combinar con cualquier look. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Mide 16 x 12 x 2 cm (ancho x alto x fuelle), con cierre y forro interior.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-prisma-mediana-mix-color</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7019554570055-mix-color-1.jpg?v=1796834840</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>21990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
@@ -4689,10 +4676,10 @@
     <item>
       <g:id>15079266845036</g:id>
       <g:title>Cartera bandolera melania mediana negro</g:title>
-      <g:description>De esos modelos que te enamoran por lo simple y minimalista de su look. Te presentamos la bandolera Melania de Trinus, ideal para el día a día en los paseos por la ciudad. En color negro, cuenta con múltiples compartimientos internos y externo, incluso laterales, para llevar todo ordenado y siempre a mano. De tamaño mediana, destaca por sus cierres silver que aporta mayor seguridad y su hanging de colores que no pasa desapercibido. Melania es a todo terreno. Variantes disponibles: Negro / Unica.</g:description>
+      <g:description>De esos modelos que te enamoran por lo simple y minimalista de su look. Te presentamos la bandolera Melania de Trinus, ideal para el día a día en los paseos por la ciudad. En color negro, cuenta con múltiples compartimientos internos y externo, incluso laterales, para llevar todo ordenado y siempre a mano. De tamaño mediana, destaca por sus cierres silver que aporta mayor seguridad y su hanging de colores que no pasa desapercibido. Melania es a todo terreno.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-melania-mediana-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080426360001-negro-1.jpg?v=1796503108</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>36990.00 CLP</g:price>
       <g:sale_price>32990.00 CLP</g:sale_price>
       <g:brand>Trinus</g:brand>
@@ -5251,11 +5238,12 @@
     <item>
       <g:id>15439625585004</g:id>
       <g:title>Billetera prisma mediana</g:title>
-      <g:description> Variantes disponibles: Mix Colores / Unica, Negro / Unica, Rosado / Unica, Azul / Unica, Rojo Tomate / Unica.</g:description>
+      <g:description> Variantes disponibles: Negro / Unica, Rosado / Unica, Azul / Unica, Rojo Tomate / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-prisma-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7019554570055-mix-color-1.jpg?v=1796834840</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>21990.00 CLP</g:price>
+      <g:sale_price>17590.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -8167,10 +8155,10 @@
     <item>
       <g:id>15257618579820</g:id>
       <g:title>Billetera adeline mediana negro</g:title>
-      <g:description>Adeline también viene en formato billetera mediana, en PU negro con cierre y botón, herrajes dorado claro. Un accesorio elegante y práctico. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Negro / Unica.</g:description>
+      <g:description>Adeline también viene en formato billetera mediana, en PU negro con cierre y botón, herrajes dorado claro. Un accesorio elegante y práctico. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-adeline-mediana-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7071553990001-negro-1.jpg?v=1796835873</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>18990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
@@ -18648,7 +18636,7 @@
     <item>
       <g:id>14879319359852</g:id>
       <g:title>Ballerina iris cuero negro</g:title>
-      <g:description>Sandalias Amphora Capri con plataforma de madera y tiras cruzadas, un diseño retro con estilo moderno. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Negro / 35, Negro / 36, Negro / 37, Negro / 38.</g:description>
+      <g:description>Sandalias Amphora Capri con plataforma de madera y tiras cruzadas, un diseño retro con estilo moderno. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Negro / 35, Negro / 36, Negro / 37.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/ballerina-iris-cuero-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/irisz28201-negro-1.jpg?v=1796835536</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -22714,7 +22702,7 @@
     <item>
       <g:id>15261648552300</g:id>
       <g:title>Billetera adeline mediana</g:title>
-      <g:description> Variantes disponibles: Negro / Unica, Café / Unica, Beige Oscuro / Unica, Rojo Oscuro / Unica.</g:description>
+      <g:description> Variantes disponibles: Café / Unica, Beige Oscuro / Unica, Rojo Oscuro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-adeline-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7071553990001-negro-1.jpg?v=1796835873</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -29162,7 +29150,7 @@
     <item>
       <g:id>15217977196908</g:id>
       <g:title>Billetera margot pequeña</g:title>
-      <g:description> Variantes disponibles: Denim / PEQUENA, Negro / PEQUENA, Rojo / PEQUENA.</g:description>
+      <g:description> Variantes disponibles: Denim / Única, Negro / Única, Rojo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-margot-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/margot5531120-azul-jeans-1.jpg?v=1796836098</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -29188,7 +29176,7 @@
     <item>
       <g:id>15217977065836</g:id>
       <g:title>Billetera con cierre exterior jasper pequeña</g:title>
-      <g:description> Variantes disponibles: Fucsia / PEQUENA, Rojo / PEQUENA, Negro / PEQUENA.</g:description>
+      <g:description> Variantes disponibles: Fucsia / Única, Rojo / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-con-cierre-exterior-jasper-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/070045530442-fucsia-1.jpg?v=1796834085</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30525,7 +30513,7 @@
     <item>
       <g:id>15193771802988</g:id>
       <g:title>Billetera margot pequeña rojo</g:title>
-      <g:description>Margot es una billetera pequeña en rojo, ese básico compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Un básico infaltable que combina organización y estilo en un solo accesorio. Variantes disponibles: Rojo / PEQUENA.</g:description>
+      <g:description>Margot es una billetera pequeña en rojo, ese básico compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Un básico infaltable que combina organización y estilo en un solo accesorio. Variantes disponibles: Rojo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-margot-pequena-rojo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/margot5531140-rojo-1.jpg?v=1796835856</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30564,7 +30552,7 @@
     <item>
       <g:id>15193771639148</g:id>
       <g:title>Billetera margot pequeña negro</g:title>
-      <g:description>Margot es una billetera pequeña en negro, ese básico compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Un básico infaltable que combina organización y estilo en un solo accesorio. Variantes disponibles: Negro / PEQUENA.</g:description>
+      <g:description>Margot es una billetera pequeña en negro, ese básico compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Un básico infaltable que combina organización y estilo en un solo accesorio. Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-margot-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/070045531101-negro-1.jpg?v=1796834222</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30633,7 +30621,7 @@
     <item>
       <g:id>15193770525036</g:id>
       <g:title>Billetera con cierre exterior jasper pequeña rojo</g:title>
-      <g:description>Jasper también viene en formato billetera con cierre exterior, en rojo. Ese accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Variantes disponibles: Rojo / PEQUENA.</g:description>
+      <g:description>Jasper también viene en formato billetera con cierre exterior, en rojo. Ese accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Variantes disponibles: Rojo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-con-cierre-exterior-jasper-pequena-rojo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/jasper5530440-rojo-1.jpg?v=1796835988</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30716,7 +30704,7 @@
     <item>
       <g:id>15193770885484</g:id>
       <g:title>Billetera con cierre exterior jasper pequeña negro</g:title>
-      <g:description>Jasper también viene en formato billetera con cierre exterior, en negro. Ese accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Variantes disponibles: Negro / PEQUENA.</g:description>
+      <g:description>Jasper también viene en formato billetera con cierre exterior, en negro. Ese accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-con-cierre-exterior-jasper-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/jasper5530401-negro-1.jpg?v=1796835768</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -35634,7 +35622,7 @@
     <item>
       <g:id>15064948015468</g:id>
       <g:title>Cartera bandolera voyage pequeña</g:title>
-      <g:description> Variantes disponibles: Camel / Unica, Negro / Unica.</g:description>
+      <g:description> Variantes disponibles: Camel / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-voyage-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106002-blanco-1.jpg?v=1796834621</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -36969,10 +36957,10 @@
     <item>
       <g:id>15064983994732</g:id>
       <g:title>Cartera corte oval vanity pequeña</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-corte-oval-vanity-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423580057-blanco-crudo-1.jpg?v=1796834575</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>38990.00 CLP</g:price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
@@ -37813,7 +37801,7 @@
     <item>
       <g:id>15065136300396</g:id>
       <g:title>Billetera new mosaic cuero</g:title>
-      <g:description> Variantes disponibles: Negro / Unica, Rosa Viejo / Unica.</g:description>
+      <g:description> Variantes disponibles: Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-new-mosaic-cuero-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80025423201-negro-1_f79295d9-f0e6-447b-a9ff-cdb2d697e825.jpg?v=1796834196</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -42521,7 +42509,7 @@
     <item>
       <g:id>15066868318572</g:id>
       <g:title>Ballerina iris cuero</g:title>
-      <g:description> Variantes disponibles: Camel / 35, Camel / 36, Camel / 37, Camel / 38, Negro / 35, Negro / 36, Negro / 37, Negro / 38, Negro especial / 35, Negro especial / 36, Negro especial / 37, Negro especial / 39.</g:description>
+      <g:description> Variantes disponibles: Camel / 35, Camel / 36, Camel / 37, Camel / 38, Negro / 35, Negro / 36, Negro / 37, Negro especial / 35, Negro especial / 36, Negro especial / 37, Negro especial / 39.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/ballerina-iris-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/irisz28207-camel-1.jpg?v=1796835816</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -43519,7 +43507,7 @@
     <item>
       <g:id>15075436626284</g:id>
       <g:title>Cartera bandolera melania mediana</g:title>
-      <g:description> Variantes disponibles: Negro / Unica, Beige Oscuro / Unica, Rosa Viejo / Unica, Verde Oliva / Unica.</g:description>
+      <g:description> Variantes disponibles: Beige Oscuro / Unica, Rosa Viejo / Unica, Verde Oliva / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-melania-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/9080426360001-negro-1.jpg?v=1796503108</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -47213,7 +47201,7 @@
     <item>
       <g:id>15065147605356</g:id>
       <g:title>Billetera margot pequeña azul jeans</g:title>
-      <g:description>Margot es una billetera pequeña en azul jeans, ese básico compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Un básico infaltable que combina organización y estilo en un solo accesorio. Variantes disponibles: Denim / PEQUENA.</g:description>
+      <g:description>Margot es una billetera pequeña en azul jeans, ese básico compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Un básico infaltable que combina organización y estilo en un solo accesorio. Variantes disponibles: Denim / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-margot-pequena-denim</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/margot5531120-azul-jeans-1.jpg?v=1796836098</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -47648,7 +47636,7 @@
     <item>
       <g:id>15065145377132</g:id>
       <g:title>Billetera con cierre exterior jasper pequeña fucsia</g:title>
-      <g:description>Jasper también viene en formato billetera con cierre exterior, en fucsia. Ese accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Variantes disponibles: Fucsia / PEQUENA.</g:description>
+      <g:description>Jasper también viene en formato billetera con cierre exterior, en fucsia. Ese accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Variantes disponibles: Fucsia / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-con-cierre-exterior-jasper-pequena-fucsia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/070045530442-fucsia-1.jpg?v=1796834085</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -52356,20 +52344,6 @@
       <g:price>49990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9468411937083</g:id>
-      <g:title>Billetera new mosaic cuero rosa viejo</g:title>
-      <g:description>TREND ALERT! Llegó la billetera estilo acordeón New Mosaic, confeccionada en cuero, este accesorio es elegante y chic grita coolness! Su diseño es sofisticado, con detalles en dorado, tamaño grande y 100% funcional para guardar tus tarjetas y documentos en cualquier cartera. We are in love! Variantes disponibles: Rosa Viejo / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-acordeon-grande-new-mosaic-rosa-viejo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80025423258-rosa-viejo-1_aeaacf13-3c68-4318-9abb-66442f227a7d.jpg?v=1796836144</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -57479,10 +57453,10 @@
     <item>
       <g:id>14914653749612</g:id>
       <g:title>Cartera bandolera voyage pequeña negro</g:title>
-      <g:description>Voyage suma el negro a su formato bandolera pequeña, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un tono cálido. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza. Variantes disponibles: Negro / Unica.</g:description>
+      <g:description>Voyage suma el negro a su formato bandolera pequeña, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un tono cálido. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-voyage-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106001-negro-1.jpg?v=1796835882</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
