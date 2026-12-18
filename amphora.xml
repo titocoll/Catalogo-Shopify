@@ -5,6 +5,34 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>15035737604460</g:id>
+      <g:title>Cartera bandolera fairy camel</g:title>
+      <g:description>City bag, city vibes. La bandolera con tapa Fairy de Amphora en color camel, destaca por su diseño atemporal y elegante que no pasa desapercibido. Confeccionada en PU texturizado, cuenta con un bolsillo interno y otro externo para mantener tus esenciales organizados. Su correa ajustable tipo cadena dorada permite llevarla cruzada o al hombro con total comodidad. Fairy es la opción ideal para recorrer la ciudad con estilo y causar sensación. Variantes disponibles: Camel / Unica.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-fairy-camel</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043426880007-camel-1.jpg?v=1796834911</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39990.00 CLP</g:price>
+      <g:sale_price>35990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>BANDOLERA</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14756069310828</g:id>
+      <g:title>Aros anais plateado</g:title>
+      <g:description>Los aros #Anais son el toque perfecto para quienes aprecian lo sencillo y elegante. Con un diseño delicado en metal plateado y un baño de plata mil, aportan una luminosidad suave y sofisticada. Su cierre de tuerca garantiza seguridad y comodidad durante todo el día. Para quienes se atreven a destacar sin perder autenticidad, #Anais es la elección ideal. Variantes disponibles: Plateado / Unica.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-anais-plateado</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d54861-plateado-1.jpg?v=1796834305</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
+      <g:sale_price>11990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>14756076913004</g:id>
       <g:title>Collar neferet dorado claro</g:title>
       <g:description>More than an accessory, it’s an attitude! Hablamos del collar Neferet, esa pieza que eleva cualquier look sin esfuerzo. Su diseño minimalista en metal con baño de oro 18K tiene la versatilidad que necesitas para moverte a tu ritmo, con un broche práctico que asegura el ajuste perfecto. Si lo tuyo es sumar piezas con carácter y un toque dorado que no pase desapercibido, el collar dorado #Neferet es el match perfecto. Variantes disponibles: Unica.</g:description>
@@ -6438,10 +6466,10 @@
     <item>
       <g:id>9478771638587</g:id>
       <g:title>Lentes de sol acapulco cobre oscuro</g:title>
-      <g:description>Acapulco es un lente de sol en policarbonato cobre oscuro con acabado plástico brillante. El accesorio ideal para looks de verano que buscan un toque sofisticado. Perfecto para completar tu outfit con un detalle que no pasa desapercibido. Variantes disponibles: Unica.</g:description>
+      <g:description>Acapulco es un lente de sol en policarbonato cobre oscuro con acabado plástico brillante. El accesorio ideal para looks de verano que buscan un toque sofisticado. Perfecto para completar tu outfit con un detalle que no pasa desapercibido.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/lentes-de-sol-acapulco-cobre-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7025g02746-cobre-oscuro-1.jpg?v=1796835992</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>29990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>LENTES DE SOL</g:product_type>
@@ -6618,10 +6646,10 @@
     <item>
       <g:id>14693765120364</g:id>
       <g:title>Cartera bandolera bruselas mediana burdeo</g:title>
-      <g:description>Own the streets, carry the essentials! La bandolera Bruselas en burdeo le da un toque de color a tu estilo. Su diseño en ecocuero graneado, con cierre seguro y bolsillos estratégicos, te permite llevar lo esencial sin perder comodidad. La correa ajustable te da opciones para usarla como más te guste. Lista para elevar tu outfit? Add to cart now! Variantes disponibles: Burdeo / Unica.</g:description>
+      <g:description>Own the streets, carry the essentials! La bandolera Bruselas en burdeo le da un toque de color a tu estilo. Su diseño en ecocuero graneado, con cierre seguro y bolsillos estratégicos, te permite llevar lo esencial sin perder comodidad. La correa ajustable te da opciones para usarla como más te guste. Lista para elevar tu outfit? Add to cart now!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-mediana-bruselas-burdeo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364013045-burdeo-1.jpg?v=1796834927</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>38990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -13260,7 +13288,7 @@
     <item>
       <g:id>15422703927660</g:id>
       <g:title>Chaqueta claudia</g:title>
-      <g:description> Variantes disponibles: Verde Oliva / M, Verde Oliva / L, Verde Oliva / XL, Negro / M, Negro / L, Negro / XL.</g:description>
+      <g:description> Variantes disponibles: Verde Oliva / L, Verde Oliva / XL, Negro / M, Negro / L, Negro / XL.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/chaqueta-claudia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/cfb0c9bbc4fa86f0-web-1600-edf1f283-01ae-416a-9520-1b3dd2083c0e.jpg?v=1793984144</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -17047,7 +17075,7 @@
     <item>
       <g:id>15307148722540</g:id>
       <g:title>Chaqueta claudia verde oliva</g:title>
-      <g:description>Claudia es una chaqueta en mezclilla verde oliva, de perfil clásico básico con cierre de botón y herrajes en grafito. Un básico rebelde que se lleva con todo, de día o de noche. Una pieza clave para elevar cualquier look casual, de día o de noche. Variantes disponibles: Verde Oliva / M, Verde Oliva / L, Verde Oliva / XL.</g:description>
+      <g:description>Claudia es una chaqueta en mezclilla verde oliva, de perfil clásico básico con cierre de botón y herrajes en grafito. Un básico rebelde que se lleva con todo, de día o de noche. Una pieza clave para elevar cualquier look casual, de día o de noche. Variantes disponibles: Verde Oliva / L, Verde Oliva / XL.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/chaqueta-claudia-verde-oliva</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/cfb0c9bbc4fa86f0-web-1600-edf1f283-01ae-416a-9520-1b3dd2083c0e.jpg?v=1793984144</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -33827,7 +33855,7 @@
     <item>
       <g:id>15063042261356</g:id>
       <g:title>Cartera bandolera bruselas mediana</g:title>
-      <g:description> Variantes disponibles: Beige / Unica, Burdeo / Unica, Café Oscuro / Unica, Negro / Unica.</g:description>
+      <g:description> Variantes disponibles: Beige / Unica, Café Oscuro / Unica, Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-bruselas-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364013005-beige-1.jpg?v=1796835035</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -38743,7 +38771,7 @@
     <item>
       <g:id>15065155109228</g:id>
       <g:title>Billetera grecia pequeña</g:title>
-      <g:description> Variantes disponibles: Café / Unica, Negro / Unica, Rojo Oscuro / Unica.</g:description>
+      <g:description> Variantes disponibles: Negro / Unica, Rojo Oscuro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-grecia-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489110-cafe-1.jpg?v=1796834803</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -44985,7 +45013,7 @@
     <item>
       <g:id>15102069309804</g:id>
       <g:title>Mochila lizel mediana</g:title>
-      <g:description> Variantes disponibles: Beige Oscuro / Unica, Petróleo Oscuro / Unica, Negro / Unica, Burdeo / Unica.</g:description>
+      <g:description> Variantes disponibles: Beige Oscuro / Unica, Petróleo Oscuro / Unica, Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-lizel-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90654056506-beige-oscuro-1.jpg?v=1796502779</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -51125,20 +51153,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15035737604460</g:id>
-      <g:title>Cartera bandolera fairy camel</g:title>
-      <g:description>City bag, city vibes. La bandolera con tapa Fairy de Amphora en color camel, destaca por su diseño atemporal y elegante que no pasa desapercibido. Confeccionada en PU texturizado, cuenta con un bolsillo interno y otro externo para mantener tus esenciales organizados. Su correa ajustable tipo cadena dorada permite llevarla cruzada o al hombro con total comodidad. Fairy es la opción ideal para recorrer la ciudad con estilo y causar sensación. Variantes disponibles: Camel / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-fairy-camel</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043426880007-camel-1.jpg?v=1796834911</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>35990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15035737997676</g:id>
       <g:title>Pañuelo cuadrado petunia mix color</g:title>
       <g:description>El pañuelo Petunia de Amphora combina colores que elevan cualquier outfit y aportan elegancia al instante. Es ese statement piece que transforma cualquier look sin esfuerzo. Su acabado en poliéster satinado twill logra el equilibrio perfecto entre suavidad y estructura, creando un efecto moderno y ultra chic. Con sus 90 x 90 cm, la versatilidad es absoluta: úsalo a tu estilo y deja que se lleve todas las miradas. Un diseño exclusivo que marca tendencia. Must have. Variantes disponibles: Unica.</g:description>
@@ -54826,20 +54840,6 @@
       <g:sale_price>34990.00 CLP</g:sale_price>
       <g:brand>Trinus</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15006745559404</g:id>
-      <g:title>Mochila lizel mediana burdeo</g:title>
-      <g:description>izel, la mochila de Trinus, es ideal para convertirse en tu compañera de aventuras. De tamaño mediano y confeccionada en nylon acolchado, cuenta con múltiples compartimientos que te permiten llevar todo lo que necesitas de forma cómoda y ordenada. Es liviana, práctica y perfecta para acompañarte a diario. Incorpora un bolsillo externo con cierre, dos laterales y tres internos. En color burdeo, posee correas ajustables y destaca por su diseño minimalista. ¿El detalle final? Su hanging distintivo de la marca, que simplemente nos encanta. Say hello to Lizel! Variantes disponibles: Burdeo / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-lizel-burdeo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-90654056545-1-cc142a72-2f0b-40e5-bab8-64f1a3ef0a70.jpg?v=1769458676</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>36990.00 CLP</g:price>
-      <g:sale_price>27990.00 CLP</g:sale_price>
-      <g:brand>Trinus</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -59386,10 +59386,10 @@
     <item>
       <g:id>14914655453548</g:id>
       <g:title>Billetera grecia pequeña café</g:title>
-      <g:description>Earthy tones, everyday elegance. En café, la billetera Grecia se convierte en un esencial para quienes aman los tonos cálidos y versátiles. Su tamaño pequeño y su cierre de broche la hacen funcional sin perder ese toque chic. Variantes disponibles: Café / Unica.</g:description>
+      <g:description>Earthy tones, everyday elegance. En café, la billetera Grecia se convierte en un esencial para quienes aman los tonos cálidos y versátiles. Su tamaño pequeño y su cierre de broche la hacen funcional sin perder ese toque chic.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-grecia-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489110-cafe-1.jpg?v=1796834803</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
       <g:sale_price>12990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -67318,20 +67318,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>22990.00 CLP</g:price>
       <g:sale_price>13990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>AROS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14756069310828</g:id>
-      <g:title>Aros anais plateado</g:title>
-      <g:description>Los aros #Anais son el toque perfecto para quienes aprecian lo sencillo y elegante. Con un diseño delicado en metal plateado y un baño de plata mil, aportan una luminosidad suave y sofisticada. Su cierre de tuerca garantiza seguridad y comodidad durante todo el día. Para quienes se atreven a destacar sin perder autenticidad, #Anais es la elección ideal. Variantes disponibles: Plateado / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/aros-anais-plateado</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d54861-plateado-1.jpg?v=1796834305</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>AROS</g:product_type>
       <g:condition>new</g:condition>
