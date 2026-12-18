@@ -5,6 +5,20 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>14756076913004</g:id>
+      <g:title>Collar neferet dorado claro</g:title>
+      <g:description>More than an accessory, it’s an attitude! Hablamos del collar Neferet, esa pieza que eleva cualquier look sin esfuerzo. Su diseño minimalista en metal con baño de oro 18K tiene la versatilidad que necesitas para moverte a tu ritmo, con un broche práctico que asegura el ajuste perfecto. Si lo tuyo es sumar piezas con carácter y un toque dorado que no pase desapercibido, el collar dorado #Neferet es el match perfecto. Variantes disponibles: Unica.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/collar-neferet-dorado-claro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d55659-dorado-claro-1.jpg?v=1796835301</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39990.00 CLP</g:price>
+      <g:sale_price>23990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>COLLAR</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>15005434708332</g:id>
       <g:title>Cartera bandolera constanza mediana burdeo</g:title>
       <g:description>La bandolera Constanza de Amphora, se convertirá en tu compañera favorita del día a día. Confeccionada en PU liso y graneado, combina estilo y funcionalidad gracias a sus múltiples compartimentos internos y un bolsillo externo que te permiten mantener todo organizado. De color beige, tamaño mediano y su correa ajustable la hacen cómoda para llevar al hombro o cruzada, adaptándose a tu rutina. Constanza, practicidad y sofisticación en un solo accesorio. Variantes disponibles: Burdeo / Unica.</g:description>
@@ -681,10 +695,10 @@
     <item>
       <g:id>14684945285484</g:id>
       <g:title>Mochila manila mediana negro</g:title>
-      <g:description>¡La mochila #Manila negra está lista para ser parte de tus indispensables! Al estar hecha de cuerina texturizada, contar con 6 bolsillos (3 internos y 3 externos) y una capacidad de 12 litros, es una sensacional opción para mantener todo lo que necesitas organizado y a mano sin perder tu estilo. Dale un toque cool a tus outfits con este must-have de mochilas Amphora Variantes disponibles: Negro / Unica.</g:description>
+      <g:description>¡La mochila #Manila negra está lista para ser parte de tus indispensables! Al estar hecha de cuerina texturizada, contar con 6 bolsillos (3 internos y 3 externos) y una capacidad de 12 litros, es una sensacional opción para mantener todo lo que necesitas organizado y a mano sin perder tu estilo. Dale un toque cool a tus outfits con este must-have de mochilas Amphora</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-mediana-manila-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664036101-negro-1.jpg?v=1796834842</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>46990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -28720,7 +28734,7 @@
     <item>
       <g:id>15217986699628</g:id>
       <g:title>Billetera con cierre interior bautista</g:title>
-      <g:description> Variantes disponibles: Negro / Unica, Café / Unica.</g:description>
+      <g:description> Variantes disponibles: Café / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-con-cierre-interior-bautista</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80225472601-negro-1.jpg?v=1796834783</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30660,20 +30674,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15193770557804</g:id>
-      <g:title>Billetera con cierre interior bautista negro</g:title>
-      <g:description>Bautista también viene con cierre interior, en cuero negro, un básico atemporal y práctico para el día a día. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Negro / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-con-cierre-interior-bautista-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80225472601-negro-1.jpg?v=1796834783</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>29990.00 CLP</g:price>
-      <g:sale_price>19990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15193772818796</g:id>
       <g:title>Tarjetero fabio negro</g:title>
       <g:description>Fabio es un tarjetero en cuero negro, de perfil clásico básico. Un accesorio atemporal y elegante para el día a día. Compacto, funcional y con el estilo justo para acompañarte todos los días. Un diseño pensado para la funcionalidad, sin dejar de lado el estilo que te representa. Variantes disponibles: Negro / Unica.</g:description>
@@ -32235,10 +32235,10 @@
     <item>
       <g:id>15062505292140</g:id>
       <g:title>Mochila manila mediana</g:title>
-      <g:description> Variantes disponibles: Negro / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-manila-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40664036106-1-52c98870-c68b-4fdf-8556-d2ac124cd65c.jpg?v=1741005177</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>46990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -38184,7 +38184,7 @@
     <item>
       <g:id>15065144787308</g:id>
       <g:title>Billetera tarjetero dara</g:title>
-      <g:description> Variantes disponibles: Amarillo / Unica, Rojo / Unica, Verde Oliva / Unica.</g:description>
+      <g:description> Variantes disponibles: Amarillo / Unica, Verde Oliva / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-tarjetero-dara</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/8021547520050-amarillo-1.jpg?v=1796834811</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -42816,7 +42816,7 @@
     <item>
       <g:id>15075323740524</g:id>
       <g:title>Cartera tote miller grande</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica, Café Oscuro / Unica, Camel / Unica, Taupe Oscuro / Unica.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / Unica, Camel / Unica, Taupe Oscuro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-miller-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40063833657-blanco-crudo-1.jpg?v=1796836273</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -49778,10 +49778,10 @@
     <item>
       <g:id>15035746910572</g:id>
       <g:title>Billetera tarjetero dara cuero rojo</g:title>
-      <g:description>Dara es una billetera con función de tarjetero, en cuero rojo. Un tono fresco para ese accesorio compacto y práctico del día a día. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Rojo / Unica.</g:description>
+      <g:description>Dara es una billetera con función de tarjetero, en cuero rojo. Un tono fresco para ese accesorio compacto y práctico del día a día. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-tarjetero-dara-rojo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/8021547520040-rojo-1.jpg?v=1796834852</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>18990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
@@ -52331,19 +52331,6 @@
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>LONGSTRAP</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9478598951227</g:id>
-      <g:title>Cartera tote miller grande café oscuro</g:title>
-      <g:description>Like a boss, Miller es esa cartera dos asas que quieres tener para todas tus salidas. Su tamaño es grande y además cuenta con dos asas predominantes que le dan el toque sofisticado. Este modelo de Amphora confeccionado en Pu graneado, se posiciona como el bolso perfecto para esos días de oficinas o salidas. Su color y estilo no pasa desapercibido. Cuenta con un gran espacio y con tres bolsillos internos y uno trasero para guardar tus objetos de fomra ordenada. Miller we are in love! Variantes disponibles: Café Oscuro / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-grande-miller-cafe-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40063833613-cafe-oscuro-1.jpg?v=1796835903</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>49990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -67333,20 +67320,6 @@
       <g:sale_price>13990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>AROS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14756076913004</g:id>
-      <g:title>Collar neferet dorado claro</g:title>
-      <g:description>More than an accessory, it’s an attitude! Hablamos del collar Neferet, esa pieza que eleva cualquier look sin esfuerzo. Su diseño minimalista en metal con baño de oro 18K tiene la versatilidad que necesitas para moverte a tu ritmo, con un broche práctico que asegura el ajuste perfecto. Si lo tuyo es sumar piezas con carácter y un toque dorado que no pase desapercibido, el collar dorado #Neferet es el match perfecto. Variantes disponibles: Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/collar-neferet-dorado-claro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d55659-dorado-claro-1.jpg?v=1796835301</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>23990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>COLLAR</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
