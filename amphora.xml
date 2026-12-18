@@ -5,6 +5,20 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>14881591787884</g:id>
+      <g:title>Cartera bandolera catalina pequeña negro</g:title>
+      <g:description>Catalina suma el PU graneado a su versión bandolera pequeña negro, de estilo urban sport con cierre y herrajes niquelados, para llevar al hombro. Un diseño pensado para acompañarte del trabajo a la salida, sin perder su encanto. Variantes disponibles: Unica.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-catalina-pequena-negro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364108801-1-29aaf07b-1487-4605-9b8a-70ca2f5aa427.jpg?v=1757428160</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39990.00 CLP</g:price>
+      <g:sale_price>23990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>BANDOLERA</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>15035737604460</g:id>
       <g:title>Cartera bandolera fairy camel</g:title>
       <g:description>City bag, city vibes. La bandolera con tapa Fairy de Amphora en color camel, destaca por su diseño atemporal y elegante que no pasa desapercibido. Confeccionada en PU texturizado, cuenta con un bolsillo interno y otro externo para mantener tus esenciales organizados. Su correa ajustable tipo cadena dorada permite llevarla cruzada o al hombro con total comodidad. Fairy es la opción ideal para recorrer la ciudad con estilo y causar sensación. Variantes disponibles: Camel / Unica.</g:description>
@@ -29,20 +43,6 @@
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>AROS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14756076913004</g:id>
-      <g:title>Collar neferet dorado claro</g:title>
-      <g:description>More than an accessory, it’s an attitude! Hablamos del collar Neferet, esa pieza que eleva cualquier look sin esfuerzo. Su diseño minimalista en metal con baño de oro 18K tiene la versatilidad que necesitas para moverte a tu ritmo, con un broche práctico que asegura el ajuste perfecto. Si lo tuyo es sumar piezas con carácter y un toque dorado que no pase desapercibido, el collar dorado #Neferet es el match perfecto. Variantes disponibles: Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/collar-neferet-dorado-claro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d55659-dorado-claro-1.jpg?v=1796835301</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>23990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>COLLAR</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -623,20 +623,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14881591787884</g:id>
-      <g:title>Cartera bandolera catalina pequeña negro</g:title>
-      <g:description>Catalina suma el PU graneado a su versión bandolera pequeña negro, de estilo urban sport con cierre y herrajes niquelados, para llevar al hombro. Un diseño pensado para acompañarte del trabajo a la salida, sin perder su encanto. Variantes disponibles: Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-catalina-pequena-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-40364108801-1-29aaf07b-1487-4605-9b8a-70ca2f5aa427.jpg?v=1757428160</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>23990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14724744348012</g:id>
       <g:title>Mochila con tapa osaka pequeña negro especial</g:title>
       <g:description>Osaka es una mochila con tapa en PU liso negro especial, de perfil clásico básico con cierre y herrajes dorado claro. Compacta y elegante, ideal para un look urbano con actitud. Ideal para llevar tus esenciales organizados mientras te mueves con comodidad todo el día. Variantes disponibles: Negro especial / Unica.</g:description>
@@ -751,10 +737,10 @@
     <item>
       <g:id>14701020905836</g:id>
       <g:title>Mochila magna mediana negro</g:title>
-      <g:description>Keeping it casual with #Magna. Confeccionada en nylon metalizado, esta mochila negra de 11 litros es la aliada para quienes buscan un toque cool sin renunciar a la comodidad. Su diseño sport casual se adapta a tu ritmo, invitándote a explorar nuevos caminos y a ser auténtica. Sus múltiples bolsillos (1 exterior y 3 interiores) te permiten organizar tus esenciales con facilidad. #Magna será tu próxima mochila Amphora favorita Variantes disponibles: Unica.</g:description>
+      <g:description>Keeping it casual with #Magna. Confeccionada en nylon metalizado, esta mochila negra de 11 litros es la aliada para quienes buscan un toque cool sin renunciar a la comodidad. Su diseño sport casual se adapta a tu ritmo, invitándote a explorar nuevos caminos y a ser auténtica. Sus múltiples bolsillos (1 exterior y 3 interiores) te permiten organizar tus esenciales con facilidad. #Magna será tu próxima mochila Amphora favorita</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-mediana-magna-negro-2</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424059001-negro-1.jpg?v=1797266437</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -5876,10 +5862,10 @@
     <item>
       <g:id>15307148689772</g:id>
       <g:title>Bolso adriel denim</g:title>
-      <g:description>Adriel es un bolso tipo bote en PU graneado denim, con cierre y herrajes niquelados. Su silueta redondeada y compacta lo convierte en un accesorio statement que suma personalidad a cualquier look. Se convierte en el complemento perfecto para looks urbanos, elegantes o relajados. Variantes disponibles: Denim / Unica.</g:description>
+      <g:description>Adriel es un bolso tipo bote en PU graneado denim, con cierre y herrajes niquelados. Su silueta redondeada y compacta lo convierte en un accesorio statement que suma personalidad a cualquier look. Se convierte en el complemento perfecto para looks urbanos, elegantes o relajados.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bote-adriel-denim</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043435240020-denim-1_c3fb4df9-13ee-4632-81e4-a8027959b07a.jpg?v=1796834857</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>46990.00 CLP</g:price>
       <g:sale_price>32990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -6379,19 +6365,6 @@
       <g:sale_price>14990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15518278615404</g:id>
-      <g:title>Mochila college azul</g:title>
-      <g:description>Mochila College suma el azul a tu día a día, con un diseño sofisticado pensado para moverte con estilo. Un color que destaca sin esfuerzo. La opción ideal si buscas renovar tu mochila con un toque actual. Variantes disponibles: Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-college-azul</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/90604060121-azul-1_826f338a-505e-41b3-a0c7-7f8eb3ebae74.jpg?v=1796502741</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>56990.00 CLP</g:price>
-      <g:brand>Trinus</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -10364,20 +10337,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15246172979564</g:id>
-      <g:title>Cartera bandolera con asas luz mediana petroleo</g:title>
-      <g:description>Luz suma el petroleo a su formato bandolera mediana con asas, en nylon con botón imantado y herrajes niquelados. Un color intenso con estilo. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza. Variantes disponibles: Petróleo / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-luz-mediana-petroleo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042430730022-petroleo-1.jpg?v=1796835757</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>34990.00 CLP</g:price>
-      <g:sale_price>24490.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15241161965932</g:id>
       <g:title>Cartera bandolera con asas luz mediana negro</g:title>
       <g:description>Luz suma el pu liso a su formato bandolera mediana con asas negro, con botón imantado y herrajes niquelados. Una textura distinta con estilo. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados. Variantes disponibles: Negro / Unica.</g:description>
@@ -13783,12 +13742,12 @@
     <item>
       <g:id>15422702289260</g:id>
       <g:title>Bolso adriel</g:title>
-      <g:description> Variantes disponibles: Denim / Unica, Beige Oscuro / Unica, Café Oscuro / Unica, Negro / Unica.</g:description>
+      <g:description> Variantes disponibles: Beige Oscuro / Unica, Café Oscuro / Unica, Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/bolso-adriel</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043435240020-denim-1_c3fb4df9-13ee-4632-81e4-a8027959b07a.jpg?v=1796834857</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>46990.00 CLP</g:price>
-      <g:sale_price>32990.00 CLP</g:sale_price>
+      <g:sale_price>42290.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -29844,10 +29803,10 @@
     <item>
       <g:id>15035736031596</g:id>
       <g:title>Cartera bandolera delia café</g:title>
-      <g:description>Minimalista, elegante y siempre acertada. La bandolera Delia de Amphora, confeccionada en PU graneado de color café, refleja a la perfección la sutileza y el buen gusto. Su diseño con dos divisiones de tamaño pequeña, permite organizar todo de forma práctica, mientras que los cierres en tono dorado aportan un detalle sofisticado que realza cualquier look. Su tamaño compacto la vuelve liviana y funcional, y la correa ajustable garantiza mayor comodidad. El accesorio ideal para completar tu estilo. Variantes disponibles: Café / Unica.</g:description>
+      <g:description>Minimalista, elegante y siempre acertada. La bandolera Delia de Amphora, confeccionada en PU graneado de color café, refleja a la perfección la sutileza y el buen gusto. Su diseño con dos divisiones de tamaño pequeña, permite organizar todo de forma práctica, mientras que los cierres en tono dorado aportan un detalle sofisticado que realza cualquier look. Su tamaño compacto la vuelve liviana y funcional, y la correa ajustable garantiza mayor comodidad. El accesorio ideal para completar tu estilo.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-delia-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042427100010-cafe-1.jpg?v=1796835066</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -37014,7 +36973,7 @@
       <g:title>Cartera corte oval coria grande</g:title>
       <g:description> Variantes disponibles: Beige / Unica, Camel / Unica, Negro / Unica, Taupe Oscuro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-corte-oval-coria-grande</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423660005-beige-1.jpg?v=1796835452</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423660005-beige-1_e359b9f7-85e3-47e1-b406-722edae51d8b.jpg?v=1797604094</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>25990.00 CLP</g:sale_price>
@@ -43617,7 +43576,7 @@
     <item>
       <g:id>15075440263532</g:id>
       <g:title>Cartera bandolera delia</g:title>
-      <g:description> Variantes disponibles: Negro / Unica, Café / Unica, Blanco Crudo / Unica, Rojo Oscuro / Unica.</g:description>
+      <g:description> Variantes disponibles: Negro / Unica, Blanco Crudo / Unica, Rojo Oscuro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-delia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042427100001-negro-1.jpg?v=1796835945</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -48501,7 +48460,7 @@
       <g:title>Cartera corte oval coria grande beige</g:title>
       <g:description>Una cartera 100% atemporal. Conoce a nuestro bolso Coria de Amphora, la cartera en color beige, que se llevará todas las miradas con su look city casual. Confeccionado en PU liso, cuenta con un tamaño mediano, ideal para llevar tus objetos necesarios. Un modelo moderno con toque chic que se adapta a todo momento. Este bolso rompe temporadas y no puedes dejar de tenerlo. Variantes disponibles: Beige / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-corte-oval-coria-grande-beige</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423660005-beige-1.jpg?v=1796835452</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423660005-beige-1_e359b9f7-85e3-47e1-b406-722edae51d8b.jpg?v=1797604094</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>25990.00 CLP</g:sale_price>

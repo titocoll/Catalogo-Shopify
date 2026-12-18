@@ -491,7 +491,7 @@
       <g:availability>in_stock</g:availability>
       <g:price>19000.00 ARS</g:price>
       <g:brand>Eyelit</g:brand>
-      <g:product_type>Bombacha</g:product_type>
+      <g:product_type>N/A</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -2681,7 +2681,7 @@
     <item>
       <g:id>7264411582577</g:id>
       <g:title>Bóxer de poplin 639</g:title>
-      <g:description>Tejido poplin de algodón, fresco, suave y de caída suelta. De calce cómodo, acompaña el movimiento sin marcar la ropa, con apertura en la bragueta. Suma variedad al cajón sin resignar comodidad. Cómodo para el uso diario, en la oficina o en casa. Variantes disponibles: rosa / 3XL, rosa / M00, blanco / XL0, rosa / XL0, blanco / XXL, rosa / XXL, celeste / 3XL, celeste / M00.</g:description>
+      <g:description>Tejido poplin de algodón, fresco, suave y de caída suelta. De calce cómodo, acompaña el movimiento sin marcar la ropa, con apertura en la bragueta. Suma variedad al cajón sin resignar comodidad. Cómodo para el uso diario, en la oficina o en casa. Variantes disponibles: rosa / 3XL, rosa / M00, blanco / XXL, rosa / XXL, celeste / 3XL, celeste / M00.</g:description>
       <g:link>https://eyelit.com.ar/products/boxer-poplin</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0639P0A.01.1.jpg?v=1728910693</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4105,7 +4105,7 @@
     <item>
       <g:id>4625639866481</g:id>
       <g:title>Slip de algodón 304</g:title>
-      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. De calce ceñido, acompaña el cuerpo sin marcar, con refuerzo de toalla en el delantero. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: blanco / 003, blanco / 7/8, blanco / 004, blanco / 9/1, blanco / 005, gris / 7/8, blanco / 006, gris / 9/1, gris / 003, azul marino / 7/8, gris / 004, azul marino / 9/1, gris / 005, negro / 7/8, gris / 006, negro / 9/1, azul marino / 003, azul marino / 004, azul marino / 005, azul marino / 006, negro / 003, negro / 004, negro / 005, negro / 006.</g:description>
+      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. De calce ceñido, acompaña el cuerpo sin marcar, con refuerzo de toalla en el delantero. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: blanco / 003, blanco / 7/8, blanco / 004, blanco / 9/1, blanco / 005, blanco / 006, gris / 9/1, gris / 003, gris / 004, azul marino / 9/1, gris / 005, gris / 006, negro / 9/1, azul marino / 003, azul marino / 004, azul marino / 005, azul marino / 006, negro / 003, negro / 004, negro / 005, negro / 006.</g:description>
       <g:link>https://eyelit.com.ar/products/slip-de-algodon-304</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/products/0304P0A.01.1.jpg?v=1607104245</g:image_link>
       <g:availability>in_stock</g:availability>
