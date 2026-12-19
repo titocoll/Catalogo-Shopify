@@ -5,20 +5,6 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
-      <g:id>14756069474668</g:id>
-      <g:title>Aros argollas celina dorado claro</g:title>
-      <g:description>Bold elegance, effortlessly, así son nuestras argollas #Celina. La combinación perfecta entre sofisticación y estilo audaz. Confeccionadas en metal dorado claro y baño de oro 18K, estos aros irradian un brillo inconfundible. Su cierre con broche asegura una comodidad y seguridad que te acompañan todo el día, mientras que su tamaño y forma aportan un toque moderno y chic a cualquier look. La elegancia nunca pasa de moda y las argollas doradas #Celina son el partner perfecto para que tú tampoco. Variantes disponibles: Dorado Claro / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-celina-dorado-claro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d48959-dorado-claro-1.jpg?v=1796835545</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:sale_price>11990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>AROS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15025302274412</g:id>
       <g:title>Cartera tote tres divisiones belinda mediana negro</g:title>
       <g:description>La cartera tote Belinda de Amphora con tres divisiones es el accesorio perfecto para quienes necesitan orden y espacio sin renunciar al estilo. Elaborada en PU de color negro, sus compartimentos facilitan la organización de todo lo que llevas. Belinda es ideal para el trabajo, viajes o el día a día.</g:description>
@@ -5905,10 +5891,10 @@
     <item>
       <g:id>14881588904300</g:id>
       <g:title>Cartera bandolera maricel pequeña blanco crudo</g:title>
-      <g:description>Maricel suma el blanco crudo a su versión bandolera pequeña, de perfil clásico básico en PU liso con cierre y herrajes niquelados, para llevar cruzada. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados. Variantes disponibles: Blanco Crudo / Unica.</g:description>
+      <g:description>Maricel suma el blanco crudo a su versión bandolera pequeña, de perfil clásico básico en PU liso con cierre y herrajes niquelados, para llevar cruzada. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-maricel-pequena-blanco-crudo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423893357-blanco-crudo-1.jpg?v=1796835304</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -26964,10 +26950,10 @@
     <item>
       <g:id>15065148260716</g:id>
       <g:title>Hanging cori beige</g:title>
-      <g:description>Cori es un colgante hanging en PU beige, de perfil clásico básico con herrajes niquelados, para uso casual. Ese detalle que suma un toque distinto. Ideal para personalizar tus accesorios y sumar un toque distinto a tu estilo diario. Variantes disponibles: Unica.</g:description>
+      <g:description>Cori es un colgante hanging en PU beige, de perfil clásico básico con herrajes niquelados, para uso casual. Ese detalle que suma un toque distinto. Ideal para personalizar tus accesorios y sumar un toque distinto a tu estilo diario.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/hanging-cori-beige</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7069h2810005-beige-1.jpg?v=1796834951</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>6990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>HANGING</g:product_type>
@@ -32631,10 +32617,10 @@
     <item>
       <g:id>15063031742828</g:id>
       <g:title>Cartera bandolera maricel pequeña</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-maricel-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423893357-blanco-crudo-1.jpg?v=1796835304</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -41033,10 +41019,10 @@
     <item>
       <g:id>15065677201772</g:id>
       <g:title>Aros argollas celina</g:title>
-      <g:description> Variantes disponibles: Dorado Claro / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-celina</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d48959-dorado-claro-1.jpg?v=1796835545</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
