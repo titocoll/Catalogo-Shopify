@@ -156,20 +156,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14765189497196</g:id>
-      <g:title>Cartera tote tres divisiones silvana grande negro</g:title>
-      <g:description>Everyday style. La cartera Silvana en negro es un must para quienes buscan funcionalidad y diseño en un solo accesorio. Fabricada en ecocuero texturizado, cuenta con tres divisiones internas que te ayudan a mantener todo en su lugar. Sus dos asas cómodas te permiten llevarla al hombro, mientras que su cierre seguro y el colgante decorativo suman un extra de personalidad. Get yours now!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-tres-divisiones-grande-silvana-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424030401-negro-1.jpg?v=1796836110</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>46990.00 CLP</g:price>
-      <g:sale_price>31990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15257632014700</g:id>
       <g:title>Cartera tote melodie mediana café oscuro</g:title>
       <g:description>Melodie suma el café oscuro a su línea de totes medianas, en PU croco con cierre y herrajes en grafito. Un tono profundo con una textura distinta. Un accesorio que suma estilo a cualquier look, desde el día a día hasta las salidas más especiales.</g:description>
@@ -199,10 +185,10 @@
     <item>
       <g:id>14756069867884</g:id>
       <g:title>Aros argollas rany dorado claro</g:title>
-      <g:description>El poder del dorado en su máxima expresión con #Rany. Estos aros de argolla, fabricados en metal dorado claro con baño de oro 18K, son la declaración de estilo que estabas buscando. Con su tamaño perfecto y diseño elegante, #Rany aporta un toque sofisticado y moderno a tu look. El cierre de tuerca asegura comodidad y seguridad, manteniéndolos en su lugar todo el día. #Rany es el accesorio que necesitas para elevar tu estilo sin esfuerzo. Variantes disponibles: Dorado Claro / Unica.</g:description>
+      <g:description>El poder del dorado en su máxima expresión con #Rany. Estos aros de argolla, fabricados en metal dorado claro con baño de oro 18K, son la declaración de estilo que estabas buscando. Con su tamaño perfecto y diseño elegante, #Rany aporta un toque sofisticado y moderno a tu look. El cierre de tuerca asegura comodidad y seguridad, manteniéndolos en su lugar todo el día. #Rany es el accesorio que necesitas para elevar tu estilo sin esfuerzo.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-rany-dorado-claro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d49759-dorado-claro-1.jpg?v=1796834980</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -36933,7 +36919,7 @@
     <item>
       <g:id>15064989860204</g:id>
       <g:title>Cartera tote margot grande</g:title>
-      <g:description> Variantes disponibles: Negro / Unica, Rojo Oscuro / Unica.</g:description>
+      <g:description> Variantes disponibles: Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-margot-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423970005-beige-1.jpg?v=1796835900</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -37544,11 +37530,12 @@
     <item>
       <g:id>15065135874412</g:id>
       <g:title>Billetera metallique pequeña</g:title>
-      <g:description> Variantes disponibles: Negro / Unica, Plateado / Unica.</g:description>
+      <g:description> Variantes disponibles: Dorado Medio / Unica, Negro / Unica, Plateado / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-metallique-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70195410867-dorado-medio-1.jpg?v=1796834809</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>16990.00 CLP</g:price>
+      <g:sale_price>10190.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -41088,10 +41075,10 @@
     <item>
       <g:id>15065680478572</g:id>
       <g:title>Aros argollas rany</g:title>
-      <g:description> Variantes disponibles: Dorado Claro / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-rany</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d49759-dorado-claro-1.jpg?v=1796834980</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -43509,7 +43496,7 @@
     <item>
       <g:id>15075444359532</g:id>
       <g:title>Monedero rectangular budapest pequeña</g:title>
-      <g:description> Variantes disponibles: Beige / Unica, Coral / Única, Dorado / Unica, Negro / Unica, Rosa Viejo / Única.</g:description>
+      <g:description> Variantes disponibles: Beige / Unica, Coral / Única, Negro / Unica, Rosa Viejo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-rectangular-budapest-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70195048205-beige-1.jpg?v=1796835925</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -47582,10 +47569,10 @@
     <item>
       <g:id>14663846429036</g:id>
       <g:title>Billetera metallique pequeña dorado medio</g:title>
-      <g:description>La billetera Metallique de Amphora es el complemento perfecto para quienes buscan funcionalidad y estilo. Elaborada en PU de color dorado medio, su diseño práctico y elegante permite llevar lo esencial siempre a mano. Metallique es el accesorio que no puede faltar en tu colección.</g:description>
+      <g:description>La billetera Metallique de Amphora es el complemento perfecto para quienes buscan funcionalidad y estilo. Elaborada en PU de color dorado medio, su diseño práctico y elegante permite llevar lo esencial siempre a mano. Metallique es el accesorio que no puede faltar en tu colección. Variantes disponibles: Dorado Medio / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-cierre-exterior-metallique-dorado-medio</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70195410867-dorado-medio-1.jpg?v=1796834809</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>16990.00 CLP</g:price>
       <g:sale_price>10190.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -51930,10 +51917,10 @@
     <item>
       <g:id>15035734196588</g:id>
       <g:title>Cartera tote margot grande rojo oscuro</g:title>
-      <g:description>La cartera Margot en color café rojo, es ideal para la oficina o para esos días en los que quieres verte chic sin esfuerzo. Confeccionada en PU gamuza, este modelo de Amphora se destaca por sus detalles en dorado y su strap de cordón, que elevan cualquier look. De tamaño mediano, cuenta con dos asas predominantes, strap adicional y múltiples compartimientos para una organización perfecta. Un must-have para quienes buscan estilo y sofisticación en su día a día. Margot is the bag! Variantes disponibles: Rojo Oscuro / Unica.</g:description>
+      <g:description>La cartera Margot en color café rojo, es ideal para la oficina o para esos días en los que quieres verte chic sin esfuerzo. Confeccionada en PU gamuza, este modelo de Amphora se destaca por sus detalles en dorado y su strap de cordón, que elevan cualquier look. De tamaño mediano, cuenta con dos asas predominantes, strap adicional y múltiples compartimientos para una organización perfecta. Un must-have para quienes buscan estilo y sofisticación en su día a día. Margot is the bag!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-margot-grande-rojo-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423970044-rojo-oscuro-1.jpg?v=1796835506</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TOTE</g:product_type>
@@ -65214,20 +65201,6 @@
       <g:price>18990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9468446736699</g:id>
-      <g:title>Monedero rectangular budapest pequeña dorado</g:title>
-      <g:description>Nuestro monedero Budapest es un imprescindible como complemento a tu cartera. Confeccionado de PU gastado, tiene lo necesario para guardar tus monedas o cosas pequeñas. Su abertura es a través de cierre. Súper funcional y cómodo. Perfect match! Variantes disponibles: Dorado / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/monedero-rectangular-budapest-dorado</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70195048251-dorado-1_c85994d6-eb37-4527-94c4-a8ceefc0661c.jpg?v=1796835446</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>12990.00 CLP</g:price>
-      <g:sale_price>7990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MONEDERO</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
