@@ -5,6 +5,20 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>14939508474220</g:id>
+      <g:title>Tarjetero voyage pequeña rojo</g:title>
+      <g:description>Voyage también viene en formato tarjetero, en PU rojo de perfil clásico básico con botón a presión y herrajes pintados en negro. Un accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Variantes disponibles: Rojo / Unica.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/tarjetero-voyage-pequena-rojo</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355499140-rojo-1.jpg?v=1796835457</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>13990.00 CLP</g:price>
+      <g:sale_price>8990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>TARJETERO</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>15429435818348</g:id>
       <g:title>Zapato sienna cuero negro</g:title>
       <g:description>Hay zapatos que resuelven el día completo, y Sienna es uno de ellos. Este zapato de mujer en negro tiene un diseño clásico y versátil que te acompaña desde la oficina hasta un plan de fin de semana sin perder estilo. Combínalo con jeans, vestidos o pantalones de tela: siempre suma un toque pulido a tu look. Sienna es ese básico que vas a querer usar todos los días. Variantes disponibles: Negro / 36.</g:description>
@@ -31850,7 +31864,7 @@
     <item>
       <g:id>15062494544236</g:id>
       <g:title>Cartera tote japon mediana</g:title>
-      <g:description> Variantes disponibles: Rojo Oscuro / Unica, Verde Oliva / Unica, Beige / Unica, Negro / Unica.</g:description>
+      <g:description> Variantes disponibles: Rojo Oscuro / Unica, Beige / Unica, Negro / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-japon-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424026244-rojo-oscuro-1_7a08fd9e-8c5f-4b0c-b822-e3d11460f002.jpg?v=1796835275</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -32031,10 +32045,10 @@
     <item>
       <g:id>15062505390444</g:id>
       <g:title>Mochila croacia pequeña</g:title>
-      <g:description> Variantes disponibles: Taupe / Unica.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-croacia-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664036508-taupe-1.jpg?v=1796836234</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -37530,12 +37544,11 @@
     <item>
       <g:id>15065135874412</g:id>
       <g:title>Billetera metallique pequeña</g:title>
-      <g:description> Variantes disponibles: Dorado Medio / Unica, Negro / Unica, Plateado / Unica.</g:description>
+      <g:description> Variantes disponibles: Negro / Unica, Plateado / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-metallique-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70195410867-dorado-medio-1.jpg?v=1796834809</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>16990.00 CLP</g:price>
-      <g:sale_price>10190.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -41444,7 +41457,7 @@
     <item>
       <g:id>15066834895212</g:id>
       <g:title>Hanging darcy</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Unica, Rosa Viejo / Unica.</g:description>
+      <g:description> Variantes disponibles: Rosa Viejo / Unica.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/hanging-darcy</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032h22457-blanco-crudo-1.jpg?v=1796835185</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -47569,10 +47582,10 @@
     <item>
       <g:id>14663846429036</g:id>
       <g:title>Billetera metallique pequeña dorado medio</g:title>
-      <g:description>La billetera Metallique de Amphora es el complemento perfecto para quienes buscan funcionalidad y estilo. Elaborada en PU de color dorado medio, su diseño práctico y elegante permite llevar lo esencial siempre a mano. Metallique es el accesorio que no puede faltar en tu colección. Variantes disponibles: Dorado Medio / Unica.</g:description>
+      <g:description>La billetera Metallique de Amphora es el complemento perfecto para quienes buscan funcionalidad y estilo. Elaborada en PU de color dorado medio, su diseño práctico y elegante permite llevar lo esencial siempre a mano. Metallique es el accesorio que no puede faltar en tu colección.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-cierre-exterior-metallique-dorado-medio</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70195410867-dorado-medio-1.jpg?v=1796834809</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>16990.00 CLP</g:price>
       <g:sale_price>10190.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -55669,10 +55682,10 @@
     <item>
       <g:id>14962699403628</g:id>
       <g:title>Hanging darcy blanco crudo</g:title>
-      <g:description>Darcy es un colgante hanging de perfil clásico básico, en nylon y PU liso blanco crudo con broche y herrajes niquelados. Un tono fresco para tu cartera. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look. Variantes disponibles: Blanco Crudo / Unica.</g:description>
+      <g:description>Darcy es un colgante hanging de perfil clásico básico, en nylon y PU liso blanco crudo con broche y herrajes niquelados. Un tono fresco para tu cartera. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/hanging-darcy-pequena-blanco-crudo-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032h22457-blanco-crudo-1.jpg?v=1796835185</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>14990.00 CLP</g:price>
       <g:sale_price>9990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -57315,20 +57328,6 @@
       <g:sale_price>7990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MONEDERO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14939508474220</g:id>
-      <g:title>Tarjetero voyage pequeña rojo</g:title>
-      <g:description>Voyage también viene en formato tarjetero, en PU rojo de perfil clásico básico con botón a presión y herrajes pintados en negro. Un accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Variantes disponibles: Rojo / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/tarjetero-voyage-pequena-rojo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355499140-rojo-1.jpg?v=1796835457</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>13990.00 CLP</g:price>
-      <g:sale_price>8990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TARJETERO</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -62348,20 +62347,6 @@
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14680441028972</g:id>
-      <g:title>Cartera tote japon mediana verde oliva</g:title>
-      <g:description>La cartera #Japón está diseñada para esas mujeres que valoran el estilo casual y la funcionalidad. Hecha de nylon verde oliva duradero, combina dos asas cortas para un look clásico con una correa ajustable que se adapta a cualquier situación. Sus cuatro bolsillos estratégicamente distribuidos ofrecen espacio para todo lo necesario, mientras su diseño sport casual aporta un toque moderno a tu rutina. #Japón está lista para acompañarte en cada movimiento. Variantes disponibles: Verde Oliva / Unica.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-mediana-japon-verde-oliva</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424026238-verde-oliva-1.jpg?v=1796835395</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TOTE</g:product_type>
       <g:condition>new</g:condition>
@@ -71330,10 +71315,10 @@
     <item>
       <g:id>14680441160044</g:id>
       <g:title>Mochila croacia pequeña taupe</g:title>
-      <g:description>Shine like a diamond con la mochila #Croacia taupe . Hecha de cuerina con un deslumbrante acabado metalizado. Tiene 3 bolsillos interiores, bolsillo exterior y monedero incluido para organizar tu día de una manera funcional. Además cuenta con una capacidad de 10 litros, lo que la hace una gran opción para acompañarte en toda ocasión ¿Quién dijo que lo práctico no podía tener estilo? Variantes disponibles: Taupe / Unica.</g:description>
+      <g:description>Shine like a diamond con la mochila #Croacia taupe . Hecha de cuerina con un deslumbrante acabado metalizado. Tiene 3 bolsillos interiores, bolsillo exterior y monedero incluido para organizar tu día de una manera funcional. Además cuenta con una capacidad de 10 litros, lo que la hace una gran opción para acompañarte en toda ocasión ¿Quién dijo que lo práctico no podía tener estilo?</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-pequena-croacia-taupe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664036508-taupe-1.jpg?v=1796836234</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
