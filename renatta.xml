@@ -380,7 +380,7 @@
     <item>
       <g:id>10329891471460</g:id>
       <g:title>FALDA VUELO CONTRASTE</g:title>
-      <g:description>Falda larga con volante en delantero y contraste, en color blanco. Variantes disponibles: S, M, L.</g:description>
+      <g:description>Falda larga con volante en delantero y contraste, en color blanco. Variantes disponibles: XS, S, M, L.</g:description>
       <g:link>https://renattandgo.cl/products/falda-volante-contraste</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57994-blanco-1.jpg?v=1795524158</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2129,7 +2129,7 @@
     <item>
       <g:id>8715459133540</g:id>
       <g:title>TOP FRUNCIDO BAJO</g:title>
-      <g:description>Top sin manga con estampado floral en color verde y detalle de fruncido ajustable en bajo con lazada. Variantes disponibles: XS.</g:description>
+      <g:description>Top sin manga con estampado floral en color verde y detalle de fruncido ajustable en bajo con lazada. Variantes disponibles: XS, S.</g:description>
       <g:link>https://renattandgo.cl/products/top-fruncido-bajo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57618-verde-1.jpg?v=1794396914</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3546,10 +3546,10 @@
     <item>
       <g:id>8715459493988</g:id>
       <g:title>BLUSA MANGA CORTA VUELOS ESCOTE V</g:title>
-      <g:description>Blusa de manga corta de color verde con volantes en delantero y mangas y escote en V. Variantes disponibles: VERDE / L.</g:description>
+      <g:description>Blusa de manga corta de color verde con volantes en delantero y mangas y escote en V.</g:description>
       <g:link>https://renattandgo.cl/products/blusa-manga-corta-volantes-escote-v</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57697-1-814c126c-f1ba-44ef-8b5e-588839e47bb5.jpg?v=1788358835</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type>Blusas</g:product_type>
@@ -5330,7 +5330,7 @@
     <item>
       <g:id>8617139535972</g:id>
       <g:title>TOP TEJIDO JAPO GRIS OSCURO</g:title>
-      <g:description>Top de punto tipo japo de manga corta en color antracita. Variantes disponibles: S.</g:description>
+      <g:description>Top de punto tipo japo de manga corta en color antracita. Variantes disponibles: S, M.</g:description>
       <g:link>https://renattandgo.cl/products/top-punto-japo-antracita-57192</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57192-1-af01e620-fa30-44a1-bc85-d0ebe36d554b.jpg?v=1783453914</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8332,10 +8332,10 @@
     <item>
       <g:id>8719343845476</g:id>
       <g:title>BLUSA MANGA CORTA VOLANTES ESCOTE V</g:title>
-      <g:description> Variantes disponibles: VERDE / L.</g:description>
+      <g:description></g:description>
       <g:link>https://renattandgo.cl/products/blusa-manga-corta-volantes-escote-v-2</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57697-1-814c126c-f1ba-44ef-8b5e-588839e47bb5.jpg?v=1788358835</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:brand>Renatta&amp;Go</g:brand>
       <g:product_type></g:product_type>
