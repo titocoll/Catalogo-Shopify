@@ -2534,10 +2534,10 @@
     <item>
       <g:id>14881594409324</g:id>
       <g:title>Cartera bandolera carrie pequeña negro</g:title>
-      <g:description>Carrie es una bandolera pequeña de perfil clásico básico, en PU texturizado negro con cierre y herrajes dorado claro. Un diseño elegante. Ideal para quienes buscan un diseño que combine funcionalidad y actitud en un mismo accesorio. Variantes disponibles: Negro / Única.</g:description>
+      <g:description>Carrie es una bandolera pequeña de perfil clásico básico, en PU texturizado negro con cierre y herrajes dorado claro. Un diseño elegante. Ideal para quienes buscan un diseño que combine funcionalidad y actitud en un mismo accesorio.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-carrie-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40434205701-negro-1.jpg?v=1796835222</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>28990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -3688,10 +3688,10 @@
     <item>
       <g:id>14881591230828</g:id>
       <g:title>Cartera tote porta notebook mabel grande café oscuro</g:title>
-      <g:description>La cartera tote porta notebook Mabel de Amphora es la compañera ideal para la mujer que lo lleva todo con estilo. Confeccionada en PU de color café oscuro, combina capacidad y elegancia para el trabajo y más allá. Mabel mantiene tu laptop y accesorios organizados sin sacrificar el look. Variantes disponibles: Café Oscuro / Única.</g:description>
+      <g:description>La cartera tote porta notebook Mabel de Amphora es la compañera ideal para la mujer que lo lleva todo con estilo. Confeccionada en PU de color café oscuro, combina capacidad y elegancia para el trabajo y más allá. Mabel mantiene tu laptop y accesorios organizados sin sacrificar el look.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-porta-notebook-mabel-grande-cafe-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364077613-cafe-oscuro-1.jpg?v=1796835338</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>48990.00 CLP</g:price>
       <g:sale_price>44990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -5827,20 +5827,6 @@
       <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15523001041260</g:id>
-      <g:title>Cartera bandolera paula mediana taupe</g:title>
-      <g:description>Paula suma el taupe a su versión bandolera mediana, de perfil clásico básico en PU graneado con cierre y herrajes pintados en negro, para llevar al hombro. Un básico que no puede faltar en tu colección, versátil para cualquier ocasión del día. Variantes disponibles: Taupe / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-paula-mediana-taupe</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364017808-taupe-1_3f3e1578-a089-4b4c-a22c-4698a4e632d7.jpg?v=1796836040</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>20990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -34241,12 +34227,11 @@
     <item>
       <g:id>15064907121004</g:id>
       <g:title>Cartera tote porta notebook mabel grande</g:title>
-      <g:description> Variantes disponibles: Café Oscuro / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-porta-notebook-mabel-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364077657-blanco-crudo-1.jpg?v=1796835776</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>48990.00 CLP</g:price>
-      <g:sale_price>44990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -35536,10 +35521,10 @@
     <item>
       <g:id>15064950899052</g:id>
       <g:title>Cartera bandolera carrie pequeña</g:title>
-      <g:description> Variantes disponibles: Negro / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-carrie-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40434205701-negro-1.jpg?v=1796835222</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>28990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -36633,12 +36618,12 @@
     <item>
       <g:id>15064985076076</g:id>
       <g:title>Mochila jenny mediana</g:title>
-      <g:description> Variantes disponibles: Café / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-jenny-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423630010-cafe-1.jpg?v=1796834483</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>36990.00 CLP</g:price>
-      <g:sale_price>32990.00 CLP</g:sale_price>
+      <g:sale_price>29990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -40554,7 +40539,7 @@
     <item>
       <g:id>15065651741036</g:id>
       <g:title>Cinturon munich</g:title>
-      <g:description> Variantes disponibles: Negro / S, Taupe / L, Taupe / M, Taupe / S.</g:description>
+      <g:description> Variantes disponibles: Negro / S, Taupe / M, Taupe / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-munich</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-munichb37101-2-a5a99765-49a8-4ef8-a370-eaede1b60614.jpg?v=1789584132</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -42617,10 +42602,10 @@
     <item>
       <g:id>15075328557420</g:id>
       <g:title>Cartera bandolera paula mediana</g:title>
-      <g:description> Variantes disponibles: Taupe / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-paula-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364017808-taupe-1_3f3e1578-a089-4b4c-a22c-4698a4e632d7.jpg?v=1796836040</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>20990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -49050,10 +49035,10 @@
     <item>
       <g:id>15035746648428</g:id>
       <g:title>Mochila jenny mediana café</g:title>
-      <g:description>Amamos los bolsos minimalistas. Te presentamos a Jenny, la mochila de Amphora en color café, ideal para acompañarte a todas partes, ya sea a la oficina o a la universidad. Confeccionada en PU y de tamaño mediano, cuenta con dos compartimentos externos, tres internos y una tapa que brinda mayor seguridad a tus objetos. Sus detalles en tono plateado aportan un toque sofisticado y facilitan combinarla con cualquier outfit. Jenny, ¡bienvenida a tu colección! Variantes disponibles: Café / Única.</g:description>
+      <g:description>Amamos los bolsos minimalistas. Te presentamos a Jenny, la mochila de Amphora en color café, ideal para acompañarte a todas partes, ya sea a la oficina o a la universidad. Confeccionada en PU y de tamaño mediano, cuenta con dos compartimentos externos, tres internos y una tapa que brinda mayor seguridad a tus objetos. Sus detalles en tono plateado aportan un toque sofisticado y facilitan combinarla con cualquier outfit. Jenny, ¡bienvenida a tu colección!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-jenny-mediana-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423630010-cafe-1.jpg?v=1796834483</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>36990.00 CLP</g:price>
       <g:sale_price>32990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -71852,7 +71837,7 @@
     <item>
       <g:id>9478769869115</g:id>
       <g:title>Cinturon munich taupe</g:title>
-      <g:description>Munich es un cinturón que iluminará tu outfit con sus múltiples estrellas en tonos plata. Confeccionado en PU liso y de tamaño pequeño, este cinturón en tonos negros completará tu look con su estilo más rockero pero chic. Nice to meet you, Munich! Variantes disponibles: Taupe / L, Taupe / M, Taupe / S.</g:description>
+      <g:description>Munich es un cinturón que iluminará tu outfit con sus múltiples estrellas en tonos plata. Confeccionado en PU liso y de tamaño pequeño, este cinturón en tonos negros completará tu look con su estilo más rockero pero chic. Nice to meet you, Munich! Variantes disponibles: Taupe / M, Taupe / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-munich-taupe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/munichb37108-taupe-1.jpg?v=1796835691</g:image_link>
       <g:availability>in_stock</g:availability>
