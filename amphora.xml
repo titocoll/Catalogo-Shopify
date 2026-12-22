@@ -5,15 +5,16 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
-      <g:id>15306979705196</g:id>
-      <g:title>Aros orion plateado</g:title>
-      <g:description>You&apos;re so silver! Hablamos de Orion, aros en zamac con baño de plata que tienen el toque justo de brillo y elegancia. Su diseño delicado y compacto aporta un estilo refinado y moderno, y su cierre de tuerca asegura que se mantengan en su lugar durante todo el día. Ideales para combinar con looks casuales o de oficina, los aros Orion son un must have. Variantes disponibles: Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/aros-orion-plateado</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d48361-plateado-1.jpg?v=1796835165</g:image_link>
+      <g:id>15193772425580</g:id>
+      <g:title>Billetera con aleta fabio café oscuro</g:title>
+      <g:description>Fabio también viene con aleta, en cuero café oscuro, un básico atemporal y elegante para llevar en el bolsillo. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Café Oscuro / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/billetera-con-aleta-fabio-cafe-oscuro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80225171113-cafe-oscuro-1.jpg?v=1796834696</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>16990.00 CLP</g:price>
+      <g:price>29990.00 CLP</g:price>
+      <g:sale_price>19990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
-      <g:product_type>ARETES</g:product_type>
+      <g:product_type>BILLETERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -26,6 +27,146 @@
       <g:availability>in_stock</g:availability>
       <g:price>18990.00 CLP</g:price>
       <g:sale_price>10990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14756071211372</g:id>
+      <g:title>Aros argollas ruty dorado claro</g:title>
+      <g:description>In a world full of trends, be timeless con #Ruty. Con un diseño minimalista estas argollas doradas son ese accesorio clave que se adapta a cualquier ocasión. Fabricados en metal con baño de oro 18K capturan la esencia de la elegancia y la versatilidad. Su cierre de tuerca asegura comodidad durante todo el día, mientras que su delicado tamaño le otorga el equilibrio preciso entre discreción y estilo. #Ruty es la apuesta segura para darle un toque de brillo a tu look. Variantes disponibles: Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-ruty-dorado-claro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d49859-dorado-claro-1.jpg?v=1796854576</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
+      <g:sale_price>11990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14756069310828</g:id>
+      <g:title>Aros anais plateado</g:title>
+      <g:description>Los aros #Anais son el toque perfecto para quienes aprecian lo sencillo y elegante. Con un diseño delicado en metal plateado y un baño de plata mil, aportan una luminosidad suave y sofisticada. Su cierre de tuerca garantiza seguridad y comodidad durante todo el día. Para quienes se atreven a destacar sin perder autenticidad, #Anais es la elección ideal. Variantes disponibles: Plateado / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-anais-plateado</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d54861-plateado-1.jpg?v=1796834305</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
+      <g:sale_price>11990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14709161525612</g:id>
+      <g:title>Hanging rania negro</g:title>
+      <g:description>Rania es un colgante hanging en PU graneado negro, con herrajes niquelados. Ese detalle pequeño que suma personalidad y un toque de estilo a cualquier cartera. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look. Variantes disponibles: Negro / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/hanging-rania-negro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032h20801-negro-1.jpg?v=1796834471</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>9990.00 CLP</g:price>
+      <g:sale_price>6990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>HANGING</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>9798323700027</g:id>
+      <g:title>Collar orlandi dorado</g:title>
+      <g:description>Los accesorios gold se posicionan como un favorito esta temporada. Conoce nuestro collar corto Orlandi de Amphora. Su estilo y pequeños detalles, te aportarán un toque de brillo a tu look. Bañado en oro 18 K, no querrás dejar de usarlo. We love it! Variantes disponibles: Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/collar-orlandi-dorado</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d36251-dorado-1.jpg?v=1796854611</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>24990.00 CLP</g:price>
+      <g:sale_price>16990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>COLLAR</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14756073603436</g:id>
+      <g:title>Aros alaska plateado</g:title>
+      <g:description>Girls just wanna have #Alaska. Con su diseño compacto y elegante, son el equilibrio entre minimalismo y lujo, aportando ese toque chic que eleva cualquier look. Fabricados en metal con baño deplata mil son los aros indicados para brillar sin preocupaciones. Si lo tuyo es el estilo sofisticado con un toque moderno los aros #Alaska serán tu compañero ideal. Variantes disponibles: Plateado / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-alaska-plateado</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d48561-plateado-1.jpg?v=1796854599</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>16990.00 CLP</g:price>
+      <g:sale_price>9990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14927772746092</g:id>
+      <g:title>Aros argollas anita plateado</g:title>
+      <g:description>#Anita tiene el toque plateado que ilumina tu rostro. Estos aros de argollas, hechos de metal plateado con baño de plata mil, son el accesorio chic que transformará tu look con elegancia y estilo. Su tamaño compacto, combinado con el diseño minimalista, hace de #Anita el complemento ideal para resaltar tu belleza natural sin esfuerzo. Cuentan con un práctico cierre de tuerca, asegurando un ajuste perfecto todo el día. #Anita es esa pieza atemporal que sabe cómo destacar en cualquier ocasión Variantes disponibles: Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-anita-plateado</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d49661-plateado-1.jpg?v=1796834720</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
+      <g:sale_price>11990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14756073111916</g:id>
+      <g:title>Aros argollas alicia plateado</g:title>
+      <g:description>In #Alicia we trust! Porque son esas argollas que nunca fallan. Confeccionadas en metal con de plata mil, combinan brillo y sofisticación con un diseño clásico que siempre se reinventa. Su tamaño mediano las hace versátiles, ideales para elevar cualquier look sin esfuerzo. Además, su cierre de tuerca asegura comodidad y seguridad durante todo el día.Si buscas un accesorio con actitud y elegancia #Alicia es la elección que lo tiene todo. Variantes disponibles: Plateado / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-alicia-plateado</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d50161-plateado-1.jpg?v=1796854595</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>22990.00 CLP</g:price>
+      <g:sale_price>13990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14756072784236</g:id>
+      <g:title>Aros argollas ruty plateado</g:title>
+      <g:description>In a world full of trends, be timeless con #Ruty. Con un diseño minimalista estas argollas plateadas son ese accesorio clave que se adapta a cualquier ocasión. Fabricados en metal conbaño de plata mil capturan la esencia de la elegancia y la versatilidad. Su cierre de tuerca asegura comodidad durante todo el día, mientras que su delicado tamaño le otorga el equilibrio preciso entre discreción y estilo. #Ruty es la apuesta segura para darle un toque de brillo a tu look. Variantes disponibles: Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-ruty-plateado</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d49861-plateado-1.jpg?v=1796854581</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
+      <g:sale_price>11990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14756071145836</g:id>
+      <g:title>Aros con colgante ronda dorado claro</g:title>
+      <g:description>#Ronda es esa pieza que te empuja a ir más allá. Estos aros con colgante en metal dorado claro con baño de oro 18K de 5 cm son el equilibrio entre lo audaz y lo sofisticado. Su diseño elegante y llamativo, con un toque moderno, es perfecto para destacar en cualquier ocasión. Con su cierre de tuerca, son cómodos y seguros, para que puedas moverte libremente sin perder el estilo. #Ronda es más que un accesorio, es un recordatorio de que la vida está llena de momentos para descubrir y explorar. Variantes disponibles: Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-con-colgante-ronda-dorado-claro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d51459-dorado-claro-1.jpg?v=1796854593</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>22990.00 CLP</g:price>
+      <g:sale_price>13990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14927772811628</g:id>
+      <g:title>Aros argollas anita dorado claro</g:title>
+      <g:description>#Anita tiene el toque dorado que ilumina tu rostro. Estos aros de argollas, hechos de metal dorado claro con baño de oro 18K, son el accesorio chic que transformará tu look con elegancia y estilo. Su tamaño compacto, combinado con el diseño minimalista, hacen de #Anita el complemento ideal para resaltar tu belleza natural sin esfuerzo. Cuentan con un práctico cierre de tuerca, asegurando un ajuste perfecto todo el día. #Anita es esa pieza atemporal que sabe cómo destacar en cualquier ocasión Variantes disponibles: Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-anita-dorado-claro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d49659-dorado-claro-1.jpg?v=1796854622</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>19990.00 CLP</g:price>
+      <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>AROS</g:product_type>
       <g:condition>new</g:condition>
@@ -48,10 +189,10 @@
     <item>
       <g:id>15257614745964</g:id>
       <g:title>Billetera roses mediana lila</g:title>
-      <g:description>Roses es una billetera mediana en PU lila, con cierre y botón, herrajes pintados en negro. Un accesorio elegante para tu día a día. Un básico infaltable que combina organización y estilo en un solo accesorio. Variantes disponibles: Lila / Única.</g:description>
+      <g:description>Roses es una billetera mediana en PU lila, con cierre y botón, herrajes pintados en negro. Un accesorio elegante para tu día a día. Un básico infaltable que combina organización y estilo en un solo accesorio.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-roses-mediana-lila</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7019553440023-lila-1.jpg?v=1796834353</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
@@ -2534,10 +2675,10 @@
     <item>
       <g:id>14881594409324</g:id>
       <g:title>Cartera bandolera carrie pequeña negro</g:title>
-      <g:description>Carrie es una bandolera pequeña de perfil clásico básico, en PU texturizado negro con cierre y herrajes dorado claro. Un diseño elegante. Ideal para quienes buscan un diseño que combine funcionalidad y actitud en un mismo accesorio.</g:description>
+      <g:description>Carrie es una bandolera pequeña de perfil clásico básico, en PU texturizado negro con cierre y herrajes dorado claro. Un diseño elegante. Ideal para quienes buscan un diseño que combine funcionalidad y actitud en un mismo accesorio. Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-carrie-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40434205701-negro-1.jpg?v=1796835222</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>28990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -3688,10 +3829,10 @@
     <item>
       <g:id>14881591230828</g:id>
       <g:title>Cartera tote porta notebook mabel grande café oscuro</g:title>
-      <g:description>La cartera tote porta notebook Mabel de Amphora es la compañera ideal para la mujer que lo lleva todo con estilo. Confeccionada en PU de color café oscuro, combina capacidad y elegancia para el trabajo y más allá. Mabel mantiene tu laptop y accesorios organizados sin sacrificar el look.</g:description>
+      <g:description>La cartera tote porta notebook Mabel de Amphora es la compañera ideal para la mujer que lo lleva todo con estilo. Confeccionada en PU de color café oscuro, combina capacidad y elegancia para el trabajo y más allá. Mabel mantiene tu laptop y accesorios organizados sin sacrificar el look. Variantes disponibles: Café Oscuro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-porta-notebook-mabel-grande-cafe-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364077613-cafe-oscuro-1.jpg?v=1796835338</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>48990.00 CLP</g:price>
       <g:sale_price>44990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -13369,11 +13510,12 @@
     <item>
       <g:id>15422703272300</g:id>
       <g:title>Billetera roses mediana</g:title>
-      <g:description> Variantes disponibles: Lila / Única, Rojo / Única, Negro / Única, Amarillo / Única.</g:description>
+      <g:description> Variantes disponibles: Rojo / Única, Negro / Única, Amarillo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-roses-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7019553440023-lila-1.jpg?v=1796834353</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
+      <g:sale_price>17990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -28065,20 +28207,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15193772425580</g:id>
-      <g:title>Billetera con aleta fabio café oscuro</g:title>
-      <g:description>Fabio también viene con aleta, en cuero café oscuro, un básico atemporal y elegante para llevar en el bolsillo. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Café Oscuro / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-con-aleta-fabio-cafe-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80225171113-cafe-oscuro-1.jpg?v=1796834696</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>29990.00 CLP</g:price>
-      <g:sale_price>19990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15043213132140</g:id>
       <g:title>Hanging tipo monedero monichi blanco crudo</g:title>
       <g:description>El monedero Monichi de Amphora es el pequeño accesorio con gran personalidad. Elaborado en PU de color blanco crudo, su diseño práctico y cuidado te permite llevar tus monedas y tarjetas siempre a mano. El complemento perfecto para cualquier look. Variantes disponibles: Blanco Crudo / Única.</g:description>
@@ -34199,7 +34327,7 @@
     <item>
       <g:id>15064906891628</g:id>
       <g:title>Cartera bandolera yanis pequeña</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Única, Negro / Única, Negro especial / Única.</g:description>
+      <g:description> Variantes disponibles: Blanco Crudo / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-yanis-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364076357-blanco-crudo-1.jpg?v=1796834583</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -34227,11 +34355,12 @@
     <item>
       <g:id>15064907121004</g:id>
       <g:title>Cartera tote porta notebook mabel grande</g:title>
-      <g:description> Variantes disponibles: Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Café Oscuro / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-porta-notebook-mabel-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364077657-blanco-crudo-1.jpg?v=1796835776</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>48990.00 CLP</g:price>
+      <g:sale_price>44990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -34282,7 +34411,7 @@
     <item>
       <g:id>15064907841900</g:id>
       <g:title>Cartera tote baul tamy mediana</g:title>
-      <g:description> Variantes disponibles: Beige / Única, Negro / Única, Negro especial / Única.</g:description>
+      <g:description> Variantes disponibles: Negro / Única, Negro especial / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-baul-tamy-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364078905-beige-1.jpg?v=1796835741</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -35521,10 +35650,10 @@
     <item>
       <g:id>15064950899052</g:id>
       <g:title>Cartera bandolera carrie pequeña</g:title>
-      <g:description></g:description>
+      <g:description> Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-carrie-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40434205701-negro-1.jpg?v=1796835222</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>28990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -38432,7 +38561,7 @@
     <item>
       <g:id>15065155043692</g:id>
       <g:title>Monedero con bolsillo frontal grecia pequeña</g:title>
-      <g:description> Variantes disponibles: Café / Única, Negro / Única, Rojo Oscuro / Única.</g:description>
+      <g:description> Variantes disponibles: Café / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-con-bolsillo-frontal-grecia-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489010-cafe-1.jpg?v=1796836283</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -40420,7 +40549,7 @@
     <item>
       <g:id>15065633259884</g:id>
       <g:title>Cinturon flaviana</g:title>
-      <g:description> Variantes disponibles: Café / S, Café / L, Negro / S, Negro / M, Negro / L.</g:description>
+      <g:description> Variantes disponibles: Café / S, Negro / S, Negro / M, Negro / L.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-flaviana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/flavianab18610-cafe-1.jpg?v=1796834744</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -40677,7 +40806,7 @@
     <item>
       <g:id>15065653215596</g:id>
       <g:title>Cinturon roxana</g:title>
-      <g:description> Variantes disponibles: Beige Oscuro / S, Beige Oscuro / M, Beige Oscuro / L, Negro / S, Negro / M, Negro / L.</g:description>
+      <g:description> Variantes disponibles: Beige Oscuro / S, Beige Oscuro / M, Beige Oscuro / L, Negro / S, Negro / M.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-roxana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/roxanab45506-beige-oscuro-1.jpg?v=1796835107</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -40747,7 +40876,7 @@
     <item>
       <g:id>15065654657388</g:id>
       <g:title>Cinturon lily</g:title>
-      <g:description> Variantes disponibles: Café Medio / S, Café Medio / M, Café Medio / L, Negro / S, Negro / M, Negro / L.</g:description>
+      <g:description> Variantes disponibles: Café Medio / M, Negro / S, Negro / M, Negro / L.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-lily</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/lilyb46011-cafe-medio-1.jpg?v=1796834668</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -40788,7 +40917,7 @@
     <item>
       <g:id>15065654788460</g:id>
       <g:title>Cinturon lina</g:title>
-      <g:description> Variantes disponibles: Beige / S, Beige / M, Beige / L, Negro / S, Negro / M, Negro / L.</g:description>
+      <g:description> Variantes disponibles: Beige / S, Beige / L, Negro / S, Negro / M, Negro / L.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-lina</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/linab46105-beige-1.jpg?v=1796834616</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -40884,10 +41013,10 @@
     <item>
       <g:id>15065671303532</g:id>
       <g:title>Aros alaska</g:title>
-      <g:description></g:description>
+      <g:description> Variantes disponibles: Plateado / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/aros-alaska</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d48559-dorado-claro-1.jpg?v=1796836102</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>16990.00 CLP</g:price>
       <g:sale_price>9990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -40954,7 +41083,7 @@
     <item>
       <g:id>15065683034476</g:id>
       <g:title>Aros argollas alicia</g:title>
-      <g:description> Variantes disponibles: Dorado Claro / Única.</g:description>
+      <g:description> Variantes disponibles: Dorado Claro / Única, Plateado / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-alicia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d50159-dorado-claro-1.jpg?v=1796836265</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -41094,7 +41223,7 @@
     <item>
       <g:id>15066768408940</g:id>
       <g:title>Aros anais</g:title>
-      <g:description> Variantes disponibles: Dorado Claro / Única.</g:description>
+      <g:description> Variantes disponibles: Dorado Claro / Única, Plateado / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/aros-anais</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d54859-dorado-claro-1.jpg?v=1796835153</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -41823,7 +41952,7 @@
     <item>
       <g:id>15066843119980</g:id>
       <g:title>Longstrap granada</g:title>
-      <g:description> Variantes disponibles: Café Oscuro / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Café Oscuro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/longstrap-granada</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032l14313-cafe-oscuro-1.jpg?v=1796836054</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -55412,10 +55541,10 @@
     <item>
       <g:id>14962699174252</g:id>
       <g:title>Llavero voyage pequeña blanco</g:title>
-      <g:description>Voyage es un llavero pequeño en PU liso blanco, de perfil clásico básico con gancho y herrajes niquelados. Un detalle práctico y elegante para llevar tus llaves siempre a mano con estilo. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look. Variantes disponibles: Única.</g:description>
+      <g:description>Voyage es un llavero pequeño en PU liso blanco, de perfil clásico básico con gancho y herrajes niquelados. Un detalle práctico y elegante para llevar tus llaves siempre a mano con estilo. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/llavero-voyage-pequena-blanco-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7069h223502-blanco-1.jpg?v=1796834332</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>9990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>LLAVERO</g:product_type>
@@ -59144,10 +59273,10 @@
     <item>
       <g:id>14914653323628</g:id>
       <g:title>Monedero con bolsillo frontal grecia pequeña rojo oscuro</g:title>
-      <g:description>A bold touch for your essentials. Si te gusta destacar, el monedero Grecia rojo oscuro es para ti. Confeccionado en ecocuero graneado, cuenta con un bolsillo frontal para mayor comodidad y un cierre de broche que mantiene todo en su lugar. Variantes disponibles: Rojo Oscuro / Única.</g:description>
+      <g:description>A bold touch for your essentials. Si te gusta destacar, el monedero Grecia rojo oscuro es para ti. Confeccionado en ecocuero graneado, cuenta con un bolsillo frontal para mayor comodidad y un cierre de broche que mantiene todo en su lugar.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-con-bolsillo-frontal-pequena-grecia-rojo-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489044-rojo-oscuro-1.jpg?v=1796834968</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>13990.00 CLP</g:price>
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -59522,7 +59651,7 @@
     <item>
       <g:id>14914660499820</g:id>
       <g:title>Cinturón roxana negro</g:title>
-      <g:description>Roxana es un cinturón en PU snake negro, de perfil clásico básico con hebilla dorado claro. Su textura distinta le suma un toque de personalidad a la cintura. Un básico versátil que se adapta a looks del día a día y también a los más elaborados. Variantes disponibles: Negro / S, Negro / M, Negro / L.</g:description>
+      <g:description>Roxana es un cinturón en PU snake negro, de perfil clásico básico con hebilla dorado claro. Su textura distinta le suma un toque de personalidad a la cintura. Un básico versátil que se adapta a looks del día a día y también a los más elaborados. Variantes disponibles: Negro / S, Negro / M.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-roxana-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/roxanab45501-negro-1.jpg?v=1796836135</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -59787,10 +59916,10 @@
     <item>
       <g:id>14914651554156</g:id>
       <g:title>Cartera bandolera yanis pequeña negro especial</g:title>
-      <g:description>Con un diseño compacto y múltiples bolsillos, esta bandolera negra es perfecta para quienes buscan practicidad sin sacrificar estilo. Fabricada en símil cuero con cierres metálicos a la vista, suma un toque moderno y utilitario a tu look diario. Variantes disponibles: Negro especial / Única.</g:description>
+      <g:description>Con un diseño compacto y múltiples bolsillos, esta bandolera negra es perfecta para quienes buscan practicidad sin sacrificar estilo. Fabricada en símil cuero con cierres metálicos a la vista, suma un toque moderno y utilitario a tu look diario.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-yanis-pequena-negro-especial</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364076356-negro-especial-1.jpg?v=1796835905</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>26990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -59913,7 +60042,7 @@
     <item>
       <g:id>14914651849068</g:id>
       <g:title>Cinturón lily café medio</g:title>
-      <g:description>Lily es un cinturón en PU liso café medio, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. El accesorio perfecto para marcar la cintura y darle estructura a cualquier look, casual o formal. Variantes disponibles: Café Medio / S, Café Medio / M, Café Medio / L.</g:description>
+      <g:description>Lily es un cinturón en PU liso café medio, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. El accesorio perfecto para marcar la cintura y darle estructura a cualquier look, casual o formal. Variantes disponibles: Café Medio / M.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-lily-cafe-medio</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/lilyb46011-cafe-medio-1.jpg?v=1796834668</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -59996,7 +60125,7 @@
     <item>
       <g:id>14914659778924</g:id>
       <g:title>Cinturón lina beige</g:title>
-      <g:description>Lina es un cinturón en PU liso beige, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Un básico versátil que se adapta a looks del día a día y también a los más elaborados. Variantes disponibles: Beige / S, Beige / M, Beige / L.</g:description>
+      <g:description>Lina es un cinturón en PU liso beige, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Un básico versátil que se adapta a looks del día a día y también a los más elaborados. Variantes disponibles: Beige / S, Beige / L.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-lina-beige</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/linab46105-beige-1.jpg?v=1796834616</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -63781,10 +63910,10 @@
     <item>
       <g:id>14881583694188</g:id>
       <g:title>Cartera tote baul tamy mediana beige</g:title>
-      <g:description>Suave, liviana y con mucha onda. Esta bandolera Amphora beige acolchada es esa pieza clave que complementa tu outfit sin sobrecargar. Su diseño moderno en nylon y sus asas mullidas la hacen irresistible para moverte cómoda y con estilo. Variantes disponibles: Beige / Única.</g:description>
+      <g:description>Suave, liviana y con mucha onda. Esta bandolera Amphora beige acolchada es esa pieza clave que complementa tu outfit sin sobrecargar. Su diseño moderno en nylon y sus asas mullidas la hacen irresistible para moverte cómoda y con estilo.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-baul-tamy-mediana-beige</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364078905-beige-1.jpg?v=1796835741</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>28990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -66612,10 +66741,10 @@
     <item>
       <g:id>14757280416108</g:id>
       <g:title>Longstrap granada negro</g:title>
-      <g:description>Style it your way. Si buscas personalizar tu cartera con un detalle sutil pero con impacto, el longstrap Granada en negro es la elección ideal. Fabricado en ecoecuero, con herrajes en niquelado y 124 cm de largo, se adapta a diferentes looks, permitiéndote llevar tu bolso cruzado o al hombro con total comodidad. #Granada ¡Dale un giro a tu estilo! Variantes disponibles: Negro / Única.</g:description>
+      <g:description>Style it your way. Si buscas personalizar tu cartera con un detalle sutil pero con impacto, el longstrap Granada en negro es la elección ideal. Fabricado en ecoecuero, con herrajes en niquelado y 124 cm de largo, se adapta a diferentes looks, permitiéndote llevar tu bolso cruzado o al hombro con total comodidad. #Granada ¡Dale un giro a tu estilo!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/longstrap-granada-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032l14301-negro-1.jpg?v=1796835822</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>12990.00 CLP</g:price>
       <g:sale_price>6990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -67801,20 +67930,6 @@
       <g:description>Xareni es un colgante hanging en PU graneado camel, con herrajes niquelados. Ese detalle pequeño que suma personalidad a cualquier cartera. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look. Variantes disponibles: Camel / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/hanging-xareni-camel</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032h21407-camel-1.jpg?v=1796834305</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>9990.00 CLP</g:price>
-      <g:sale_price>6990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>HANGING</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14709161525612</g:id>
-      <g:title>Hanging rania negro</g:title>
-      <g:description>Rania es un colgante hanging en PU graneado negro, con herrajes niquelados. Ese detalle pequeño que suma personalidad y un toque de estilo a cualquier cartera. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look. Variantes disponibles: Negro / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/hanging-rania-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032h20801-negro-1.jpg?v=1796834471</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>9990.00 CLP</g:price>
       <g:sale_price>6990.00 CLP</g:sale_price>
@@ -70207,7 +70322,7 @@
     <item>
       <g:id>9478570410299</g:id>
       <g:title>Cinturón flaviana café</g:title>
-      <g:description>El estilo está en los detalles y su textura. Nuestro cinturón Flaviana es el complemento perfecto para darle un toque a tu outfit. Su material PU y su hebilla color dorada, le añaden personalidad que lo convertirán un esencial en tu closet. Thank you Flaviana! Variantes disponibles: Café / S, Café / L.</g:description>
+      <g:description>El estilo está en los detalles y su textura. Nuestro cinturón Flaviana es el complemento perfecto para darle un toque a tu outfit. Su material PU y su hebilla color dorada, le añaden personalidad que lo convertirán un esencial en tu closet. Thank you Flaviana! Variantes disponibles: Café / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-flaviana-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/flavianab18610-cafe-1.jpg?v=1796834744</g:image_link>
       <g:availability>in_stock</g:availability>
