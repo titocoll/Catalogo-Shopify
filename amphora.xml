@@ -5,6 +5,33 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>14914653323628</g:id>
+      <g:title>Monedero con bolsillo frontal grecia pequeña rojo oscuro</g:title>
+      <g:description>A bold touch for your essentials. Si te gusta destacar, el monedero Grecia rojo oscuro es para ti. Confeccionado en ecocuero graneado, cuenta con un bolsillo frontal para mayor comodidad y un cierre de broche que mantiene todo en su lugar. Variantes disponibles: Rojo Oscuro / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/monedero-con-bolsillo-frontal-pequena-grecia-rojo-oscuro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489044-rojo-oscuro-1.jpg?v=1796834968</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>13990.00 CLP</g:price>
+      <g:sale_price>8990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>MONEDERO</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>14962699174252</g:id>
+      <g:title>Llavero voyage pequeña blanco</g:title>
+      <g:description>Voyage es un llavero pequeño en PU liso blanco, de perfil clásico básico con gancho y herrajes niquelados. Un detalle práctico y elegante para llevar tus llaves siempre a mano con estilo. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look. Variantes disponibles: Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/llavero-voyage-pequena-blanco-1</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7069h223502-blanco-1.jpg?v=1796834332</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>9990.00 CLP</g:price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>LLAVERO</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>15257626444140</g:id>
       <g:title>Cartera bandolera con asas camil mediana negro</g:title>
       <g:description>Camil es una bandolera con asas en PU graneado negro, con cierre y herrajes niquelados. Un diseño versátil para el día a día. Un diseño atemporal que no pasa de moda y se adapta a tu estilo personal cada día. Variantes disponibles: Negro / Única.</g:description>
@@ -15,20 +42,6 @@
       <g:sale_price>25890.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14756076945772</g:id>
-      <g:title>Aros amalia dorado claro</g:title>
-      <g:description>Be the main character with #Amalia. Estos aros confeccionados en metal dorado con baño de oro 18K son el balance perfecto entre elegancia y audacia. Con cierre de tuerca aseguran ajuste perfecto todo el día, entregándote la seguridad de llevarlos como quieras. #Amalia es más que un accesorio, son esos aros dorados que te recuerdan que el poder de ser auténtico está en ti. Variantes disponibles: Dorado Claro / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/aros-amalia-dorado-claro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d52359-dorado-claro-1.jpg?v=1796835769</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>18990.00 CLP</g:price>
-      <g:sale_price>10990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>AROS</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -241,34 +254,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14881584742764</g:id>
-      <g:title>Cartera bandolera grisel pequeña verde oliva</g:title>
-      <g:description>La Bandolera pequeña Grisel es el accesorio perfecto para días activos. Su tamaño práctico y múltiples formas de llevarla (al hombro, cruzada o en mano) la hacen versátil y cómoda. Ideal para paseos, viajes o actividades en la ciudad, un bolso que combina comodidad y estilo en cada detalle.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-grisel-pequena-verde-oliva</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424080938-verde-oliva-1.jpg?v=1796835860</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>36990.00 CLP</g:price>
-      <g:sale_price>21990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14914655813996</g:id>
-      <g:title>Billetera bissau pequeña negro</g:title>
-      <g:description>Minimal &amp;amp; stylish! La billetera pequeña Bissau en negro es la opción ideal para quienes prefieren un formato compacto sin perder capacidad. Confeccionada en ecocuero graneado con herrajes en niquelado, su broche mantiene tus pertenencias seguras. Small &amp;amp; sleek!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-bissau-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355484101-negro-1.jpg?v=1796834828</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:sale_price>13990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14732726665580</g:id>
       <g:title>Botin Taco sandra cuero negro</g:title>
       <g:description>Sandra es un botín con taco en cuero suave negro, de estilo clásico con cierre lateral. Cómodo y versátil, es tu aliado para looks casuales de temporada fría. Ideal para acompañarte todo el día, de la oficina a tus planes después del trabajo. Variantes disponibles: Negro / 38.</g:description>
@@ -311,26 +296,12 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15025301750124</g:id>
-      <g:title>Cartera bandolera belinda mediana burdeo</g:title>
-      <g:description>Belinda es la bandolera en tono burdeo, de Amphora pequeña con tapa que se convertirá en tu accesorio favorito. Confeccionada en PU graneado con detalles dorados, combina estilo y sofisticación en un diseño compacto. Su correa ajustable permite llevarla al hombro o cruzada con total comodidad. Dispone de bolsillos internos y uno externo, ideales para mantener lo esencial organizado. ¡Belinda, we love it!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-belinda-mediana-burdeo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4036421580045-burdeo-1.jpg?v=1796835462</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>38990.00 CLP</g:price>
-      <g:sale_price>31990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14939508474220</g:id>
       <g:title>Tarjetero voyage pequeña rojo</g:title>
-      <g:description>Voyage también viene en formato tarjetero, en PU rojo de perfil clásico básico con botón a presión y herrajes pintados en negro. Un accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Variantes disponibles: Rojo / Única.</g:description>
+      <g:description>Voyage también viene en formato tarjetero, en PU rojo de perfil clásico básico con botón a presión y herrajes pintados en negro. Un accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-voyage-pequena-rojo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355499140-rojo-1.jpg?v=1796835457</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>13990.00 CLP</g:price>
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -354,28 +325,14 @@
     <item>
       <g:id>9719001317691</g:id>
       <g:title>Mochila karina mediana negro especial</g:title>
-      <g:description>Urban style. Nuestra mochila Karina nos trae toda la onda lady chic. Confeccionada en PU liso, este modelo de Amphora tiene un toque casual y sofisticado, que se roba todas las miradas. Definitivamente será tu complemento perfecto, ya que trae un espacio para albergar tus objetos en sus tres bolsillos internos, cuatro exteriores y uno trasero con cierre. Es de tamaño mediana y cuenta con sus correas regulables. Karina se transformará en tu bolso favorito para esos días de oficina. You are the most comfy bag! Variantes disponibles: Negro especial / Única.</g:description>
+      <g:description>Urban style. Nuestra mochila Karina nos trae toda la onda lady chic. Confeccionada en PU liso, este modelo de Amphora tiene un toque casual y sofisticado, que se roba todas las miradas. Definitivamente será tu complemento perfecto, ya que trae un espacio para albergar tus objetos en sus tres bolsillos internos, cuatro exteriores y uno trasero con cierre. Es de tamaño mediana y cuenta con sus correas regulables. Karina se transformará en tu bolso favorito para esos días de oficina. You are the most comfy bag!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-mediana-karina-negro-especial</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423892956-negro-especial-1.jpg?v=1796836110</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14714780549484</g:id>
-      <g:title>Cartera bandolera con tapa greta pequeña beige</g:title>
-      <g:description>Sutil, femenina y lista para cualquier plan. La bandolera Greta en beige destaca por su diseño minimalista en ecocuero liso con detalles en dorado claro, que le suman un toque de luz y sofisticación. Su tapa con botón imantado resguarda tus pertenencias con seguridad, mientras que su tamaño compacto de 16 cm de alto y 22 cm de ancho la hace una opción liviana y práctica. Gracias a su correa ajustable, puedes llevarla de la manera que más te acomode. Simple yet stunning!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-pequena-greta-beige</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424064005-beige-1.jpg?v=1796835540</g:image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
+      <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -729,7 +686,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4072424300001-negro-1.jpg?v=1796835536</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
+      <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
@@ -2402,7 +2359,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423470020-denim-1.jpg?v=1796835391</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
+      <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
@@ -2583,7 +2540,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423500013-cafe-oscuro-1.jpg?v=1796835224</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
-      <g:sale_price>29990.00 CLP</g:sale_price>
+      <g:sale_price>35990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
@@ -4227,20 +4184,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15014700810604</g:id>
-      <g:title>Cartera tote shopping patricia grande animal print</g:title>
-      <g:description>Partner in crime. Les presentamos a Patricia, el bolso de Amphora que combina con todo. Confeccionada en nylon en estampado animal print, , su estilo sport-chic la hace perfecta para cualquier momento del día. De tamaño grande, cuenta con tres bolsillos internos, uno externo y uno trasero, manteniendo tus esenciales organizados. Además, posee sus asas predominants y un strap ajustable para una mayor comodidad. Además, posee su cadena gold a un costado que le aporta un toque chic y moderno. Patricia es ideal… get it now!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-shopping-patricia-grande-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042423110056-negro-especial-1.jpg?v=1796836155</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>34990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15257575981420</g:id>
       <g:title>Mochila durian negro</g:title>
       <g:description>Durian suma el PU liso a su línea de mochilas negro, con cierre, herrajes pintados en negro y 13 litros de capacidad. Una textura distinta con estilo. Se convierte en tu compañera ideal para cualquier plan, del trabajo a los viajes cortos. Variantes disponibles: Negro / Única.</g:description>
@@ -4880,20 +4823,6 @@
       <g:sale_price>29990.00 CLP</g:sale_price>
       <g:brand>Trinus</g:brand>
       <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9718956654907</g:id>
-      <g:title>Cartera bandolera con tapa elian mediana negro</g:title>
-      <g:description>Desde un mundo lejano llega Elian, la cartera bandolera con un look sofisticado que se robará miradas. Este modelo de Amphora confeccionada en PU liso, es de tamaño mediano y posee una tapa para mayor seguridad. Cuenta con tres bolsillos internos, uno externo y uno en su parte trasera. Además, cuenta con un botón imantado para su apertura. Si buscabas un bolso que no pasará desapercibido por su elegancia y estilo, Elian es la mejor opción.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-mediana-elian-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40363884801-negro-1.jpg?v=1796836155</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>38990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5570,7 +5499,7 @@
     <item>
       <g:id>15525001494892</g:id>
       <g:title>Sandalia plana lorena cuero</g:title>
-      <g:description> Variantes disponibles: Animal Print / 35, Animal Print / 36, Animal Print / 37, Animal Print / 38, Negro / 35, Negro / 36, Negro / 37, Negro / 38.</g:description>
+      <g:description> Variantes disponibles: Animal Print / 36, Animal Print / 37, Animal Print / 38, Negro / 35, Negro / 36, Negro / 37, Negro / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-plana-lorena-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/lorenaz38912-leopardo-1.jpg?v=1796834590</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5853,7 +5782,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042423410010-cafe-1_4813a9d2-81a9-4443-b509-cb5e96522cf3.jpg?v=1796835419</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
-      <g:sale_price>37990.00 CLP</g:sale_price>
+      <g:sale_price>38990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>TOTE</g:product_type>
       <g:condition>new</g:condition>
@@ -6518,19 +6447,6 @@
       <g:sale_price>17990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9478698729787</g:id>
-      <g:title>Lentes de sol málaga negro</g:title>
-      <g:description>Málaga es un lente de sol en policarbonato negro con acabado plástico brillante. Ese básico de verano que nunca pasa de moda y suma un toque de misterio a cualquier look. Ese accesorio que suma un toque de estilo a cualquier look, de día o de noche.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/lentes-de-sol-malaga-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7025g02201-negro-1.jpg?v=1796835992</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>29990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>LENTES DE SOL</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -8145,7 +8061,7 @@
     <item>
       <g:id>15276036522348</g:id>
       <g:title>Sandalia plana lorena cuero leopardo</g:title>
-      <g:description>Lorena suma un estampado leopardo a su línea de sandalias planas, ese detalle audaz que le da un twist diferente a tu look de temporada cálida. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Animal Print / 35, Animal Print / 36, Animal Print / 37, Animal Print / 38.</g:description>
+      <g:description>Lorena suma un estampado leopardo a su línea de sandalias planas, ese detalle audaz que le da un twist diferente a tu look de temporada cálida. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Animal Print / 36, Animal Print / 37, Animal Print / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-plana-lorena-leopardo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/lorenaz38912-leopardo-1.jpg?v=1796834590</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -18163,7 +18079,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/susanaz23105-beige-1_c9aef340-55de-49ce-a158-28a58d12be7a.jpg?v=1796993820</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>89990.00 CLP</g:price>
-      <g:sale_price>70990.00 CLP</g:sale_price>
+      <g:sale_price>71990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>ZAPATILLA</g:product_type>
       <g:condition>new</g:condition>
@@ -18191,7 +18107,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/milaz34307-camel-1.jpg?v=1796993795</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>84990.00 CLP</g:price>
-      <g:sale_price>58990.00 CLP</g:sale_price>
+      <g:sale_price>67990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>ZAPATILLA</g:product_type>
       <g:condition>new</g:condition>
@@ -21461,7 +21377,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423470045-burdeo-1.jpg?v=1796835055</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>25990.00 CLP</g:sale_price>
+      <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
@@ -30368,19 +30284,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15193771737452</g:id>
-      <g:title>Cartera bandolera con tapa tifany pequeña rojo oscuro</g:title>
-      <g:description>no tengo foto Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Ideal para quienes buscan un diseño versátil que combine con cualquier look.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-tifany-pequena-rojo-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043427630044-rojo-oscuro-1.jpg?v=1796834298</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>38990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15193771639148</g:id>
       <g:title>Billetera margot pequeña negro</g:title>
       <g:description>Margot es una billetera pequeña en negro, ese básico compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Un básico infaltable que combina organización y estilo en un solo accesorio. Variantes disponibles: Negro / Única.</g:description>
@@ -32568,7 +32471,7 @@
     <item>
       <g:id>15063031611756</g:id>
       <g:title>Mochila karina mediana</g:title>
-      <g:description> Variantes disponibles: Beige Oscuro / Única, Negro / Única, Negro especial / Única.</g:description>
+      <g:description> Variantes disponibles: Beige Oscuro / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-karina-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423892906-beige-oscuro-1.jpg?v=1796834474</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -36724,7 +36627,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423470045-burdeo-1.jpg?v=1796835055</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>25990.00 CLP</g:sale_price>
+      <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -38561,7 +38464,7 @@
     <item>
       <g:id>15065155043692</g:id>
       <g:title>Monedero con bolsillo frontal grecia pequeña</g:title>
-      <g:description> Variantes disponibles: Café / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Café / Única, Negro / Única, Rojo Oscuro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-con-bolsillo-frontal-grecia-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489010-cafe-1.jpg?v=1796836283</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -38827,7 +38730,7 @@
     <item>
       <g:id>15065160712556</g:id>
       <g:title>Tarjetero voyage pequeña</g:title>
-      <g:description> Variantes disponibles: Camel / Única, Negro / Única, Rojo / Única, Rosa Viejo / Única.</g:description>
+      <g:description> Variantes disponibles: Camel / Única, Negro / Única, Rosa Viejo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-voyage-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355499107-camel-1.jpg?v=1796835148</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -40917,7 +40820,7 @@
     <item>
       <g:id>15065654788460</g:id>
       <g:title>Cinturon lina</g:title>
-      <g:description> Variantes disponibles: Beige / S, Beige / L, Negro / S, Negro / M, Negro / L.</g:description>
+      <g:description> Variantes disponibles: Beige / S, Beige / M, Beige / L, Negro / S, Negro / M, Negro / L.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-lina</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/linab46105-beige-1.jpg?v=1796834616</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -41139,10 +41042,10 @@
     <item>
       <g:id>15066767524204</g:id>
       <g:title>Aros amalia</g:title>
-      <g:description> Variantes disponibles: Dorado Claro / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/aros-amalia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d52359-dorado-claro-1.jpg?v=1796835769</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>18990.00 CLP</g:price>
       <g:sale_price>10990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -43690,7 +43593,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4006421030057-blanco-crudo-1.jpg?v=1796834842</g:image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
+      <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -43746,7 +43649,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4006421050057-1-41eb58c6-774c-4426-bbe1-3cfcc1c6b2c1.jpg?v=1772455258</g:image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
+      <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -44491,7 +44394,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/susanaz23105-beige-1_c9aef340-55de-49ce-a158-28a58d12be7a.jpg?v=1796993820</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>89990.00 CLP</g:price>
-      <g:sale_price>70990.00 CLP</g:sale_price>
+      <g:sale_price>71990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -44629,7 +44532,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/milaz34307-camel-1.jpg?v=1796993795</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>84990.00 CLP</g:price>
-      <g:sale_price>58990.00 CLP</g:sale_price>
+      <g:sale_price>67990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
@@ -46187,20 +46090,6 @@
       <g:sale_price>10990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>CINTURON</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15079268155756</g:id>
-      <g:title>Cartera bandolera julia pequeña blanco crudo</g:title>
-      <g:description>¡Julia es puro encanto! Esta bandolera de Amphora en color blanco llega con actitud y mucho estilo. Confeccionada en PU graneado y con sutiles detalles trenzados que marcan tendencia, representa a la perfección el estilo sporty chic. Su diseño práctico y versátil se adapta a tu ritmo, ya sea para una jornada de shopping o una salida nocturna con amigas. Cuenta con cinco bolsillos externos y tres internos, ofreciendo espacio más que suficiente para organizar tus esenciales y más. Además, su correa regulable permite usarla cruzada o al hombro, según tu preferencia. Si buscás una bandolera femenina con personalidad, Julia es la elección ideal.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-julia-pequena-blanco-crudo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4006421030057-blanco-crudo-1.jpg?v=1796834842</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>34990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -47832,20 +47721,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15043215655276</g:id>
-      <g:title>Cartera bandolera sabrina mediana negro</g:title>
-      <g:description>Perfecta para recorrer la ciudad con estilo. La bandolera Sabrina de Amphora, en color negro y tamaño pequeño, combina funcionalidad y diseño gracias a su strap ajustable, ideal para llevarla cruzada o al hombro. Confeccionada en PU graneado, es un bolso cómodo, práctico y minimal, perfecto para el día a día. Sus compartimentos internos y su bolsillo externo con cierre permiten llevar todo de forma ordenada y segura. We love Sabrina.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-sabrina-mediana-negro-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4036422440001-negro-1.jpg?v=1796835654</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>29990.00 CLP</g:price>
-      <g:sale_price>20990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15043215425900</g:id>
       <g:title>Cartera bandolera romina pequeña negro</g:title>
       <g:description>Si lo tuyo son las carteras compactas, te presentamos la bandolera Romina, que combina lo mejor de un accesorio casual y moderno. Este modelo mediano de Amphora, en color negro, está confeccionado en PU croco y cuenta con un gran compartimiento interno con cremallera, uno externo y uno trasero, ideales para mantener todo organizado. Además, incluye su correa ajustable en cadena silver, que le aporta un toque cool y sofisticado. Romina se adapta a todo… Nice to meet you! Variantes disponibles: Negro / Única.</g:description>
@@ -49162,20 +49037,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15035746648428</g:id>
-      <g:title>Mochila jenny mediana café</g:title>
-      <g:description>Amamos los bolsos minimalistas. Te presentamos a Jenny, la mochila de Amphora en color café, ideal para acompañarte a todas partes, ya sea a la oficina o a la universidad. Confeccionada en PU y de tamaño mediano, cuenta con dos compartimentos externos, tres internos y una tapa que brinda mayor seguridad a tus objetos. Sus detalles en tono plateado aportan un toque sofisticado y facilitan combinarla con cualquier outfit. Jenny, ¡bienvenida a tu colección!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-jenny-mediana-cafe</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423630010-cafe-1.jpg?v=1796834483</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>36990.00 CLP</g:price>
-      <g:sale_price>32990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15035745730924</g:id>
       <g:title>Pañuelo cuadrado coral rojo</g:title>
       <g:description>El pañuelo Coral de Amphora, con su intenso rojo como base y una combinación de colores, es ese statement piece que transforma cualquier look. Su acabado en poliéster satinado twill equilibra suavidad y estructura a la perfección, logrando un efecto moderno y ultra chic. Con sus 90 x 90 cm, la versatilidad es total: llévalo a tu manera y haz que robe miradas. Un diseño exclusivo que marca estilo. Total crush. Variantes disponibles: Única.</g:description>
@@ -49422,7 +49283,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423470001-negro-1.jpg?v=1796835377</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>25990.00 CLP</g:sale_price>
+      <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
@@ -49614,7 +49475,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423470005-beige-1.jpg?v=1796835317</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
+      <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
@@ -51549,7 +51410,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423500001-negro-1.jpg?v=1796836003</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
-      <g:sale_price>29990.00 CLP</g:sale_price>
+      <g:sale_price>35990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
@@ -52091,20 +51952,6 @@
       <g:price>14990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>HANGING</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>9468394864955</g:id>
-      <g:title>Billetera new mosaic cuero negro</g:title>
-      <g:description>TREND ALERT! Llegó la billetera estilo acordeón New Mosaic, confeccionada en cuero, este accesorio es elegante y chic grita coolness! Su diseño es sofisticado, con detalles en dorado, tamaño grande y 100% funcional para guardar tus tarjetas y documentos en cualquier cartera. We are in love!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-acordeon-grande-new-mosaic-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80025423201-negro-1_f79295d9-f0e6-447b-a9ff-cdb2d697e825.jpg?v=1796834196</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -53059,7 +52906,7 @@
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4036421760001-negro-1.jpg?v=1796835886</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
-      <g:sale_price>29990.00 CLP</g:sale_price>
+      <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
       <g:condition>new</g:condition>
@@ -55534,19 +55381,6 @@
       <g:price>9990.00 CLP</g:price>
       <g:sale_price>5990.00 CLP</g:sale_price>
       <g:brand>Trinus</g:brand>
-      <g:product_type>LLAVERO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14962699174252</g:id>
-      <g:title>Llavero voyage pequeña blanco</g:title>
-      <g:description>Voyage es un llavero pequeño en PU liso blanco, de perfil clásico básico con gancho y herrajes niquelados. Un detalle práctico y elegante para llevar tus llaves siempre a mano con estilo. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/llavero-voyage-pequena-blanco-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7069h223502-blanco-1.jpg?v=1796834332</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>9990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
       <g:product_type>LLAVERO</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
@@ -59271,20 +59105,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14914653323628</g:id>
-      <g:title>Monedero con bolsillo frontal grecia pequeña rojo oscuro</g:title>
-      <g:description>A bold touch for your essentials. Si te gusta destacar, el monedero Grecia rojo oscuro es para ti. Confeccionado en ecocuero graneado, cuenta con un bolsillo frontal para mayor comodidad y un cierre de broche que mantiene todo en su lugar.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/monedero-con-bolsillo-frontal-pequena-grecia-rojo-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489044-rojo-oscuro-1.jpg?v=1796834968</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>13990.00 CLP</g:price>
-      <g:sale_price>8990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MONEDERO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14914662531436</g:id>
       <g:title>Llavero monedero tiara pequeña verde oliva</g:title>
       <g:description>Llavero monedero tiara verde oliva Variantes disponibles: Verde Oliva / Única.</g:description>
@@ -59914,20 +59734,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14914651554156</g:id>
-      <g:title>Cartera bandolera yanis pequeña negro especial</g:title>
-      <g:description>Con un diseño compacto y múltiples bolsillos, esta bandolera negra es perfecta para quienes buscan practicidad sin sacrificar estilo. Fabricada en símil cuero con cierres metálicos a la vista, suma un toque moderno y utilitario a tu look diario.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-yanis-pequena-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364076356-negro-especial-1.jpg?v=1796835905</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>26990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14914660630892</g:id>
       <g:title>Monedero con bolsillo frontal naty pequeña rojo oscuro</g:title>
       <g:description>Touch of red! El monedero Naty en rojo oscuro es el accesorio perfecto para quienes quieren un detalle de color en su día a día. Su confección en ecocuero graneado con detalles en dorado claro lo hace resistente y sofisticado. Con cierre seguro y bolsillo frontal, es tan funcional como llamativo. Bold &amp;amp; chic! Variantes disponibles: Rojo Oscuro / Única.</g:description>
@@ -59980,20 +59786,6 @@
       <g:sale_price>7990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MONEDERO</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14914660663660</g:id>
-      <g:title>Billetera grecia pequeña rojo oscuro</g:title>
-      <g:description>Confidence in every detail. En rojo oscuro, la billetera Grecia es sinónimo de actitud y estilo. Con su material en ecocuero y su estructura compacta, es el accesorio perfecto para acompañarte a cualquier parte.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-grecia-rojo-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489144-rojo-oscuro-1.jpg?v=1796835656</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:sale_price>13990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -60125,7 +59917,7 @@
     <item>
       <g:id>14914659778924</g:id>
       <g:title>Cinturón lina beige</g:title>
-      <g:description>Lina es un cinturón en PU liso beige, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Un básico versátil que se adapta a looks del día a día y también a los más elaborados. Variantes disponibles: Beige / S, Beige / L.</g:description>
+      <g:description>Lina es un cinturón en PU liso beige, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Un básico versátil que se adapta a looks del día a día y también a los más elaborados. Variantes disponibles: Beige / S, Beige / M, Beige / L.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-lina-beige</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/linab46105-beige-1.jpg?v=1796834616</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -63908,20 +63700,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14881583694188</g:id>
-      <g:title>Cartera tote baul tamy mediana beige</g:title>
-      <g:description>Suave, liviana y con mucha onda. Esta bandolera Amphora beige acolchada es esa pieza clave que complementa tu outfit sin sobrecargar. Su diseño moderno en nylon y sus asas mullidas la hacen irresistible para moverte cómoda y con estilo.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-baul-tamy-mediana-beige</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364078905-beige-1.jpg?v=1796835741</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>28990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14881583333740</g:id>
       <g:title>Longstrap rous rojo</g:title>
       <g:description>Su diseño en PU de textura suave y ganchos metálicos, la convierten en una correa intercambiable, tan versátil como llamativa. Perfecta para llevar tu bolso cruzado o al hombro. Dale un twist a tu look con el longstrap de Amphora. Variantes disponibles: Única.</g:description>
@@ -66735,20 +66513,6 @@
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>AROS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14757280416108</g:id>
-      <g:title>Longstrap granada negro</g:title>
-      <g:description>Style it your way. Si buscas personalizar tu cartera con un detalle sutil pero con impacto, el longstrap Granada en negro es la elección ideal. Fabricado en ecoecuero, con herrajes en niquelado y 124 cm de largo, se adapta a diferentes looks, permitiéndote llevar tu bolso cruzado o al hombro con total comodidad. #Granada ¡Dale un giro a tu estilo!</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/longstrap-granada-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032l14301-negro-1.jpg?v=1796835822</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>12990.00 CLP</g:price>
-      <g:sale_price>6990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>LONGSTRAP</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
