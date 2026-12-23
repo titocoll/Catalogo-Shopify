@@ -5,20 +5,6 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
-      <g:id>15193772425580</g:id>
-      <g:title>Billetera con aleta fabio café oscuro</g:title>
-      <g:description>Fabio también viene con aleta, en cuero café oscuro, un básico atemporal y elegante para llevar en el bolsillo. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Café Oscuro / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-con-aleta-fabio-cafe-oscuro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80225171113-cafe-oscuro-1.jpg?v=1796834696</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>29990.00 CLP</g:price>
-      <g:sale_price>19990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14756076945772</g:id>
       <g:title>Aros amalia dorado claro</g:title>
       <g:description>Be the main character with #Amalia. Estos aros confeccionados en metal dorado con baño de oro 18K son el balance perfecto entre elegancia y audacia. Con cierre de tuerca aseguran ajuste perfecto todo el día, entregándote la seguridad de llevarlos como quieras. #Amalia es más que un accesorio, son esos aros dorados que te recuerdan que el poder de ser auténtico está en ti. Variantes disponibles: Dorado Claro / Única.</g:description>
@@ -29,6 +15,20 @@
       <g:sale_price>10990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>AROS</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>15193772425580</g:id>
+      <g:title>Billetera con aleta fabio café oscuro</g:title>
+      <g:description>Fabio también viene con aleta, en cuero café oscuro, un básico atemporal y elegante para llevar en el bolsillo. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Café Oscuro / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/billetera-con-aleta-fabio-cafe-oscuro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/80225171113-cafe-oscuro-1.jpg?v=1796834696</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>29990.00 CLP</g:price>
+      <g:sale_price>19990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>BILLETERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -38547,7 +38547,7 @@
     <item>
       <g:id>15065155109228</g:id>
       <g:title>Billetera grecia pequeña</g:title>
-      <g:description> Variantes disponibles: Negro / Única, Rojo Oscuro / Única.</g:description>
+      <g:description> Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-grecia-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489110-cafe-1.jpg?v=1796834803</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -59986,10 +59986,10 @@
     <item>
       <g:id>14914660663660</g:id>
       <g:title>Billetera grecia pequeña rojo oscuro</g:title>
-      <g:description>Confidence in every detail. En rojo oscuro, la billetera Grecia es sinónimo de actitud y estilo. Con su material en ecocuero y su estructura compacta, es el accesorio perfecto para acompañarte a cualquier parte. Variantes disponibles: Rojo Oscuro / Única.</g:description>
+      <g:description>Confidence in every detail. En rojo oscuro, la billetera Grecia es sinónimo de actitud y estilo. Con su material en ecocuero y su estructura compacta, es el accesorio perfecto para acompañarte a cualquier parte.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-grecia-rojo-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355489144-rojo-oscuro-1.jpg?v=1796835656</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
       <g:sale_price>13990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
