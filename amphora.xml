@@ -5,6 +5,20 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>15257626444140</g:id>
+      <g:title>Cartera bandolera con asas camil mediana negro</g:title>
+      <g:description>Camil es una bandolera con asas en PU graneado negro, con cierre y herrajes niquelados. Un diseño versátil para el día a día. Un diseño atemporal que no pasa de moda y se adapta a tu estilo personal cada día. Variantes disponibles: Negro / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-camil-mediana-negro-1</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4036428830001-negro-1.jpg?v=1796835306</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>36990.00 CLP</g:price>
+      <g:sale_price>25890.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>BANDOLERA</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>14756076945772</g:id>
       <g:title>Aros amalia dorado claro</g:title>
       <g:description>Be the main character with #Amalia. Estos aros confeccionados en metal dorado con baño de oro 18K son el balance perfecto entre elegancia y audacia. Con cierre de tuerca aseguran ajuste perfecto todo el día, entregándote la seguridad de llevarlos como quieras. #Amalia es más que un accesorio, son esos aros dorados que te recuerdan que el poder de ser auténtico está en ti. Variantes disponibles: Dorado Claro / Única.</g:description>
@@ -243,10 +257,10 @@
     <item>
       <g:id>14914655813996</g:id>
       <g:title>Billetera bissau pequeña negro</g:title>
-      <g:description>Minimal &amp;amp; stylish! La billetera pequeña Bissau en negro es la opción ideal para quienes prefieren un formato compacto sin perder capacidad. Confeccionada en ecocuero graneado con herrajes en niquelado, su broche mantiene tus pertenencias seguras. Small &amp;amp; sleek! Variantes disponibles: Negro / Única.</g:description>
+      <g:description>Minimal &amp;amp; stylish! La billetera pequeña Bissau en negro es la opción ideal para quienes prefieren un formato compacto sin perder capacidad. Confeccionada en ecocuero graneado con herrajes en niquelado, su broche mantiene tus pertenencias seguras. Small &amp;amp; sleek!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-pequena-bissau-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355484101-negro-1.jpg?v=1796834828</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
       <g:sale_price>13990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -24757,20 +24771,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15257626444140</g:id>
-      <g:title>Cartera bandolera con asas camil mediana negro</g:title>
-      <g:description>Camil es una bandolera con asas en PU graneado negro, con cierre y herrajes niquelados. Un diseño versátil para el día a día. Un diseño atemporal que no pasa de moda y se adapta a tu estilo personal cada día. Variantes disponibles: Negro / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-camil-mediana-negro-1</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4036428830001-negro-1.jpg?v=1796835306</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>36990.00 CLP</g:price>
-      <g:sale_price>25890.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15257575424364</g:id>
       <g:title>Cartera tote porta notebook durian verde oliva</g:title>
       <g:description>Durian suma el verde oliva a su versión porta notebook, en nylon con cierre y herrajes niquelados. Un tono fresco con organización total para tu día a día. Ideal para llevar tus esenciales organizados mientras te mueves con comodidad todo el día. Variantes disponibles: Verde Oliva / Única.</g:description>
@@ -38222,7 +38222,7 @@
     <item>
       <g:id>15065148653932</g:id>
       <g:title>Billetera bissau pequeña</g:title>
-      <g:description> Variantes disponibles: Beige / Única, Burdeo / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Beige / Única, Burdeo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-bissau-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355484105-beige-1.jpg?v=1796834302</g:image_link>
       <g:availability>in_stock</g:availability>
