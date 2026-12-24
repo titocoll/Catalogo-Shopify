@@ -4528,7 +4528,7 @@
     <item>
       <g:id>15564670796140</g:id>
       <g:title>Ballerina consuelo</g:title>
-      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Negro / 35, Negro / 39, Negro / 38, Blanco / 36, Blanco / 39, Blanco / 35, Blanco / 37, Blanco / 38, Café Oscuro / 39, Café Oscuro / 38, Café Oscuro / 36, Café Oscuro / 37.</g:description>
+      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Negro / 35, Negro / 38, Blanco / 36, Blanco / 39, Blanco / 35, Blanco / 37, Blanco / 38, Café Oscuro / 39, Café Oscuro / 38, Café Oscuro / 36, Café Oscuro / 37.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/ballerina-consuelo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/consueloz37001-1.jpg?v=1796050345</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4625,10 +4625,10 @@
     <item>
       <g:id>14946195374444</g:id>
       <g:title>Reloj colomba dorado</g:title>
-      <g:description>El reloj Colomba de Amphora es el accesorio que combina funcionalidad y elegancia en cada detalle. En color dorado, su diseño sofisticado lo convierte en el complemento ideal para cualquier ocasión, desde el trabajo hasta una salida especial. Colomba marca el tiempo con mucho estilo.</g:description>
+      <g:description>El reloj Colomba de Amphora es el accesorio que combina funcionalidad y elegancia en cada detalle. En color dorado, su diseño sofisticado lo convierte en el complemento ideal para cualquier ocasión, desde el trabajo hasta una salida especial. Colomba marca el tiempo con mucho estilo. Variantes disponibles: Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/reloj-colomba-mediana-dorado</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7061w13251-dorado-1.jpg?v=1796834323</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>24990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>RELOJ</g:product_type>
@@ -5240,7 +5240,7 @@
     <item>
       <g:id>15532541477228</g:id>
       <g:title>Ballerina consuelo negro</g:title>
-      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Negro / 35, Negro / 39, Negro / 38.</g:description>
+      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Negro / 35, Negro / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/ballerina-consuelo-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/consueloz37001-1.jpg?v=1796050345</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -6565,10 +6565,10 @@
     <item>
       <g:id>14881582645612</g:id>
       <g:title>Cartera bandolera ocean pequeña blanco</g:title>
-      <g:description>Compacta y práctica, la Ocean Bandolera combina estilo y comodidad. Con cierre seguro y correa ajustable, es perfecta para llevar tus esenciales con ligereza todos los días. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Variantes disponibles: Blanco / Única.</g:description>
+      <g:description>Compacta y práctica, la Ocean Bandolera combina estilo y comodidad. Con cierre seguro y correa ajustable, es perfecta para llevar tus esenciales con ligereza todos los días. Ideal para quienes buscan un diseño versátil que combine con cualquier look.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-ocean-pequena-blanco</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424085802-blanco-1.jpg?v=1796835167</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -34789,7 +34789,7 @@
     <item>
       <g:id>15064916722028</g:id>
       <g:title>Cartera bandolera ocean pequeña</g:title>
-      <g:description> Variantes disponibles: Blanco / Única, Denim / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Denim / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-ocean-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424085802-blanco-1.jpg?v=1796835167</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -67286,20 +67286,6 @@
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14717872865644</g:id>
-      <g:title>Cartera bandolera con tapa armenia mediana negro especial</g:title>
-      <g:description>Casual with a twist. La versión en nylon negro especial de la bandolera Armenia es la opción más ligera y funcional de la línea. Cómoda, práctica y siempre lista para acompañarte. Un infaltable para quienes prefieren lo simple pero con estilo. Variantes disponibles: Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-mediana-armenia-negro-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364018456-negro-especial-1.jpg?v=1796834976</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>42990.00 CLP</g:price>
-      <g:sale_price>29990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
