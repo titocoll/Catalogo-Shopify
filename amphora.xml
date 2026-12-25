@@ -5809,20 +5809,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>15523001008492</g:id>
-      <g:title>Billetera secure mediana beige</g:title>
-      <g:description>Secure es una billetera mediana en PU graneado beige, con broche y herrajes en oro envejecido. Un tono cálido con un toque vintage. Un diseño pensado para la funcionalidad, sin dejar de lado el estilo que te representa. Variantes disponibles: Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/billetera-secure-mediana-beige</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355481605-beige-1_696f1c00-9c38-43bf-93d5-a6b72346258f.jpg?v=1796836015</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>18900.00 CLP</g:price>
-      <g:sale_price>12990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15257581388140</g:id>
       <g:title>Cartera bandolera sarina café</g:title>
       <g:description>Sarina también viene en PU suede café, con botón imantado y herrajes niquelados. Una textura suave y versátil para el día a día. Un accesorio versátil que combina con jeans, vestidos y todo lo que ya tienes en tu clóset. Variantes disponibles: Café / Única.</g:description>
@@ -6968,10 +6954,10 @@
     <item>
       <g:id>15497377055084</g:id>
       <g:title>Mochila de viaje prisma mediana</g:title>
-      <g:description> Variantes disponibles: Negro / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-de-viaje-prisma-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4036435120001-negro-1.jpg?v=1796834327</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>79990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type></g:product_type>
@@ -7937,10 +7923,10 @@
     <item>
       <g:id>15465421439340</g:id>
       <g:title>Mochila de viaje prisma mediana negro</g:title>
-      <g:description>Prisma es una mochila travel mediana en negro, diseñada para acompañarte en cada viaje con espacio de sobra y un diseño que combina con todo. El básico infaltable para tus próximas aventuras. Se convierte en tu compañera ideal para cualquier plan, del trabajo a los viajes cortos. Tiene 19 litros de capacidad y espacio para notebook de hasta 15 pulgadas. Variantes disponibles: Negro / Única.</g:description>
+      <g:description>Prisma es una mochila travel mediana en negro, diseñada para acompañarte en cada viaje con espacio de sobra y un diseño que combina con todo. El básico infaltable para tus próximas aventuras. Se convierte en tu compañera ideal para cualquier plan, del trabajo a los viajes cortos. Tiene 19 litros de capacidad y espacio para notebook de hasta 15 pulgadas.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-de-viaje-prisma-mediana-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4036435120001-negro-1.jpg?v=1796834327</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>79990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>MOCHILA DE VIAJE</g:product_type>
@@ -36928,7 +36914,7 @@
     <item>
       <g:id>15065148326252</g:id>
       <g:title>Tarjetero con bolsillo interior bissau pequeña</g:title>
-      <g:description> Variantes disponibles: Beige / Única, Burdeo / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Beige / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-con-bolsillo-interior-bissau-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355483905-beige-1.jpg?v=1796835164</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -42632,7 +42618,7 @@
     <item>
       <g:id>15089722589548</g:id>
       <g:title>Mochila macarena pequeña</g:title>
-      <g:description> Variantes disponibles: Beige / Única, Blanco / Única, Café Oscuro / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Beige / Única, Blanco / Única, Café Oscuro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-macarena-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423500005-beige-1.jpg?v=1796835380</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -50124,10 +50110,10 @@
     <item>
       <g:id>15035735998828</g:id>
       <g:title>Mochila macarena pequeña negro</g:title>
-      <g:description>All eyes on Macarena. Esta mochila con tapa, confeccionada en PU texturizado color negro, es mucho más que un accesorio: es una invitación a descubrir lo que te hace única. Su diseño casual se adapta a tu día a día, permitiéndote llevar tus esenciales organizados gracias a sus 2 bolsillos exteriores y 3 interiores con cierre. Tiene el espacio suficiente para incluso llevar tu computador. Además, cuent con un cierre externo, que añade un toque de seguridad y distinción en gold. Atrévete con este diseño y marca la diferencia. Variantes disponibles: Negro / Única.</g:description>
+      <g:description>All eyes on Macarena. Esta mochila con tapa, confeccionada en PU texturizado color negro, es mucho más que un accesorio: es una invitación a descubrir lo que te hace única. Su diseño casual se adapta a tu día a día, permitiéndote llevar tus esenciales organizados gracias a sus 2 bolsillos exteriores y 3 interiores con cierre. Tiene el espacio suficiente para incluso llevar tu computador. Además, cuent con un cierre externo, que añade un toque de seguridad y distinción en gold. Atrévete con este diseño y marca la diferencia.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-macarena-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423500001-negro-1.jpg?v=1796836003</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>35990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -55453,10 +55439,10 @@
     <item>
       <g:id>14946193932652</g:id>
       <g:title>Tarjetero con bolsillo interior bissau pequeña burdeo</g:title>
-      <g:description>Bold &amp;amp; compact! El tarjetero Bissau en burdeo es un toque de color para quienes buscan un accesorio con personalidad. Su acabado en ecocuero graneado con herrajes en niquelado y su cierre con broche garantizan estilo y seguridad. Make a statement! Variantes disponibles: Burdeo / Única.</g:description>
+      <g:description>Bold &amp;amp; compact! El tarjetero Bissau en burdeo es un toque de color para quienes buscan un accesorio con personalidad. Su acabado en ecocuero graneado con herrajes en niquelado y su cierre con broche garantizan estilo y seguridad. Make a statement!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-con-bolsillo-interior-pequena-bissau-burdeo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355483945-burdeo-1.jpg?v=1796834314</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>13990.00 CLP</g:price>
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
