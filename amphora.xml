@@ -5,6 +5,20 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>14709161525612</g:id>
+      <g:title>Hanging rania negro</g:title>
+      <g:description>Rania es un colgante hanging en PU graneado negro, con herrajes niquelados. Ese detalle pequeño que suma personalidad y un toque de estilo a cualquier cartera. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look. Variantes disponibles: Negro / Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/hanging-rania-negro</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032h20801-negro-1.jpg?v=1796834471</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>9990.00 CLP</g:price>
+      <g:sale_price>6990.00 CLP</g:sale_price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>HANGING</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>14717872865644</g:id>
       <g:title>Cartera bandolera con tapa armenia mediana negro especial</g:title>
       <g:description>Casual with a twist. La versión en nylon negro especial de la bandolera Armenia es la opción más ligera y funcional de la línea. Cómoda, práctica y siempre lista para acompañarte. Un infaltable para quienes prefieren lo simple pero con estilo. Variantes disponibles: Única.</g:description>
@@ -97,20 +111,6 @@
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>AROS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14709161525612</g:id>
-      <g:title>Hanging rania negro</g:title>
-      <g:description>Rania es un colgante hanging en PU graneado negro, con herrajes niquelados. Ese detalle pequeño que suma personalidad y un toque de estilo a cualquier cartera. Ese detalle pequeño que suma personalidad y estilo a cualquier cartera o look. Variantes disponibles: Negro / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/hanging-rania-negro</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7032h20801-negro-1.jpg?v=1796834471</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>9990.00 CLP</g:price>
-      <g:sale_price>6990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>HANGING</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -867,10 +867,10 @@
     <item>
       <g:id>14704034185580</g:id>
       <g:title>Cartera bandolera con tapa indonesia pequeña negro</g:title>
-      <g:description>Adventure awaits! La bandolera Indonesia en negro es el equilibrio perfecto entre practicidad y un look con personalidad. Su diseño con tapa en ecocuero texturizado y cierre con botón imantado mantiene tus esenciales protegidos, mientras que su tamaño compacto y los múltiples bolsillos te permiten llevar todo lo necesario sin peso extra. Su correa ajustable te da la libertad de llevarla como prefieras. Take it with you everywhere!</g:description>
+      <g:description>Adventure awaits! La bandolera Indonesia en negro es el equilibrio perfecto entre practicidad y un look con personalidad. Su diseño con tapa en ecocuero texturizado y cierre con botón imantado mantiene tus esenciales protegidos, mientras que su tamaño compacto y los múltiples bolsillos te permiten llevar todo lo necesario sin peso extra. Su correa ajustable te da la libertad de llevarla como prefieras. Take it with you everywhere! Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-pequena-indonesia-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364011401-negro-1.jpg?v=1796834555</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>32990.00 CLP</g:price>
       <g:sale_price>29990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -4387,7 +4387,7 @@
     <item>
       <g:id>15564676956524</g:id>
       <g:title>Cartera bandolera con asas luz mediana nylon</g:title>
-      <g:description> Variantes disponibles: Blanco Crudo / Única.</g:description>
+      <g:description> Variantes disponibles: Negro / Única, Blanco Crudo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-luz-mediana-nylon</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042430740001-negro-1_21f3548d-94b2-4e1e-b477-ac8cd838f36e.jpg?v=1797871096</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -6980,7 +6980,7 @@
     <item>
       <g:id>15497376596332</g:id>
       <g:title>Cartera bandolera glory grande</g:title>
-      <g:description> Variantes disponibles: Taupe / Única.</g:description>
+      <g:description> Variantes disponibles: Negro / Única, Taupe / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-glory-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042434490001-negro-1.jpg?v=1796834342</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -9964,10 +9964,10 @@
     <item>
       <g:id>15241161965932</g:id>
       <g:title>Cartera bandolera con asas luz mediana negro</g:title>
-      <g:description>Luz suma el pu liso a su formato bandolera mediana con asas negro, con botón imantado y herrajes niquelados. Una textura distinta con estilo. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados.</g:description>
+      <g:description>Luz suma el pu liso a su formato bandolera mediana con asas negro, con botón imantado y herrajes niquelados. Una textura distinta con estilo. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados. Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-luz-mediana-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042430740001-negro-1_21f3548d-94b2-4e1e-b477-ac8cd838f36e.jpg?v=1797871096</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
@@ -10513,10 +10513,10 @@
     <item>
       <g:id>15454212424044</g:id>
       <g:title>Cartera bandolera glory grande negro</g:title>
-      <g:description>Glory suma la versión bandolera grande a su colección, en nylon negro con cierre y herrajes niquelados. Un diseño espacioso y elegante. Un básico que no puede faltar en tu colección, versátil para cualquier ocasión del día.</g:description>
+      <g:description>Glory suma la versión bandolera grande a su colección, en nylon negro con cierre y herrajes niquelados. Un diseño espacioso y elegante. Un básico que no puede faltar en tu colección, versátil para cualquier ocasión del día. Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-glory-grande-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042434490001-negro-1.jpg?v=1796834342</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
@@ -20551,10 +20551,10 @@
     <item>
       <g:id>15043211592044</g:id>
       <g:title>Mochila con tapa melissa pequeña burdeo</g:title>
-      <g:description>¿Estilo y funcionalidad? La mochila Melissa: it’s a match. Este modelo de Amphora cuenta con tapa y cierre de botón imantado, ideal para llevar tus pertenencias de forma segura. Confeccionada en PU y disponible en tonos burdeo, destaca por su diseño sofisticado y único. Incorpora compartimentos internos y externos que permiten organizar todo lo necesario sin perder el orden. Si buscas un accesorio que complemente cualquier look, la mochila Melissa de Amphora es la elección perfecta.</g:description>
+      <g:description>¿Estilo y funcionalidad? La mochila Melissa: it’s a match. Este modelo de Amphora cuenta con tapa y cierre de botón imantado, ideal para llevar tus pertenencias de forma segura. Confeccionada en PU y disponible en tonos burdeo, destaca por su diseño sofisticado y único. Incorpora compartimentos internos y externos que permiten organizar todo lo necesario sin perder el orden. Si buscas un accesorio que complemente cualquier look, la mochila Melissa de Amphora es la elección perfecta. Variantes disponibles: Burdeo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-con-tapa-melissa-pequena-burdeo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423470045-burdeo-1.jpg?v=1796835055</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>34990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -35445,7 +35445,7 @@
     <item>
       <g:id>15064981274988</g:id>
       <g:title>Mochila melissa mediana</g:title>
-      <g:description> Variantes disponibles: Beige / Única, Denim / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Burdeo / Única, Beige / Única, Denim / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-melissa-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423470045-burdeo-1.jpg?v=1796835055</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -41329,7 +41329,7 @@
     <item>
       <g:id>15075324920172</g:id>
       <g:title>Cartera bandolera con tapa indonesia pequeña</g:title>
-      <g:description> Variantes disponibles: Beige Oscuro / Única.</g:description>
+      <g:description> Variantes disponibles: Beige Oscuro / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-indonesia-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40364011406-beige-oscuro-1.jpg?v=1796835647</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -42618,7 +42618,7 @@
     <item>
       <g:id>15089722589548</g:id>
       <g:title>Mochila macarena pequeña</g:title>
-      <g:description> Variantes disponibles: Beige / Única, Blanco / Única, Café Oscuro / Única.</g:description>
+      <g:description> Variantes disponibles: Beige / Única, Blanco / Única, Café Oscuro / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-macarena-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423500005-beige-1.jpg?v=1796835380</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -50110,10 +50110,10 @@
     <item>
       <g:id>15035735998828</g:id>
       <g:title>Mochila macarena pequeña negro</g:title>
-      <g:description>All eyes on Macarena. Esta mochila con tapa, confeccionada en PU texturizado color negro, es mucho más que un accesorio: es una invitación a descubrir lo que te hace única. Su diseño casual se adapta a tu día a día, permitiéndote llevar tus esenciales organizados gracias a sus 2 bolsillos exteriores y 3 interiores con cierre. Tiene el espacio suficiente para incluso llevar tu computador. Además, cuent con un cierre externo, que añade un toque de seguridad y distinción en gold. Atrévete con este diseño y marca la diferencia.</g:description>
+      <g:description>All eyes on Macarena. Esta mochila con tapa, confeccionada en PU texturizado color negro, es mucho más que un accesorio: es una invitación a descubrir lo que te hace única. Su diseño casual se adapta a tu día a día, permitiéndote llevar tus esenciales organizados gracias a sus 2 bolsillos exteriores y 3 interiores con cierre. Tiene el espacio suficiente para incluso llevar tu computador. Además, cuent con un cierre externo, que añade un toque de seguridad y distinción en gold. Atrévete con este diseño y marca la diferencia. Variantes disponibles: Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-macarena-pequena-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4043423500001-negro-1.jpg?v=1796836003</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>35990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
