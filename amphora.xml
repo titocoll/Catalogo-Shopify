@@ -5,6 +5,19 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>15193772687724</g:id>
+      <g:title>Monedero rudi pequeña rojo</g:title>
+      <g:description>Rudi es un monedero en PU snake rojo, de perfil clásico básico con gancho y herrajes dorado claro. Ese detalle práctico con textura distinta. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Única.</g:description>
+      <g:link>https://amphora-cl.myshopify.com/products/monedero-rudi-pequena-rojo</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7532h25840-rojo-1.jpg?v=1796834738</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>12990.00 CLP</g:price>
+      <g:brand>Amphora</g:brand>
+      <g:product_type>MONEDERO</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>14946192490860</g:id>
       <g:title>Tarjetero carlota pequeña verde oliva</g:title>
       <g:description>El tarjetero Carlota en verde oliva comparte la línea de la billetera del mismo nombre, con broche de cierre rápido y herrajes niquelados. Compacto y práctico, es ideal para llevar las tarjetas de uso frecuente sin cargar con la billetera completa. Variantes disponibles: Única.</g:description>
@@ -622,10 +635,10 @@
     <item>
       <g:id>15109211226476</g:id>
       <g:title>Cartera bandolera sabrina negro</g:title>
-      <g:description>#Sabrina is so nice! una bandolera negro con actitud. Confeccionada en PU con detalles metalizados que marcan tendencia, esta cartera es la definición del estilo sporty chic. Su diseño funcional y versátil se adapta a tu ritmo de vida, desde un día de shopping hasta una noche con amigas. Con 5 bolsillos exteriores y 3 interiores, tendrás espacio de sobra para tus esenciales y mucho más. La correa ajustable te permite llevarla cruzada o al hombro, como prefieras. Si buscas una cartera bandolera mujer, #Sabrina es una opción cool para ti. Variantes disponibles: Negro / Única.</g:description>
+      <g:description>#Sabrina is so nice! una bandolera negro con actitud. Confeccionada en PU con detalles metalizados que marcan tendencia, esta cartera es la definición del estilo sporty chic. Su diseño funcional y versátil se adapta a tu ritmo de vida, desde un día de shopping hasta una noche con amigas. Con 5 bolsillos exteriores y 3 interiores, tendrás espacio de sobra para tus esenciales y mucho más. La correa ajustable te permite llevarla cruzada o al hombro, como prefieras. Si buscas una cartera bandolera mujer, #Sabrina es una opción cool para ti.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-sabrina-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042427050001-negro-1.jpg?v=1796834380</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>32990.00 CLP</g:price>
       <g:sale_price>25990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -5682,10 +5695,10 @@
     <item>
       <g:id>9785740820795</g:id>
       <g:title>Cartera bandolera mochi pequeña negro especial</g:title>
-      <g:description>Mochi es una bandolera de perfil étnico, en PU mix negro especial con cierre y herrajes niquelados, para llevar cruzada. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados. Variantes disponibles: Única.</g:description>
+      <g:description>Mochi es una bandolera de perfil étnico, en PU mix negro especial con cierre y herrajes niquelados, para llevar cruzada. Ese tipo de pieza que eleva un look casual y se vuelve protagonista en looks más elaborados.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-pequena-mochi-negro-especial</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40423736556-negro-especial-1.jpg?v=1796834657</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>38990.00 CLP</g:price>
       <g:sale_price>26990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -6098,7 +6111,7 @@
     <item>
       <g:id>15525001494892</g:id>
       <g:title>Sandalia plana lorena cuero</g:title>
-      <g:description> Variantes disponibles: Animal Print / 36, Animal Print / 37, Animal Print / 38, Negro / 35, Negro / 36, Negro / 37, Negro / 38.</g:description>
+      <g:description> Variantes disponibles: Animal Print / 36, Animal Print / 37, Negro / 35, Negro / 36, Negro / 37, Negro / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-plana-lorena-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/lorenaz38912-leopardo-1.jpg?v=1796834590</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8594,7 +8607,7 @@
     <item>
       <g:id>15276029509996</g:id>
       <g:title>Sandalia plana daniela cuero plateado oscuro</g:title>
-      <g:description>Daniela suma el plateado oscuro a su línea de sandalias planas, ese brillo distinto que renueva un calzado versátil de temporada cálida. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Variantes disponibles: Plateado Oscuro / 36, Plateado Oscuro / 37, Plateado Oscuro / 38.</g:description>
+      <g:description>Daniela suma el plateado oscuro a su línea de sandalias planas, ese brillo distinto que renueva un calzado versátil de temporada cálida. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Variantes disponibles: Plateado Oscuro / 36, Plateado Oscuro / 37.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-plana-daniela-plateado-oscuro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/danielaz39062-plateado-oscuro-1.jpg?v=1796993942</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8636,7 +8649,7 @@
     <item>
       <g:id>15276036522348</g:id>
       <g:title>Sandalia plana lorena cuero leopardo</g:title>
-      <g:description>Lorena suma un estampado leopardo a su línea de sandalias planas, ese detalle audaz que le da un twist diferente a tu look de temporada cálida. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Animal Print / 36, Animal Print / 37, Animal Print / 38.</g:description>
+      <g:description>Lorena suma un estampado leopardo a su línea de sandalias planas, ese detalle audaz que le da un twist diferente a tu look de temporada cálida. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Animal Print / 36, Animal Print / 37.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-plana-lorena-leopardo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/lorenaz38912-leopardo-1.jpg?v=1796834590</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -13871,7 +13884,7 @@
     <item>
       <g:id>15422703665516</g:id>
       <g:title>Sandalia plana daniela</g:title>
-      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Plateado Oscuro / 36, Plateado Oscuro / 37, Plateado Oscuro / 38.</g:description>
+      <g:description> Variantes disponibles: Negro / 36, Negro / 37, Plateado Oscuro / 36, Plateado Oscuro / 37.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-plana-daniela</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/danielaz39001-negro-1.jpg?v=1796993796</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -29385,7 +29398,7 @@
     <item>
       <g:id>15217984012652</g:id>
       <g:title>Cartera bandolera sabrina</g:title>
-      <g:description> Variantes disponibles: Plateado Oscuro / Única, Negro / Única.</g:description>
+      <g:description> Variantes disponibles: Plateado Oscuro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-sabrina</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4042427050062-plateado-oscuro-1.jpg?v=1796835208</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -30900,19 +30913,6 @@
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Trinus</g:brand>
       <g:product_type>BILLETERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15193772687724</g:id>
-      <g:title>Monedero rudi pequeña rojo</g:title>
-      <g:description>Rudi es un monedero en PU snake rojo, de perfil clásico básico con gancho y herrajes dorado claro. Ese detalle práctico con textura distinta. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/monedero-rudi-pequena-rojo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7532h25840-rojo-1.jpg?v=1796834738</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>12990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MONEDERO</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>

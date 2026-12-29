@@ -5,6 +5,20 @@
     <link>https://cl-scalperscompany-com.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>8965355962525</g:id>
+      <g:title>CARTERA 100% PIEL</g:title>
+      <g:description>Cartera confeccionada en 100% piel. Compartimentos interiores. Detalle logo grabado. Variantes disponibles: UNICA.</g:description>
+      <g:link>https://cl-scalperscompany-com.myshopify.com/products/65568-scnicholas-ng-free-wallet-ss26-darkblue</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65568darkandblue-1-5b8aa3eb-5941-4344-b12e-03a2530e1176.jpg?v=1786061725</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>49990.00 CLP</g:price>
+      <g:sale_price>39990.00 CLP</g:sale_price>
+      <g:brand>scalperscompany</g:brand>
+      <g:product_type></g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>8523520311453</g:id>
       <g:title>TOP DEPORTIVO TIRANTES ADN</g:title>
       <g:description>Sujetador deportivo Adrenaline. Confeccionado en tejido técnico elástico Corte Slim fit con alta sujeción Tirantes anchos Se ajusta al cuerpo para favorecer la comodidad Variantes disponibles: S, M, L.</g:description>
@@ -2432,10 +2446,10 @@
     <item>
       <g:id>8548262346909</g:id>
       <g:title>POLERA CALAVERA PLIEGUE HOMBRO</g:title>
-      <g:description>Camiseta con calavera frontal confeccionada en 100% algodón . Regular fit, cuello redondo y manga corta con pliegue en hombro con detalle de vuelta. Variantes disponibles: M.</g:description>
+      <g:description>Camiseta con calavera frontal confeccionada en 100% algodón . Regular fit, cuello redondo y manga corta con pliegue en hombro con detalle de vuelta.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/44867-re-sign-tee-aw2425-offwhite</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/44867-off-white-1.jpg?v=1794486926</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>32990.00 CLP</g:sale_price>
       <g:brand>scalperscompany</g:brand>
@@ -5179,7 +5193,7 @@
     <item>
       <g:id>8965353963677</g:id>
       <g:title>BAÑADOR ESTAMPADO MULTICOLOR</g:title>
-      <g:description>Bañador confeccionado en estampado multicolor con forro interior. Cuello redondo y tirantes finos. Espalda abierta. Variantes disponibles: S, L.</g:description>
+      <g:description>Bañador confeccionado en estampado multicolor con forro interior. Cuello redondo y tirantes finos. Espalda abierta. Variantes disponibles: L.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/66200-scziggy-swimsuit-ss26-multicolor</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66200multicolor-1-e132db42-deb6-4d9a-b71d-44b1c622eb96.jpg?v=1786062837</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -10375,7 +10389,7 @@
     <item>
       <g:id>8965346853021</g:id>
       <g:title>VESTIDO MIDI DENIM</g:title>
-      <g:description>Vestido midi confeccionado en tejido denim ligeramente elástico. Cuello redondo y manga a la sisa. Caída recta. Espalda con costura central y pinzas. Abertura en la parte trasera y cierre con cremallera. Variantes disponibles: LIGHT BLUE / L.</g:description>
+      <g:description>Vestido midi confeccionado en tejido denim ligeramente elástico. Cuello redondo y manga a la sisa. Caída recta. Espalda con costura central y pinzas. Abertura en la parte trasera y cierre con cremallera. Variantes disponibles: L.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/66394-scherring-denim-dress-ss26-lightblue</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66394lightandblue-1-c07764c7-0ac3-4640-9064-f7cca2e0834b.jpg?v=1786062732</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -11068,7 +11082,7 @@
     <item>
       <g:id>8965336400029</g:id>
       <g:title>CAMISETA ESTAMPADA EFECTO LAVADO</g:title>
-      <g:description>Camiseta confeccionada en 100% algodón . Relaxed Fit. Cuello redondo con rib y manga corta. Efecto lavado. Estampado trasero a contraste y detalle en el pecho. Variantes disponibles: S, M, L, XL, XXL.</g:description>
+      <g:description>Camiseta confeccionada en 100% algodón . Relaxed Fit. Cuello redondo con rib y manga corta. Efecto lavado. Estampado trasero a contraste y detalle en el pecho. Variantes disponibles: M, L, XL, XXL.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/66014-scmuseum-tee-ss26-anthracite</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-66014anthracite-1-df82f960-6448-410e-aad8-5c69636d6f8d.jpg?v=1786062574</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -15139,7 +15153,7 @@
     <item>
       <g:id>8965376049309</g:id>
       <g:title>JERSEY SUPIMA ACANALADO</g:title>
-      <g:description>Jersey confeccionado en 100% algodón supima de alta calidad. Cuello redondo. Calavera bordada a tono en pecho. Acabados acanalados. Variantes disponibles: NAVY / XL.</g:description>
+      <g:description>Jersey confeccionado en 100% algodón supima de alta calidad. Cuello redondo. Calavera bordada a tono en pecho. Acabados acanalados. Variantes disponibles: XL.</g:description>
       <g:link>https://cl-scalperscompany-com.myshopify.com/products/65478-scskull-round-neck-ss26-navy</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0421/7071/2221/files/p-65478navy-1-3a776e8f-6aab-47a4-9211-ae8969ebf1b6.jpg?v=1786061867</g:image_link>
       <g:availability>in_stock</g:availability>
