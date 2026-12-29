@@ -21,7 +21,7 @@
     <item>
       <g:id>10329885442148</g:id>
       <g:title>TOP HALTER CANVAS BORDADOS</g:title>
-      <g:description>Top tipo halter de canvas en color antracita y detalle de bordados en delantero. Variantes disponibles: M, L.</g:description>
+      <g:description>Top tipo halter de canvas en color antracita y detalle de bordados en delantero. Variantes disponibles: XS, M, L.</g:description>
       <g:link>https://renattandgo.cl/products/top-halter-canvas-bordados</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57761-antracita-1.jpg?v=1794396968</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1323,10 +1323,10 @@
     <item>
       <g:id>8715462115428</g:id>
       <g:title>PANTALÓN WIDE LEG PINZAS CUADRILLÉ</g:title>
-      <g:description>Pantalón largo tipo wide leg con cuadros vichy en color azul y beige, pinzas en delantero y cierre con cremallera y doble botón forrado. Variantes disponibles: 40.</g:description>
+      <g:description>Pantalón largo tipo wide leg con cuadros vichy en color azul y beige, pinzas en delantero y cierre con cremallera y doble botón forrado.</g:description>
       <g:link>https://renattandgo.cl/products/pantalon-wide-leg-pinzas-cuadros-vichy</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57628-azul-1.jpg?v=1796242251</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65990.00 CLP</g:price>
       <g:sale_price>55990.00 CLP</g:sale_price>
       <g:brand>Renatta&amp;Go</g:brand>
@@ -1715,7 +1715,7 @@
     <item>
       <g:id>8617136914532</g:id>
       <g:title>TOP HALTER LUNARES MULTICOLOR</g:title>
-      <g:description>Top halter con estampado de lunares en verde y mostaza y detalle de volantes. Variantes disponibles: M, L.</g:description>
+      <g:description>Top halter con estampado de lunares en verde y mostaza y detalle de volantes. Variantes disponibles: S, M, L.</g:description>
       <g:link>https://renattandgo.cl/products/top-halter-lunares-multicolor-57384</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57384-multicolor-1.jpg?v=1794396733</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2149,7 +2149,7 @@
     <item>
       <g:id>8617136848996</g:id>
       <g:title>TOP TEJIDO ESPALDA MOSTACILLAS MORADO</g:title>
-      <g:description>Top de punto en color morado con escote en espalda y detalle de abalorios. Variantes disponibles: XS, S, M, L, XL.</g:description>
+      <g:description>Top de punto en color morado con escote en espalda y detalle de abalorios. Variantes disponibles: S, M, L, XL.</g:description>
       <g:link>https://renattandgo.cl/products/top-punto-espalda-abalorios-morado-57676</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57676-morado-1.jpg?v=1794396939</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3255,7 +3255,7 @@
     <item>
       <g:id>10329887080548</g:id>
       <g:title>BLUSA ENCAJE VUELO DELANTERO</g:title>
-      <g:description>Blusa de color verde con detalle de puntillas, detalle de volante en delantero y cuello y botones en delantero. Variantes disponibles: XS, S, M, L, XL.</g:description>
+      <g:description>Blusa de color verde con detalle de puntillas, detalle de volante en delantero y cuello y botones en delantero. Variantes disponibles: XS, S, L, XL.</g:description>
       <g:link>https://renattandgo.cl/products/blusa-puntillas-volante-delantero-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57765-1-b3a69b02-abf8-40cf-84b3-ec909bb5e61a.jpg?v=1790687282</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3969,10 +3969,10 @@
     <item>
       <g:id>8617137176676</g:id>
       <g:title>JEANS BALLOON RAYAS BICOLOR AZUL OSCURO</g:title>
-      <g:description>Jeans tipo balloon de rayas azul oscuro y blanco, con cierre en delantero con cremallera y botón. Variantes disponibles: 42.</g:description>
+      <g:description>Jeans tipo balloon de rayas azul oscuro y blanco, con cierre en delantero con cremallera y botón.</g:description>
       <g:link>https://renattandgo.cl/products/jeans-balloon-rayas-bicolor-azul-oscuro-57573</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57573-1-1bfbfb3b-b89a-491e-9fde-bc2e6575f8fd.jpg?v=1783454449</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>59990.00 CLP</g:price>
       <g:sale_price>50990.00 CLP</g:sale_price>
       <g:brand>Renatta&amp;Go</g:brand>
@@ -5620,7 +5620,7 @@
     <item>
       <g:id>8617140682852</g:id>
       <g:title>JEANS BAJO BORDADOS AZUL</g:title>
-      <g:description>Pantalón tipo denim de color azul con detalle de dobladillo ancho con bordados florales y cierre con cremallera y botón. Variantes disponibles: 40, 42.</g:description>
+      <g:description>Pantalón tipo denim de color azul con detalle de dobladillo ancho con bordados florales y cierre con cremallera y botón. Variantes disponibles: 34, 40, 42.</g:description>
       <g:link>https://renattandgo.cl/products/jeans-bajo-bordados-azul-57107</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57107-1-4304f85a-5458-4d62-89fe-2cc5477a767c.jpg?v=1783453896</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5928,7 +5928,7 @@
     <item>
       <g:id>10329891045476</g:id>
       <g:title>JEANS BANDANA</g:title>
-      <g:description>Pantalón tipo denim estilo balloon con estampado de bandana en color rojo y cierre con cremallera y botón en delantero. Variantes disponibles: 36, 38, 40, 42.</g:description>
+      <g:description>Pantalón tipo denim estilo balloon con estampado de bandana en color rojo y cierre con cremallera y botón en delantero. Variantes disponibles: 36, 38, 40.</g:description>
       <g:link>https://renattandgo.cl/products/jeans-bandana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57037-1-1f42341e-780a-4fe9-a68a-0c5c258ab8aa.jpg?v=1790687533</g:image_link>
       <g:availability>in_stock</g:availability>
