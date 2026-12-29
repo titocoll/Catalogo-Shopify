@@ -297,20 +297,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>14765188415852</g:id>
-      <g:title>Aros argollas celina plateado</g:title>
-      <g:description>Bold elegance, effortlessly, así son nuestras argollas #Celina. La combinación perfecta entre sofisticación y estilo audaz. Confeccionadas en metal plateado y baño de plata mil, estos aros irradian un brillo inconfundible. Su cierre con broche asegura una comodidad y seguridad que te acompañan todo el día, mientras que su tamaño y forma aportan un toque moderno y chic a cualquier look. La elegancia nunca pasa de moda y las argollas plateadas #Celina son el partner perfecto para que tú tampoco. Variantes disponibles: Plateado / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-celina-plateado</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d48961-plateado-1.jpg?v=1796854598</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>19990.00 CLP</g:price>
-      <g:sale_price>11990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>AROS</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14756079305068</g:id>
       <g:title>Pulsera francisca dorado claro</g:title>
       <g:description>Elegancia que envuelve tu estilo. La pulsera #Francisca, confeccionada en metal con baño de oro de 18K, es una pieza que destaca por su diseño sofisticado y versátil. Su acabado en dorado claro aporta un toque de luminosidad, perfecto para complementar cualquier atuendo. Con un diámetro de 8 cm, esta pulsera se adapta cómodamente a la muñeca, ofreciendo una presencia sutil pero impactante. Si lo tuyo son los accesorios que combinan tradición y modernidad, la pulsera dorada #Francisca será tu mejor compañera. Variantes disponibles: Única.</g:description>
@@ -6111,7 +6097,7 @@
     <item>
       <g:id>15525001494892</g:id>
       <g:title>Sandalia plana lorena cuero</g:title>
-      <g:description> Variantes disponibles: Animal Print / 36, Animal Print / 37, Negro / 35, Negro / 36, Negro / 37, Negro / 38.</g:description>
+      <g:description> Variantes disponibles: Animal Print / 36, Animal Print / 37, Animal Print / 38, Negro / 35, Negro / 36, Negro / 37, Negro / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-plana-lorena-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/lorenaz38912-leopardo-1.jpg?v=1796834590</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8649,7 +8635,7 @@
     <item>
       <g:id>15276036522348</g:id>
       <g:title>Sandalia plana lorena cuero leopardo</g:title>
-      <g:description>Lorena suma un estampado leopardo a su línea de sandalias planas, ese detalle audaz que le da un twist diferente a tu look de temporada cálida. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Animal Print / 36, Animal Print / 37.</g:description>
+      <g:description>Lorena suma un estampado leopardo a su línea de sandalias planas, ese detalle audaz que le da un twist diferente a tu look de temporada cálida. Un básico que se convierte en el complemento perfecto para tu estilo personal. Variantes disponibles: Animal Print / 36, Animal Print / 37, Animal Print / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-plana-lorena-leopardo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/lorenaz38912-leopardo-1.jpg?v=1796834590</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -41844,10 +41830,10 @@
     <item>
       <g:id>15065677201772</g:id>
       <g:title>Aros argollas celina</g:title>
-      <g:description> Variantes disponibles: Plateado / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/aros-argollas-celina</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7067d48959-dorado-claro-1.jpg?v=1796835545</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>19990.00 CLP</g:price>
       <g:sale_price>11990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
