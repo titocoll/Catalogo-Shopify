@@ -39,7 +39,7 @@
       <g:availability>in_stock</g:availability>
       <g:price>40000.00 ARS</g:price>
       <g:brand>Eyelit</g:brand>
-      <g:product_type>Soutien</g:product_type>
+      <g:product_type>N/A</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -59,13 +59,13 @@
     <item>
       <g:id>15612511944817</g:id>
       <g:title>Musculosa microfibra 159</g:title>
-      <g:description>Microfibra como material principal, con soutien incorporado que brinda mayor sujeción y comodidad. Su diseño ofrece un calce práctico y funcional, aportando soporte sin resignar suavidad y libertad de movimiento. Ideal para el uso diario. Variantes disponibles: gris perla / L00, gris perla / M00, gris perla / S00, negro / L00, negro / M00, negro / S00.</g:description>
+      <g:description>Microfibra como material principal, con soutien incorporado que brinda mayor sujeción y comodidad. Su diseño ofrece un calce práctico y funcional, aportando soporte sin resignar suavidad y libertad de movimiento. Ideal para el uso diario. Variantes disponibles: negro / L00, negro / M00, negro / S00, gris perla / L00, gris perla / M00, gris perla / S00.</g:description>
       <g:link>https://eyelit.com.ar/products/musculosa-microfibra-159</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0159P0W.12.1.jpg?v=1798043631</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>44990.00 ARS</g:price>
       <g:brand>Eyelit</g:brand>
-      <g:product_type>Remeras</g:product_type>
+      <g:product_type>N/A</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -798,7 +798,7 @@
     <item>
       <g:id>7496823308401</g:id>
       <g:title>Pack X3 Bóxer 514</g:title>
-      <g:description>Tejido de algodón suave, resistente y duradero. Se adapta al cuerpo con libertad de movimiento, sin apriete ni roces, con tecnología sin costuras, que evita marcas y roces. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: varios / L00, varios / M00, varios / S00, varios / XXL.</g:description>
+      <g:description>Tejido de algodón suave, resistente y duradero. Se adapta al cuerpo con libertad de movimiento, sin apriete ni roces, con tecnología sin costuras, que evita marcas y roces. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: varios / L00, varios / M00, varios / S00, varios / XL0, varios / XXL.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x3-boxer-515</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/3514P0A.99.1.png?v=1778114302</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1768,7 +1768,7 @@
     <item>
       <g:id>7580254208113</g:id>
       <g:title>Boxer de algodón 643</g:title>
-      <g:description>Lycra de alta elasticidad, suave al tacto y de buen calce. Acompaña cada movimiento sin ajustar ni generar roces. Una opción práctica para combinar con el resto del guardarropa diario. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: gris / L00, gris / M00, gris / S00, gris / XL0, gris / XXL, azul marino / L00, azul marino / S00, azul marino / XL0, azul marino / XXL, negro / L00, negro / S00, negro / XL0, negro / XXL.</g:description>
+      <g:description>Lycra de alta elasticidad, suave al tacto y de buen calce. Acompaña cada movimiento sin ajustar ni generar roces. Una opción práctica para combinar con el resto del guardarropa diario. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: gris / L00, gris / M00, gris / S00, gris / XL0, gris / XXL, azul marino / L00, azul marino / M00, azul marino / S00, azul marino / XL0, azul marino / XXL, negro / L00, negro / M00, negro / S00, negro / XL0, negro / XXL.</g:description>
       <g:link>https://eyelit.com.ar/products/boxer-de-algodon-643</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0643P0A.05.1.jpg?v=1772131418</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1859,7 +1859,7 @@
     <item>
       <g:id>7553739915377</g:id>
       <g:title>Boxer de algodón 641</g:title>
-      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. Acompaña cada movimiento sin ajustar ni generar roces, con puño en piernas para un calce prolijo. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: gris / L00, negro / L00, negro / XXL, blanco / S00, gris / S00, negro / S00, gris / XL0, negro / XL0, blanco / XXL, gris / XXL, azul marino / L00, azul marino / S00, azul marino / XL0, azul marino / XXL.</g:description>
+      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. Acompaña cada movimiento sin ajustar ni generar roces, con puño en piernas para un calce prolijo. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: gris / L00, negro / L00, negro / XXL, gris / M00, negro / M00, blanco / S00, gris / S00, negro / S00, gris / XL0, negro / XL0, blanco / XXL, gris / XXL, azul marino / L00, azul marino / M00, azul marino / S00, azul marino / XL0, azul marino / XXL.</g:description>
       <g:link>https://eyelit.com.ar/products/boxer-641</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0641P0A.01.1.jpg?v=1765662866</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2041,7 +2041,7 @@
     <item>
       <g:id>7488153583729</g:id>
       <g:title>Remera de Algodón 448</g:title>
-      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. Prenda suelta y cómoda, de caída natural, con tratamiento hipoalergénico apto para piel sensible. Cómoda para el uso diario, en cualquier ocasión. Variantes disponibles: blanco / 3XL, blanco / 4XL, blanco / L00, gris / 3XL, blanco / M00, azul marino / S00, negro / 3XL, blanco / XL0, negro / 4XL, gris / 4XL, gris / L00, gris / M00, gris / S00, gris / XL0, gris / XXL, azul marino / 3XL, azul marino / 4XL, azul marino / L00, azul marino / M00, azul marino / XL0, azul marino / XXL, negro / L00, negro / M00, negro / S00, negro / XL0, negro / XXL.</g:description>
+      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. Prenda suelta y cómoda, de caída natural, con tratamiento hipoalergénico apto para piel sensible. Cómoda para el uso diario, en cualquier ocasión. Variantes disponibles: blanco / 3XL, blanco / 4XL, blanco / L00, gris / 3XL, blanco / M00, azul marino / S00, negro / 3XL, blanco / XL0, negro / 4XL, blanco / XXL, gris / 4XL, gris / L00, gris / M00, gris / S00, gris / XL0, gris / XXL, azul marino / 3XL, azul marino / 4XL, azul marino / L00, azul marino / M00, azul marino / XL0, azul marino / XXL, negro / L00, negro / M00, negro / S00, negro / XL0, negro / XXL.</g:description>
       <g:link>https://eyelit.com.ar/products/remera-de-algodon-448</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0448P0W.12.1.jpg?v=1741625616</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2638,7 +2638,7 @@
     <item>
       <g:id>3954751275121</g:id>
       <g:title>Bóxer de bambú 570</g:title>
-      <g:description>Bambú de tacto sedoso, transpirable y con efecto térmico natural. De calce cómodo, acompaña el movimiento sin marcar la ropa. Suma variedad al cajón sin resignar comodidad. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: azul marino / L00, gris / XL0, gris / L00, blanco / L00, blanco / S00, azul marino / M00, gris / M00, blanco / M00, azul marino / S00, gris / S00, blanco / XL0, azul marino / XL0, gris / XXL, blanco / XXL, negro / L00, negro / M00, negro / XXL, gris perla / XL0.</g:description>
+      <g:description>Bambú de tacto sedoso, transpirable y con efecto térmico natural. De calce cómodo, acompaña el movimiento sin marcar la ropa. Suma variedad al cajón sin resignar comodidad. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: azul marino / L00, gris / XL0, gris / L00, blanco / L00, blanco / S00, azul marino / M00, gris / M00, blanco / M00, azul marino / S00, gris / S00, blanco / XL0, azul marino / XL0, gris / XXL, blanco / XXL, azul marino / XXL, negro / L00, negro / M00, negro / XL0, negro / XXL, gris perla / XL0.</g:description>
       <g:link>https://eyelit.com.ar/products/boxer-de-bambu-con-elast-vista</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/products/0570P0A.05.1.jpg?v=1670426723</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3269,7 +3269,7 @@
     <item>
       <g:id>7214326448241</g:id>
       <g:title>Pack X2 Bóxer 4653</g:title>
-      <g:description>Lycra de alta elasticidad, suave al tacto y de buen calce. De calce cómodo, acompaña el movimiento sin marcar la ropa, con tecnología sin costuras, que evita marcas y roces. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: surtido / S00, surtido / XL0, surtido / XXL.</g:description>
+      <g:description>Lycra de alta elasticidad, suave al tacto y de buen calce. De calce cómodo, acompaña el movimiento sin marcar la ropa, con tecnología sin costuras, que evita marcas y roces. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: surtido / L00, surtido / S00, surtido / XL0, surtido / XXL.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x2-boxer-seamless</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/2653P0A.99.1_2e63fe3b-f464-42d9-9b3c-d82bbcf04d0d.png?v=1727356458</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3565,7 +3565,7 @@
     <item>
       <g:id>4625737744497</g:id>
       <g:title>Pack X3 Slip 3311</g:title>
-      <g:description>Tejido jersey de algodón, suave, resistente y duradero. Sostiene con firmeza y se adapta al cuerpo sin apriete. En color liso, una opción clásica para renovar el cajón sin complicaciones. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: varios / 003, varios / 004, varios / 005.</g:description>
+      <g:description>Tejido jersey de algodón, suave, resistente y duradero. Sostiene con firmeza y se adapta al cuerpo sin apriete. En color liso, una opción clásica para renovar el cajón sin complicaciones. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: varios / 003, varios / 004, varios / 005, varios / 006.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x-3-slip-jersey-algodon-liso-3311</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/3311P0A.99.1.png?v=1727354581</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3786,7 +3786,7 @@
     <item>
       <g:id>6759880851569</g:id>
       <g:title>Pack x3 Bóxer seamless 4643</g:title>
-      <g:description>Tejido de tacto suave, resistente y de buena caída. De calce cómodo, acompaña el movimiento sin marcar la ropa. Ideal para tener siempre a mano en el cajón de todos los días. Cómodo para el uso diario, en cualquier momento del día. Variantes disponibles: varios / L00, varios / XXL, varios / M00.</g:description>
+      <g:description>Tejido de tacto suave, resistente y de buena caída. De calce cómodo, acompaña el movimiento sin marcar la ropa. Ideal para tener siempre a mano en el cajón de todos los días. Cómodo para el uso diario, en cualquier momento del día. Variantes disponibles: varios / L00, varios / XXL, varios / M00, varios / XL0.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x3-boxer-seamless-4643</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/4643X03.99.1.png?v=1727290151</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3828,7 +3828,7 @@
     <item>
       <g:id>6632691597425</g:id>
       <g:title>Pack X3 Bóxer 395</g:title>
-      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. De calce cómodo, acompaña el movimiento sin marcar la ropa, con apertura con botones en el frente. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: varios / 3XL, varios / L00, varios / XXL, varios / M00, varios / XL0.</g:description>
+      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. De calce cómodo, acompaña el movimiento sin marcar la ropa, con apertura con botones en el frente. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: varios / 4XL, varios / 3XL, varios / L00, varios / XXL, varios / M00, varios / XL0.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x3-boxer-395</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0395X03.99.1.png?v=1727287205</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3856,7 +3856,7 @@
     <item>
       <g:id>6632691400817</g:id>
       <g:title>Pack X3 Slip 315</g:title>
-      <g:description>Tejido rib acanalado, elástico y de buen calce sobre el cuerpo. Sostiene con firmeza y se adapta al cuerpo sin apriete, con refuerzo de toalla en el delantero. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: varios / 003, varios / 002, varios / 004, varios / 005, varios / 006.</g:description>
+      <g:description>Tejido rib acanalado, elástico y de buen calce sobre el cuerpo. Sostiene con firmeza y se adapta al cuerpo sin apriete, con refuerzo de toalla en el delantero. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: varios / 003, varios / 002, varios / 005, varios / 006.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x3-slip-315</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0315X03.99.1_65e629e9-a93d-46f6-8a8b-5fadb5dae575.png?v=1727351127</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3883,7 +3883,7 @@
     <item>
       <g:id>4625640226929</g:id>
       <g:title>Pack X6 Bóxer niño 211</g:title>
-      <g:description>Jersey de algodón suave, resistente e hipoalergénico. Se adapta al cuerpo con libertad de movimiento, sin apriete ni roces. En color liso, ideal para tener siempre a mano en el cajón de todos los días. Cómodo para el uso diario, en el colegio o en casa. Variantes disponibles: varios / 004, varios / 008, varios / 010, varios / 012.</g:description>
+      <g:description>Jersey de algodón suave, resistente e hipoalergénico. Se adapta al cuerpo con libertad de movimiento, sin apriete ni roces. En color liso, ideal para tener siempre a mano en el cajón de todos los días. Cómodo para el uso diario, en el colegio o en casa. Variantes disponibles: varios / 004, varios / 006, varios / 008, varios / 010, varios / 012.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x6-boxer-nino-211</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0211P0X.99.1-min.png?v=1728411468</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4183,7 +4183,7 @@
     <item>
       <g:id>4625635508337</g:id>
       <g:title>Camiseta musculosa de morley 166</g:title>
-      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. Acompaña el cuerpo sin ajustar, con tacto liviano, con tratamiento hipoalergénico apto para piel sensible. Cómoda para el uso diario, en cualquier momento del día. Variantes disponibles: blanco / 040, blanco / 038, blanco / 042, gris / 038, blanco / 044, blanco / 046, blanco / 048, gris / 040, gris / 042, gris / 044, gris / 046, gris / 048, negro / 038, negro / 040, negro / 042, negro / 044, negro / 046.</g:description>
+      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. Acompaña el cuerpo sin ajustar, con tacto liviano, con tratamiento hipoalergénico apto para piel sensible. Cómoda para el uso diario, en cualquier momento del día. Variantes disponibles: blanco / 040, blanco / 038, blanco / 042, gris / 038, blanco / 044, blanco / 046, blanco / 048, gris / 040, gris / 042, gris / 044, gris / 046, gris / 048, negro / 038, negro / 040, negro / 042, negro / 044, negro / 046, negro / 048.</g:description>
       <g:link>https://eyelit.com.ar/products/camiseta-musculosa-de-morley-166</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/products/0166P0W.01.1.jpg?v=1610550086</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -4822,7 +4822,7 @@
     <item>
       <g:id>6632691368049</g:id>
       <g:title>Pack X3 Slip 311</g:title>
-      <g:description>Algodón de tacto suave, resistente, transpirable y duradero. Sostiene con firmeza y se adapta al cuerpo sin apriete, con refuerzo de toalla en el delantero. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: varios / 003, varios / 004, varios / 005.</g:description>
+      <g:description>Algodón de tacto suave, resistente, transpirable y duradero. Sostiene con firmeza y se adapta al cuerpo sin apriete, con refuerzo de toalla en el delantero. Cómodo para el uso diario, en el trabajo o en el descanso. Variantes disponibles: varios / 003, varios / 004, varios / 005, varios / 006.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x3-slip-311</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0311X03.99.1_ff9b65f9-9ea4-4e56-92fe-30f4a3ccb2c6.png?v=1727351049</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5013,7 +5013,7 @@
     <item>
       <g:id>6632691630193</g:id>
       <g:title>Pack X3 Bóxer 508</g:title>
-      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. De calce anatómico, se adapta al cuerpo sin apretar. Suma una alternativa práctica para renovar el cajón de todos los días. Cómodo para el uso diario, dentro o fuera de casa. Variantes disponibles: varios / 4XL, varios / M00, varios / XXL, varios / XL0.</g:description>
+      <g:description>Algodón natural elastizado, suave, resistente y de buena caída. De calce anatómico, se adapta al cuerpo sin apretar. Suma una alternativa práctica para renovar el cajón de todos los días. Cómodo para el uso diario, dentro o fuera de casa. Variantes disponibles: varios / 3XL, varios / L00, varios / 4XL, varios / M00, varios / XXL, varios / XL0.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x3-boxer-508</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0508X03.99.1.png?v=1727288097</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5294,7 +5294,7 @@
     <item>
       <g:id>4625689084017</g:id>
       <g:title>Pack X6 Bóxer 570</g:title>
-      <g:description>Bambú de tacto sedoso, transpirable y con efecto térmico natural. De calce cómodo, acompaña el movimiento sin marcar la ropa. Suma variedad al cajón sin resignar comodidad. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: varios / M00, varios / S00, varios / XL0, varios / XXL.</g:description>
+      <g:description>Bambú de tacto sedoso, transpirable y con efecto térmico natural. De calce cómodo, acompaña el movimiento sin marcar la ropa. Suma variedad al cajón sin resignar comodidad. Cómodo para el uso diario, bajo el pantalón o para dormir. Variantes disponibles: varios / L00, varios / M00, varios / S00, varios / XL0, varios / XXL.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x6-boxer-de-bambu-570</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/0570P0X.99.1.png?v=1745940569</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -5322,7 +5322,7 @@
     <item>
       <g:id>4625808523377</g:id>
       <g:title>Pack X12 Bóxer 4615</g:title>
-      <g:description>Algodón natural de tacto suave, fresco y de buena caída. Se adapta al cuerpo con libertad de movimiento, sin apriete ni roces, con tecnología sin costuras, que evita marcas y roces. Cómodo para el uso diario, en cualquier momento del día. Variantes disponibles: varios / L00, varios / M00, varios / XL0.</g:description>
+      <g:description>Algodón natural de tacto suave, fresco y de buena caída. Se adapta al cuerpo con libertad de movimiento, sin apriete ni roces, con tecnología sin costuras, que evita marcas y roces. Cómodo para el uso diario, en cualquier momento del día. Variantes disponibles: varios / L00, varios / M00, varios / XL0, varios / XXL.</g:description>
       <g:link>https://eyelit.com.ar/products/pack-x12-boxer-seamless-4615</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0035/7593/9185/files/4615P0X.99.1.png?v=1727357540</g:image_link>
       <g:availability>in_stock</g:availability>

@@ -5,48 +5,6 @@
     <link>https://amphora-cl.myshopify.com</link>
     <description>Catalogo completo de productos</description>
     <item>
-      <g:id>15257626444140</g:id>
-      <g:title>Cartera bandolera con asas camil mediana negro</g:title>
-      <g:description>Camil es una bandolera con asas en PU graneado negro, con cierre y herrajes niquelados. Un diseño versátil para el día a día. Un diseño atemporal que no pasa de moda y se adapta a tu estilo personal cada día. Variantes disponibles: Negro / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-camil-mediana-negro-1</g:link>
-      <g:image_link></g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>36990.00 CLP</g:price>
-      <g:sale_price>21990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15079267336556</g:id>
-      <g:title>Cartera tote carolina grande gris oscuro</g:title>
-      <g:description>Like a boss, Carolina es la cartera de dos asas de Amphora que no puede faltar en tus salidas. De gran tamaño y con asas predominantes que aportan un toque sofisticado, este modelo de Amphora en PU graneado se convierte en el bolso ideal tanto para la oficina como para cualquier plan. Su diseño y color gris, destacan en cualquier look. Cuenta con amplio espacio y tres bolsillos que te ayudan a mantener todo organizado. ¡Carolina, nos tiene enamoradas! Variantes disponibles: Gris Oscuro / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-carolina-grande-gris-oscuro</g:link>
-      <g:image_link></g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>39990.00 CLP</g:price>
-      <g:sale_price>27990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>14790612910444</g:id>
-      <g:title>Cartera tote evany grande negro especial</g:title>
-      <g:description>La Evany Dos Asas Amphora mezcla diseño utilitario, bolsillos múltiples y estilo urbano para una cartera versátil y práctica. Ideal para quienes buscan un diseño versátil que combine con cualquier look. Variantes disponibles: Negro especial / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/cartera-dos-asas-evany-grande-negro-especial</g:link>
-      <g:image_link></g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>35990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>TOTE</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>14946196029804</g:id>
       <g:title>Reloj lombardi dorado</g:title>
       <g:description>El reloj Lombardi de Amphora es el accesorio que combina funcionalidad y elegancia en cada detalle. En color dorado, su diseño sofisticado lo convierte en el complemento ideal para cualquier ocasión, desde el trabajo hasta una salida especial. Lombardi marca el tiempo con mucho estilo. Variantes disponibles: Única.</g:description>
@@ -205,7 +163,7 @@
       <g:title>Monedero rudi pequeña rojo</g:title>
       <g:description>Rudi es un monedero en PU snake rojo, de perfil clásico básico con gancho y herrajes dorado claro. Ese detalle práctico con textura distinta. Ideal para llevar siempre contigo, ese básico que no puede faltar en tu día a día. Variantes disponibles: Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-rudi-pequena-rojo</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7532h25840-rojo-1.jpg?v=1796834738</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/7532h25840-rojo-2.jpg?v=1796834738</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>12990.00 CLP</g:price>
       <g:brand>Amphora</g:brand>
@@ -16966,10 +16924,10 @@
     <item>
       <g:id>14879319490924</g:id>
       <g:title>Sandalia leonor cuero negro</g:title>
-      <g:description>Sandalias Amphora Leonor con cuña de yute y estampado animal print, un diseño audaz que eleva cualquier look. Un básico que se convierte en el complemento perfecto para tu estilo personal. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día. Variantes disponibles: Negro / 36.</g:description>
+      <g:description>Sandalias Amphora Leonor con cuña de yute y estampado animal print, un diseño audaz que eleva cualquier look. Un básico que se convierte en el complemento perfecto para tu estilo personal. Un accesorio pensado para sumar estilo y funcionalidad a tu día a día.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-leonor-cuero-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/leonorz29801-negro-1.jpg?v=1796993942</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>59990.00 CLP</g:price>
       <g:sale_price>38990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -19715,7 +19673,7 @@
     <item>
       <g:id>14914660106604</g:id>
       <g:title>Cinturón amaia café</g:title>
-      <g:description>Amaia es un cinturón en PU liso café, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Un básico versátil que se adapta a looks del día a día y también a los más elaborados. Variantes disponibles: Café / S, Café / M.</g:description>
+      <g:description>Amaia es un cinturón en PU liso café, de perfil clásico básico con hebilla dorado claro. El accesorio infaltable para marcar la cintura con estilo. Un básico versátil que se adapta a looks del día a día y también a los más elaborados. Variantes disponibles: Café / S.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-amaia-cafe</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/amaiab45710-cafe-1.jpg?v=1796834312</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -22902,7 +22860,7 @@
     <item>
       <g:id>15261649666412</g:id>
       <g:title>Cartera bandolera con asas camil mediana</g:title>
-      <g:description> Variantes disponibles: Café / Única, Negro / Única, Blanco Crudo / Única.</g:description>
+      <g:description> Variantes disponibles: Café / Única, Blanco Crudo / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-asas-camil-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/4036428830010-cafe-1.jpg?v=1796835527</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -29512,7 +29470,7 @@
     <item>
       <g:id>15217981718892</g:id>
       <g:title>Sandalia leonor cuero</g:title>
-      <g:description> Variantes disponibles: Café / 37, Café / 36, Café / 35, Negro / 36, Negro especial / 38.</g:description>
+      <g:description> Variantes disponibles: Café / 37, Café / 36, Café / 35, Negro especial / 38.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/sandalia-leonor-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-leonorz29810-1-70f1311c-7239-4269-95f1-78456d063783.jpg?v=1792149670</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -35466,7 +35424,7 @@
     <item>
       <g:id>15064910037356</g:id>
       <g:title>Cartera tote evany grande</g:title>
-      <g:description> Variantes disponibles: Denim / Única, Blanco Crudo / Única, Negro especial / Única, Negro / Única, Verde Oliva / Única.</g:description>
+      <g:description> Variantes disponibles: Denim / Única, Blanco Crudo / Única, Negro / Única, Verde Oliva / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-evany-grande</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424083320-denim-1.jpg?v=1796834427</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -36163,10 +36121,10 @@
     <item>
       <g:id>15064948015468</g:id>
       <g:title>Cartera bandolera voyage pequeña</g:title>
-      <g:description> Variantes disponibles: Camel / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-voyage-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106002-blanco-1.jpg?v=1796834621</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -39448,7 +39406,7 @@
     <item>
       <g:id>15065159631212</g:id>
       <g:title>Billetera etiopia mediana</g:title>
-      <g:description> Variantes disponibles: Negro / Única, Plateado Oscuro / Única, Rojo / Única.</g:description>
+      <g:description> Variantes disponibles: Negro / Única, Plateado Oscuro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-etiopia-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355490201-negro-1.jpg?v=1796835304</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -41665,7 +41623,7 @@
     <item>
       <g:id>15065653477740</g:id>
       <g:title>Cinturon amaia</g:title>
-      <g:description> Variantes disponibles: Café / S, Café / M, Negro / S, Negro / M, Negro / L.</g:description>
+      <g:description> Variantes disponibles: Café / S, Negro / S, Negro / M, Negro / L.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cinturon-amaia</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/amaiab45710-cafe-1.jpg?v=1796834312</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -44573,10 +44531,10 @@
     <item>
       <g:id>15089683399020</g:id>
       <g:title>Cartera tote carolina grande</g:title>
-      <g:description> Variantes disponibles: Gris Oscuro / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-tote-carolina-grande-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-4006420980001-1-0b1c1eb9-8e1d-47d9-be98-b10f62b3c56b.jpg?v=1771246720</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -57376,10 +57334,10 @@
     <item>
       <g:id>14946193441132</g:id>
       <g:title>Billetera etiopia mediana rojo</g:title>
-      <g:description>Bold, classic, and chic. En rojo vibrante, la billetera Etiopía en formato mediano es el accesorio que destaca sin esfuerzo. Su borla decorativa y su material en ecocuero graneado la convierten en un básico con personalidad. Variantes disponibles: Rojo / Única.</g:description>
+      <g:description>Bold, classic, and chic. En rojo vibrante, la billetera Etiopía en formato mediano es el accesorio que destaca sin esfuerzo. Su borla decorativa y su material en ecocuero graneado la convierten en un básico con personalidad.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/billetera-mediana-etiopia-rojo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355490240-rojo-1.jpg?v=1796835882</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>22990.00 CLP</g:price>
       <g:sale_price>14990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -58073,10 +58031,10 @@
     <item>
       <g:id>14914653159788</g:id>
       <g:title>Cartera bandolera voyage pequeña camel</g:title>
-      <g:description>Voyage suma el camel a su formato bandolera pequeña, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un tono cálido. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza. Variantes disponibles: Camel / Única.</g:description>
+      <g:description>Voyage suma el camel a su formato bandolera pequeña, en PU graneado de estilo casual con cierre y herrajes pintados en negro. Un tono cálido. Perfecta para llevar tus esenciales organizados sin sacrificar el estilo que te caracteriza.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-voyage-pequena-camel</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40664106007-camel-1.jpg?v=1796834788</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>42990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
