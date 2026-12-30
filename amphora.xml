@@ -118,10 +118,10 @@
     <item>
       <g:id>14914652078444</g:id>
       <g:title>Monedero marina pequeña rojo</g:title>
-      <g:description>Marina es un monedero de perfil clásico básico, en PU suede rojo con botón a presión y herrajes niquelados. Compacto y elegante para tu día a día. Un accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera. Variantes disponibles: Rojo / Única.</g:description>
+      <g:description>Marina es un monedero de perfil clásico básico, en PU suede rojo con botón a presión y herrajes niquelados. Compacto y elegante para tu día a día. Un accesorio compacto que organiza tarjetas y efectivo sin ocupar espacio de más en tu cartera.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-marina-pequena-rojo</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355504440-rojo-1.jpg?v=1796835269</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>13990.00 CLP</g:price>
       <g:sale_price>8990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -132,10 +132,10 @@
     <item>
       <g:id>14939508375916</g:id>
       <g:title>Tarjetero safari pequeña camel</g:title>
-      <g:description>Safari es un tarjetero en PU camel, de perfil clásico básico con botón a presión y herrajes niquelados. Ese accesorio compacto que organiza tus tarjetas. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual. Variantes disponibles: Camel / Única.</g:description>
+      <g:description>Safari es un tarjetero en PU camel, de perfil clásico básico con botón a presión y herrajes niquelados. Ese accesorio compacto que organiza tus tarjetas. La opción ideal si buscas renovar tus accesorios con un diseño práctico y actual.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-safari-pequena-camel</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70525500307-camel-1.jpg?v=1796836127</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>6990.00 CLP</g:price>
       <g:sale_price>4990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -4720,19 +4720,6 @@
       <g:sale_price>33990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
       <g:product_type>BANDOLERA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>15429435064684</g:id>
-      <g:title>SIENNA ZAPATO BLANCO ESPECIAL</g:title>
-      <g:description>Hay zapatos que resuelven el día completo, y Sienna es uno de ellos. Este zapato de mujer en blanco especial tiene un diseño clásico y versátil que te acompaña desde la oficina hasta un plan de fin de semana sin perder estilo. Combínalo con jeans, vestidos o pantalones de tela: siempre suma un toque pulido a tu look. Sienna es ese básico que vas a querer usar todos los días. Variantes disponibles: Blanco / 37.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/zapato-sienna-blanco-especial</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/siennaz30157-blanco-especial-1.jpg?v=1796854609</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>69990.00 CLP</g:price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>ZAPATO</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -12645,7 +12632,7 @@
     <item>
       <g:id>15439626371436</g:id>
       <g:title>Zapato sienna</g:title>
-      <g:description> Variantes disponibles: Rojo / 37, Rojo / 36, Blanco / 37, Negro / 36.</g:description>
+      <g:description> Variantes disponibles: Rojo / 37, Rojo / 36, Negro / 36.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/zapato-sienna</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/siennaz30140-rojo-1_42a0858e-2be9-4a5e-9a85-a858e43a7b98.jpg?v=1796835681</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -32488,10 +32475,10 @@
     <item>
       <g:id>15062491169132</g:id>
       <g:title>Cartera bandolera con tapa estonia mediana</g:title>
-      <g:description> Variantes disponibles: Negro / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-estonia-mediana</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424023705-beige-1.jpg?v=1796834940</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -39713,10 +39700,10 @@
     <item>
       <g:id>15065161335148</g:id>
       <g:title>Tarjetero safari pequeña</g:title>
-      <g:description> Variantes disponibles: Camel / Única.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/tarjetero-safari-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/p-70525500302-1-97b9be90-0fe3-4696-a0ae-f73ebbbac7b4.jpg?v=1762174483</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>6990.00 CLP</g:price>
       <g:sale_price>4990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
@@ -40021,7 +40008,7 @@
     <item>
       <g:id>15065163104620</g:id>
       <g:title>Monedero marina pequeña</g:title>
-      <g:description> Variantes disponibles: Denim / Única, Negro / Única, Rojo / Única.</g:description>
+      <g:description> Variantes disponibles: Denim / Única, Negro / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/monedero-marina-pequena</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/70355504420-denim-1.jpg?v=1796834232</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -72073,10 +72060,10 @@
     <item>
       <g:id>14680439357804</g:id>
       <g:title>Cartera bandolera con tapa estonia mediana negro</g:title>
-      <g:description>Keep slaying con la bandolera #Estonia. Esta combina un diseño elegante y práctico para que se transforme en tu nueva bandolera Amphora favorita . Hecha de cuero vegano en color negro, cuenta con una correa ajustable para llevarla como más te guste y un elegante cierre con broche. Organiza tu día con estilo gracias a su bolsillo exterior y 3 compartimentos internos. Perfecta para un estilo casual chic que se adapta a cualquier ocasión. Variantes disponibles: Negro / Única.</g:description>
+      <g:description>Keep slaying con la bandolera #Estonia. Esta combina un diseño elegante y práctico para que se transforme en tu nueva bandolera Amphora favorita . Hecha de cuero vegano en color negro, cuenta con una correa ajustable para llevarla como más te guste y un elegante cierre con broche. Organiza tu día con estilo gracias a su bolsillo exterior y 3 compartimentos internos. Perfecta para un estilo casual chic que se adapta a cualquier ocasión.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/cartera-bandolera-con-tapa-mediana-estonia-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40424023701-negro-1.jpg?v=1796834453</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
       <g:sale_price>30990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
