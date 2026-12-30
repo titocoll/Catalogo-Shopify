@@ -1057,7 +1057,7 @@
     <item>
       <g:id>10329887932516</g:id>
       <g:title>POLERA BÁSICA TANK</g:title>
-      <g:description>Camiseta básica tipo tank, de cuello redondo y tirantes, en color negro. Variantes disponibles: XS, S, M, XL.</g:description>
+      <g:description>Camiseta básica tipo tank, de cuello redondo y tirantes, en color negro. Variantes disponibles: XS, S, M.</g:description>
       <g:link>https://renattandgo.cl/products/camiseta-basica-tank-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57800-1-e43c0453-d170-4d0d-a254-fa9fb0b4381d.jpg?v=1790687357</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1603,7 +1603,7 @@
     <item>
       <g:id>8683517280356</g:id>
       <g:title>PANTALÓN BOMBACHO CUADRILLÉ</g:title>
-      <g:description>Pantalón bombacho con cuadros vichy en color granate y detalle de goma en cinturilla. Variantes disponibles: GRANATE / XS, GRANATE / S, GRANATE / M, GRANATE / L.</g:description>
+      <g:description>Pantalón bombacho con cuadros vichy en color granate y detalle de goma en cinturilla. Variantes disponibles: GRANATE / XS, GRANATE / S, GRANATE / L.</g:description>
       <g:link>https://renattandgo.cl/products/pantalon-bombacho-cuadros-vichy-granate-57623</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57623-burdeo-1.jpg?v=1794940738</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -2709,7 +2709,7 @@
     <item>
       <g:id>10329885704292</g:id>
       <g:title>JEANS ABERTURAS OVALADAS</g:title>
-      <g:description>Jeans tipo wide leg en color fucsia con detalle de aberturas ovaladas en laterales y cierre con cremallera y botón en delantero. Variantes disponibles: 32, 34, 42.</g:description>
+      <g:description>Jeans tipo wide leg en color fucsia con detalle de aberturas ovaladas en laterales y cierre con cremallera y botón en delantero. Variantes disponibles: 32, 34.</g:description>
       <g:link>https://renattandgo.cl/products/jeans-aberturas-ovaladas-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57673-1-c011dc49-656e-4398-86a1-ebadbc81c162.jpg?v=1790687221</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3129,7 +3129,7 @@
     <item>
       <g:id>10329890488420</g:id>
       <g:title>FALDA COSTURA DIAGONAL ESTAMPADO FLORAL</g:title>
-      <g:description>Falda larga con detalle de costura diagonal con estampado floral en color negro. Variantes disponibles: S, M, L.</g:description>
+      <g:description>Falda larga con detalle de costura diagonal con estampado floral en color negro. Variantes disponibles: M, L.</g:description>
       <g:link>https://renattandgo.cl/products/falda-costura-diagonal-estampado-floral</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57715-1-7f4a1bd3-9b89-4f7d-8b2b-881531addbef.jpg?v=1790687505</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -3633,10 +3633,10 @@
     <item>
       <g:id>8715462148196</g:id>
       <g:title>TOP NIDO DE ABEJA VUELOS TIRITAS</g:title>
-      <g:description>Top de color marrón con nido de abeja y detalle de volantes en tirantes. Variantes disponibles: MARRON / XL.</g:description>
+      <g:description>Top de color marrón con nido de abeja y detalle de volantes en tirantes.</g:description>
       <g:link>https://renattandgo.cl/products/top-nido-de-abeja-volantes-tirantes-1</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57640-1-cf72d2ec-4630-4e39-a711-70da000c0aaa.jpg?v=1788358904</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>32990.00 CLP</g:price>
       <g:sale_price>27990.00 CLP</g:sale_price>
       <g:brand>Renatta&amp;Go</g:brand>
@@ -3689,10 +3689,10 @@
     <item>
       <g:id>8683517182052</g:id>
       <g:title>FALDA VUELO ESTAMPADA</g:title>
-      <g:description>Falda larga con estampado floral y detalle de volante. Variantes disponibles: M.</g:description>
+      <g:description>Falda larga con estampado floral y detalle de volante.</g:description>
       <g:link>https://renattandgo.cl/products/falda-volante-estampada-multicolor-57594</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57594-1-3ca669c6-994a-4def-89c6-160d6d798d69.jpg?v=1787088705</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>33990.00 CLP</g:sale_price>
       <g:brand>Renatta&amp;Go</g:brand>
@@ -4263,10 +4263,10 @@
     <item>
       <g:id>10329884459108</g:id>
       <g:title>BLUSA MANGA CORTA VUELOS ENCAJE</g:title>
-      <g:description>Blusa de manga corta con volante de color blanco. Detalle de entredós en delantero. Variantes disponibles: XL.</g:description>
+      <g:description>Blusa de manga corta con volante de color blanco. Detalle de entredós en delantero.</g:description>
       <g:link>https://renattandgo.cl/products/blusa-manga-corta-volantes-puntillas</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-57326-1-34ec44ef-88ec-414b-98d8-d907b156728a.jpg?v=1790687163</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>39990.00 CLP</g:price>
       <g:sale_price>31990.00 CLP</g:sale_price>
       <g:brand>Renatta&amp;Go</g:brand>
@@ -6082,7 +6082,7 @@
     <item>
       <g:id>10329890521188</g:id>
       <g:title>BLUSA CUADRILLÉ CONTRASTE</g:title>
-      <g:description>Blusa de manga corta de cuadros vichy en contraste, en blanco, negro y rosa, con detalle de puntillas en negro. Variantes disponibles: XS, L.</g:description>
+      <g:description>Blusa de manga corta de cuadros vichy en contraste, en blanco, negro y rosa, con detalle de puntillas en negro. Variantes disponibles: XS.</g:description>
       <g:link>https://renattandgo.cl/products/blusa-cuadros-vichy-contraste</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-56948-1-bd856ce1-287a-45b6-95ea-d4873f0096da.jpg?v=1790687502</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -6726,7 +6726,7 @@
     <item>
       <g:id>10329725861988</g:id>
       <g:title>PANTALÓN PRETINA PINZAS ESTAMPADO FLORAL</g:title>
-      <g:description>Pantalón largo fluido con detalle de pinzas, cinturilla ancha y cierre con cremallera lateral, con estampado floral en color coral. Variantes disponibles: S, M, L.</g:description>
+      <g:description>Pantalón largo fluido con detalle de pinzas, cinturilla ancha y cierre con cremallera lateral, con estampado floral en color coral. Variantes disponibles: M, L.</g:description>
       <g:link>https://renattandgo.cl/products/pantalon-cinturilla-pinzas-estampado-floral</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/p-56851-1-86c8d709-7b1a-41a2-9e30-b45a6e024401.jpg?v=1790686856</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -7902,7 +7902,7 @@
     <item>
       <g:id>8513270841444</g:id>
       <g:title>TOP FLUIDO HALTER</g:title>
-      <g:description>Top fluido de cuello halter con lazada en la espalda. Variantes disponibles: S, M, L, XL.</g:description>
+      <g:description>Top fluido de cuello halter con lazada en la espalda. Variantes disponibles: S, M, XL.</g:description>
       <g:link>https://renattandgo.cl/products/top-fluido-halter-azul-oscuro-56182</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/56182-azul-oscuro-1.jpg?v=1794396620</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8224,7 +8224,7 @@
     <item>
       <g:id>8692550402148</g:id>
       <g:title>PANTALON BOMBACHO CUADROS VICHY</g:title>
-      <g:description> Variantes disponibles: GRANATE / XS, GRANATE / S, GRANATE / M, GRANATE / L, AZUL OSCURO / XS, AZUL OSCURO / S, AZUL OSCURO / M, AZUL OSCURO / L.</g:description>
+      <g:description> Variantes disponibles: GRANATE / XS, GRANATE / S, GRANATE / L, AZUL OSCURO / XS, AZUL OSCURO / S, AZUL OSCURO / M, AZUL OSCURO / L.</g:description>
       <g:link>https://renattandgo.cl/products/pantalon-bombacho-cuadros-vichy</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57623-burdeo-1.jpg?v=1794940738</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -8364,7 +8364,7 @@
     <item>
       <g:id>8719343747172</g:id>
       <g:title>TOP NIDO DE ABEJA VOLANTES TIRANTES</g:title>
-      <g:description> Variantes disponibles: CRUDO / S, MARRON / XL.</g:description>
+      <g:description> Variantes disponibles: CRUDO / S.</g:description>
       <g:link>https://renattandgo.cl/products/top-nido-de-abeja-volantes-tirantes-2</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0766/7738/2244/files/57641-crudo-1.jpg?v=1794396930</g:image_link>
       <g:availability>in_stock</g:availability>
