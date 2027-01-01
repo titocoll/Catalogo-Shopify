@@ -787,19 +787,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>753</g:id>
-      <g:title>Remera Train Essentials</g:title>
-      <g:description>UNA REMERA DE ENTRENAMIENTO CON TECNOLOGÍA DE ABSORCIÓN HECHA PARCIALMENTE CON MATERIALES RECICLADOS. Entrená y vas a ver cómo mejora tu ánimo. Ponete esta remera de entrenamiento adidas y salí a conquistar la ciudad. El nuevo patrón Lift te da cobertura durante movimientos por encima de la cabeza, como press de hombros y pull-ups. La tecnología AEROREADY mantiene tu cuerpo seco y listo para el próximo reto. Detalles: Ajuste clásico Cuello redondo Tejido jersey 70 % poliéster reciclado, 30 % algodón AEROREADY Patrón New Lift Tejido transpirable</g:description>
-      <g:link>https://www.adidas.com.uy/remera-train-essentials-adim4373/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/324879/Remera-Train-Essentials---1.jpg?v=638778367037630000</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>1690.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>784</g:id>
       <g:title>Remera TechFit Compression</g:title>
       <g:description>UNA REMERA DE COMPRESIÓN PARA ENTRENAMIENTO, HECHA PARCIALMENTE CON MATERIALES RECICLADOS. El nuevo ajuste de compresión TECHFIT está confeccionado en tejido de punto jersey con tecnología AEROREADY y cuenta con una malla AEROREADY en el panel trasero. Su diseño ventilado con malla ofrece un ajuste transpirable que te permite moverte sin distracciones. Con este producto desbloquearás tus poderosos movimientos de siguiente nivel con un ajuste de compresión que abraza tus músculos. Variantes disponibles: ADJE6702-L, ADJE6702-XL.</g:description>
@@ -1533,7 +1520,7 @@
     <item>
       <g:id>1382</g:id>
       <g:title>Championes Taekwondo Lace</g:title>
-      <g:description>CHAMPIONES MINIMALISTAS PARA VESTIR ELEGANTE O INFORMALMENTE. Estos championes adidas de perfil bajo infunden inspiración deportiva en tu día a día. Su diseño minimalista las hace perfectas para todo, desde leggings hasta vaqueros y vestidos. Hechas de piel suave, las punteras acolchadas evocan el estilo de los años 2000. Las 3 Rayas les dan un toque auténtico. Variantes disponibles: ADJS1193-5-, ADJS1193-6, ADJS1193-6-, ADJS1193-7, ADJS1193-7-, ADJS1193-8.</g:description>
+      <g:description>CHAMPIONES MINIMALISTAS PARA VESTIR ELEGANTE O INFORMALMENTE. Estos championes adidas de perfil bajo infunden inspiración deportiva en tu día a día. Su diseño minimalista las hace perfectas para todo, desde leggings hasta vaqueros y vestidos. Hechas de piel suave, las punteras acolchadas evocan el estilo de los años 2000. Las 3 Rayas les dan un toque auténtico. Variantes disponibles: ADJS1193-5-, ADJS1193-6, ADJS1193-6-, ADJS1193-7, ADJS1193-7-.</g:description>
       <g:link>https://www.adidas.com.uy/championes-taekwondo-lace-adjs1193/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/383423/adidas-TAEKWONDO-LACE-W---0.jpg?v=638798082534030000</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -1972,19 +1959,6 @@
       <g:price>2490.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Accesorios &gt; Mochilas</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>1623</g:id>
-      <g:title>Remera Future Icons 3 Rayas</g:title>
-      <g:description>UNA REMERA DE ALGODÓN SUAVE CON LAS 3 RAYAS EN UN DISEÑO ENVOLVENTE. Hazte notar con un diseño sencillo. Esta remera adidas de algodón suave luce las 3 Rayas de la parte frontal a la espalda, lo que le confiere un look audaz a la prenda. Combínala con un pantalón deportivo para entrenar o con unos jeans para salir a verte con tus amigos. Su comodidad y estilo harán que quieras ponértela una y otra vez.</g:description>
-      <g:link>https://www.adidas.com.uy/remera-future-icons-3-rayas-adjj4159/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/400760/M-FI-3S-REG-T---0.jpg?v=638828309148630000</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>2790.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Vestimenta &gt; Remeras y Polos</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3161,6 +3135,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>2124</g:id>
+      <g:title>Championes F50 Messi League</g:title>
+      <g:description>CHAMPIONES F50 LIVIANOS PARA MOSTRAR SIN PARAR LAS HABILIDADES DE MESSI SOBRE EL CÉSPED ARTIFICIAL. Diseñados para la velocidad, afinados para Lionel Messi. Estos championes de fútbol adidas League para niños forman parte de una colección creada para adaptarse a las exigencias del GOAT en el campo de juego. Con un tacto semejante al cuero, su exterior HybridTouch flexible viene con una cómoda lengüeta sintética. La suela de caucho con tacos bajos está diseñada para pisadas rápidas en canchas de césped artificial.</g:description>
+      <g:link>https://www.adidas.com.uy/championes-f50-messi-league-adjp7456/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/436867/CALZADO-F50-MESSI-LEAGUE-TF---0.jpg?v=638899945851100000</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>4590.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Calzado &gt; Championes</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>2127</g:id>
       <g:title>Championes Supernova Stride 2</g:title>
       <g:description>CHAMPIONES SUPERNOVA STRIDE 2. Conseguí carreras más largas y tiempos más rápidos, y sentí la increíble sensación de satisfacción que conlleva. Mientras entrenás, estos championes de running adidas aterrizan en cada paso con la comodidad dinámica de una mediasuela híbrida Dreamstrike+ y EVA. El exterior de malla mantiene el flujo de aire a tus pies y la suela Adiwear ofrece un agarre confiable. Al elegir materiales reciclados, podemos dar nueva vida a materiales que ya se han utilizado, lo cual nos ayuda a reducir los residuos. La utilización de materiales renovables nos ayudará a eliminar nuestra dependencia de los recursos finitos. Nuestros productos hechos con una mezcla de materiales reciclados y renovables contienen al menos un 20 % de este material. Variantes disponibles: ADJR0219-9-.</g:description>
@@ -3688,19 +3675,6 @@
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/448458/VL-COURT-3-0---0.jpg?v=638951196382670000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>4290.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Calzado &gt; Championes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>2334</g:id>
-      <g:title>Championes Dropset 3 Training</g:title>
-      <g:description>CHAMPIONES DE ENTRENAMIENTO DE FUERZA FABRICADOS EN PARTE CON MATERIALES RECICLADOS. Ya sea que levantes, empujes o tires, los Dropset 3 brindan el soporte estable necesario para el entrenamiento de fuerza. Una entresuela de doble densidad mantiene los pies amortiguados durante las repeticiones intensas, mientras que un lateral de TPU sujeta el mediopié. adidas HEAT.RDY mantiene los pies frescos incluso cuando el entrenamiento se intensifica. Con un ajuste más ancho que el estándar, estas zapatillas contienen cómodamente la hinchazón del pie causada por el esfuerzo. Este producto está fabricado con al menos un 20% de materiales reciclados. Al reutilizar materiales ya creados, contribuimos a reducir los residuos y nuestra dependencia de recursos finitos, así como la huella ecológica de los productos que fabricamos.</g:description>
-      <g:link>https://www.adidas.com.uy/championes-dropset-3-training-adjr1762/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/449416/CALZADO-ADIDAS-DROPSET-3-TRAINER---0.jpg?v=638954483570200000</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>8290.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Championes</g:product_type>
       <g:condition>new</g:condition>
@@ -4847,6 +4821,19 @@
       <g:price>3690.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Championes</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>2832</g:id>
+      <g:title>Sandalias Adilette</g:title>
+      <g:description>SANDALIAS CÓMODAS PARA NIÑOS CON UNA PLANTILLA MOLDEADA. Inspirada en las clásicas sandalias Adilete, esta versión para niños es perfecta para los momentos de juego dentro y fuera del agua en los días soleados. La tira ajustable de cierre por contacto garantiza un ajuste perfecto. El exterior de secado rápido les permite jugar con total comodidad.</g:description>
+      <g:link>https://www.adidas.com.uy/sandalias-adilette-adih3634/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/469750/ADILETTE-SANDAL-K---0.jpg?v=639016829181700000</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>1790.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Calzado &gt; Sandalias</g:product_type>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -8054,6 +8041,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>3335</g:id>
+      <g:title>Championes Dropset 4 Power Trainer</g:title>
+      <g:description>CHAMPIONES DE ATLETISMO CON ESPUMA REPETITOR PARA EL RETORNO DE ENERGÍA. Los championes Dropset 4 Power Training son unas compañeras versátiles para el entrenamiento de fuerza funcional. Con una estabilidad controlada, son ideales para el entrenamiento con pesas, los entrenamientos de resistencia muscular y las carreras cortas. Experimentá la potencia de la tecnología Repetitor de adidas, que proporciona un retorno de energía y una estabilidad constantes. El sistema de atado ajustable ofrece un ajuste seguro, mientras que los pods Geofit del talón proporcionan comodidad, soporte y protección. La parte exterior de malla combina una ventilación liviana con estabilidad y durabilidad, mientras que la suela proporciona mayor durabilidad y agarre. Tanto si te enfrentás a saltos de caja como a carreras de velocidad, estos championes te cubren. Variantes disponibles: ADJR4665-5-, ADJR4665-6, ADJR4665-6-, ADJR4665-7, ADJR4665-7-.</g:description>
+      <g:link>https://www.adidas.com.uy/championes-dropset-4-power-trainer--adjr4665/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/495179/DROPSET-4-POWER-TRAINER-W---0.jpg?v=639117787608130000</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>8490.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Calzado &gt; Championes</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>3336</g:id>
       <g:title>Championes F50 LEAGUE</g:title>
       <g:description>CHAMPIONES DE FÚTBOL CON EXTERIOR FIBERSKIN PARA DURABILIDAD Y UN TOQUE DE PELOTA FIABLE. Los championes para Césped Artificial F50 League están diseñados para desatar una velocidad revolucionaria. Diseñados para quienes viven la emoción del juego, combinan una sensación liviana con ingeniería de precisión. Experimentá un corte ajustado y seguro con la estructura elástica de la lengüeta en forma de túnel, que ofrece una sujeción fiable a altas velocidades. La mediasuela de EVA de gran rendimiento proporciona una comodidad adicional y la suela de caucho ofrece una tracción eficaz en césped artificial y canchas artificiales. Están diseñados con un exterior Fiberskin con líneas 3D estratégicamente colocadas para una mayor durabilidad y un toque de pelota fiable. El estampado Sprintgrid 2D del refuerzo protector, que añade un aspecto llamativo a los botines, emula visualmente el elemento de diseño de los botines de gama alta. Con un logo de marca adidas y el emblemático logo F50, estos bot Variantes disponibles: ADJR8978-8, ADJR8978-8-, ADJR8978-9, ADJR8978-9-.</g:description>
@@ -9376,19 +9376,6 @@
       <g:link>https://www.adidas.com.uy/championes-copa-pure-iv-club-fg-mg-adjr6197-/p</g:link>
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/503875/COPA-PURE-IV-CLUB-FG-MG-J---0.jpg?v=639155963894730000</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3390.00 UYU</g:price>
-      <g:brand>Adidas</g:brand>
-      <g:product_type>Calzado &gt; Championes</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>3544</g:id>
-      <g:title>Championes Copa Pure IV Club Pasto Artificial</g:title>
-      <g:description>CHAMPIONES DE FÚTBOL PARA NIÑOS CON ESTAMPADOS HÁPTICOS 3D PARA MEJORAR EL AGARRE DE LA PELOTA. championes COPA PURE IV CLUB para Pasto Artificial para Niños están diseñados para los jóvenes futbolistas apasionados por este deporte. Estos championes aportan un toque de clase al campo de juego, combinando comodidad, control de la pelota y ajuste en un diseño moderno. Con un exterior de material sintético, ofrecen durabilidad y flexibilidad, adaptándose a la forma del pie para un ajuste personalizado. Los estampados hápticos 3D mejoran el agarre de la pelota, lo que da a los niños la confianza necesaria para realizar sus disparos. Diseñada para campos de pasto sintético, la suela de caucho aporta tracción sobre fibras sintéticas de hoja corta, ofreciendo estabilidad durante el juego. La plantilla acolchada con refuerzo en el arco plantar ofrece comodidad y sujeción, y hace que estos botines sean ideales para pasar largas horas en el campo de juego. Atate los COPA PURE IV CLUB y dejá que </g:description>
-      <g:link>https://www.adidas.com.uy/championes-copa-pure--v-club-pasto-artificial--adjr6194/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/504041/COPA-PURE-IV-CLUB-TF-J---0.jpg?v=639155964642370000</g:image_link>
-      <g:availability>out_of_stock</g:availability>
       <g:price>3390.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Calzado &gt; Championes</g:product_type>
@@ -13650,6 +13637,19 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>4199</g:id>
+      <g:title>Championes Adistar Control 5</g:title>
+      <g:description>CHAMPIONES ELEGANTES CON TECNOLOGÍA DE ESPUMA ADIPRENE+ PARA UNA MAYOR SUJECIÓN DEL PIE. Déjate seducir por el espíritu audaz de los 2000 con los championes Adistar Control 5. Esta icónica silueta de running se reinventa para la calle, fusionando la tradición con la comodidad moderna. La parte superior de malla abierta ofrece transpirabilidad, manteniéndote fresco tanto en movimiento como en tus momentos de descanso. Los elegantes detalles de pelo de poni añaden textura y realzan tu estilo diario, mientras que el ADN clásico del running permanece en el corazón del diseño. Experimenta las tecnologías de adidas trabajando en sinergia. Muévete con libertad gracias a adidas Formotion, diseñada para liberar tus movimientos, no para restringirlos. La espuma adidas Adiprene+ te ayuda en el despegue en cada paso y optimiza tu rendimiento. Los logotipos Badge of Sport y Adistar en la lengüeta y el talón celebran el legado de la serie, mientras que la suela de goma proporciona un agarre fiable p Variantes disponibles: ADKJ8372-5-, ADKJ8372-6, ADKJ8372-6-.</g:description>
+      <g:link>https://www.adidas.com.uy/championes-adistar-control-5-adkj8372/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/540298/ADISTAR-CONTROL-5-W---0.jpg?v=639223317344330000</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>8990.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Calzado &gt; Championes</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>4202</g:id>
       <g:title>Remera Designed For Training</g:title>
       <g:description>UNA REMERA CLÁSICA DE ENTRENAMIENTO HECHA PARCIALMENTE CON MATERIALES RECICLADOS. Esta remera de entrenamiento adidas está lista para todo, desde hacer cardio hasta levantar pesas. Mantene tu cuerpo seco y tu mente concentrada sin importar la intensidad del entrenamiento gracias a la tecnología AEROREADY que absorbe la humedad. El ajuste ceñido te permite moverte con confianza en cada movimiento. Este producto está hecho con un mínimo de 70% de materiales reciclados. Utilizando materiales reciclados disminuimos los residuos, nuestra dependencia de los recursos finitos y la huella que generan los productos que fabricamos. Variantes disponibles: ADKS3815-S, ADKS3815-M, ADKS3815-L, ADKS3815-XL.</g:description>
@@ -14568,6 +14568,19 @@
       <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/547044/MUFC-H-JSY-Y---0.jpg?v=639227474840170000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>3990.00 UYU</g:price>
+      <g:brand>Adidas</g:brand>
+      <g:product_type>Vestimenta &gt; Camiseta de fútbol</g:product_type>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>4336</g:id>
+      <g:title>Camiseta Local River Plate 26/27</g:title>
+      <g:description>La camiseta local del River Plate 26/27, que canaliza la energía y la pasión tanto de los aficionados como de los jugadores, está confeccionada con mucho esmero. Inspirada en un diseño icónico, esta camiseta combina tradición e innovación. La tecnología Climacool absorbe y dispersa el sudor, ofreciendo una sensación fresca y seca durante el partido. El tejido de punto doble aporta durabilidad y comodidad, para que puedas concentrarte en el partido. Con un ajuste ceñido, su silueta estilizada permite moverse con facilidad, mientras que el cuello redondo aporta un look limpio y elegante. La franja estampada y el escudo del club le dan un toque de autenticidad. El compromiso de adidas con la calidad y los detalles se refleja en esta prenda. Celebramos la emoción del día del partido con ropa que combina estilo y calidad. Variantes disponibles: ADKB2050-M.</g:description>
+      <g:link>https://www.adidas.com.uy/camiseta-local-river-plate-26-27-adkb2050/p</g:link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/546964/Camiseta-Adidas-Local-River-Plate-26-27---0.jpg?v=639227474728430000</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>4690.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
       <g:product_type>Vestimenta &gt; Camiseta de fútbol</g:product_type>
       <g:condition>new</g:condition>
@@ -19311,9 +19324,9 @@
     <item>
       <g:id>4838</g:id>
       <g:title>Remera Trefoil Essentials Loose</g:title>
-      <g:description>UNA REMERA DE CORTE HOLGADO CON CUELLO REDONDO PARA UNA COMODIDAD RELAJADA DIARIA. Disfrutá de un estilo sin esfuerzo con la remera Trefoil Essentials de corte holgado con hombros caídos, un básico de adidas Originals para el día a día. Diseñada para quienes valoran los looks deportivos clásicos y la comodidad, es tu aliada perfecta para cualquier plan. Confeccionada en algodón de punto, ofrece un tacto suave y transpirable, ideal tanto para momentos de relax como para planes más activos. Su corte holgado, con un ajuste amplio, facilita combinarla o llevarla sola con un aire desenfadado. El cuello redondo aporta un toque clásico, mientras que los hombros caídos le dan un estilo actual. El trébol en el pecho completa el diseño con el sello icónico de adidas. Tanto si salís como si quedas con amigos, esta remera combina comodidad y estilo para que te muevas con total libertad y expreses tu personalidad. Variantes disponibles: ADKS7394-M, ADKS7394-L.</g:description>
+      <g:description>UNA REMERA DE CORTE HOLGADO CON CUELLO REDONDO PARA UNA COMODIDAD RELAJADA DIARIA. Disfrutá de un estilo sin esfuerzo con la remera Trefoil Essentials de corte holgado con hombros caídos, un básico de adidas Originals para el día a día. Diseñada para quienes valoran los looks deportivos clásicos y la comodidad, es tu aliada perfecta para cualquier plan. Confeccionada en algodón de punto, ofrece un tacto suave y transpirable, ideal tanto para momentos de relax como para planes más activos. Su corte holgado, con un ajuste amplio, facilita combinarla o llevarla sola con un aire desenfadado. El cuello redondo aporta un toque clásico, mientras que los hombros caídos le dan un estilo actual. El trébol en el pecho completa el diseño con el sello icónico de adidas. Tanto si salís como si quedas con amigos, esta remera combina comodidad y estilo para que te muevas con total libertad y expreses tu personalidad. Variantes disponibles: ADKS7394-L.</g:description>
       <g:link>https://www.adidas.com.uy/remera-trefoil-essentials-loose-adks7394/p</g:link>
-      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/568816/Remera-Adidas-Trefoil-Essentials-Loose---ADKS7394---1.jpg?v=639298409483100000</g:image_link>
+      <g:image_link>https://adidasuy.vteximg.com.br/arquivos/ids/568826/Remera-Adidas-Trefoil-Essentials-Loose---ADKS7394---1.jpg?v=639298409591470000</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1890.00 UYU</g:price>
       <g:brand>Adidas</g:brand>
