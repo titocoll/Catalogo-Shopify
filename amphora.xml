@@ -5890,20 +5890,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>9767979319611</g:id>
-      <g:title>Mochila con tapa becca mediana café medio</g:title>
-      <g:description>La mochila Becca se consagrará como tu compañera ideal. Confeccionada en PU mix, este modelo de Amphora es de alto impacto dado su diseño elegante pero always chic! De tamaño mediana, posee tres bolsillos internos, dos externos y uno trasero, además de un strap regulable y botón imantado. We just love it! Variantes disponibles: Café Medio / Única.</g:description>
-      <g:link>https://amphora-cl.myshopify.com/products/mochila-con-tapa-mediana-becca-cafe-medio</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40363877511-cafe-medio-1.jpg?v=1796835284</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>44990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
-      <g:brand>Amphora</g:brand>
-      <g:product_type>MOCHILA</g:product_type>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>15307148788076</g:id>
       <g:title>Cartera tote tres divisiones silvana oxido</g:title>
       <g:description>Everyday style. La cartera tote Silvana en color óxido es perfecta para quienes buscan funcionalidad y diseño en un solo accesorio. Confeccionada en PU graneado con herrajes niquelados, cuenta con tres divisiones interiores que mantienen todo en su lugar y un detalle de cordón que le da un aire casual. Grande y versátil, te acompaña de la oficina a tus planes. Variantes disponibles: Óxido / Única.</g:description>
@@ -9962,10 +9948,10 @@
     <item>
       <g:id>14623430312300</g:id>
       <g:title>Zapatilla fepa cuero negro</g:title>
-      <g:description>Just wow, las zapatillas Fepa by Amphora marcarán un antes y un después en tus tenidas. Su cómodidad y diseño, confeccionado en cuero, de color negro y con una plataforma blanca de 2 cm, la posicionan como un must en tu closet. Si buscas darle un toque casual y cool a tu outfit, nuestras Fepa son las indicadas. We love it! Variantes disponibles: Negro / 35.</g:description>
+      <g:description>Just wow, las zapatillas Fepa by Amphora marcarán un antes y un después en tus tenidas. Su cómodidad y diseño, confeccionado en cuero, de color negro y con una plataforma blanca de 2 cm, la posicionan como un must en tu closet. Si buscas darle un toque casual y cool a tu outfit, nuestras Fepa son las indicadas. We love it!</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/zapatilla-fepa-negro</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/fepaz23201-negro-1.jpg?v=1796993912</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>69990.00 CLP</g:price>
       <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -29581,10 +29567,10 @@
     <item>
       <g:id>15217979720044</g:id>
       <g:title>Zapatilla fepa cuero</g:title>
-      <g:description> Variantes disponibles: Negro / 35.</g:description>
+      <g:description></g:description>
       <g:link>https://amphora-cl.myshopify.com/products/zapatilla-fepa-cuero</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/fepaz23201-negro-1.jpg?v=1796993912</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>69990.00 CLP</g:price>
       <g:sale_price>24990.00 CLP</g:sale_price>
       <g:brand>Amphora</g:brand>
@@ -32098,12 +32084,12 @@
     <item>
       <g:id>15062432252268</g:id>
       <g:title>Mochila con tapa mediana becca</g:title>
-      <g:description> Variantes disponibles: Café Medio / Única, Negro / Única, Negro especial / Única.</g:description>
+      <g:description> Variantes disponibles: Negro / Única, Negro especial / Única.</g:description>
       <g:link>https://amphora-cl.myshopify.com/products/mochila-con-tapa-mediana-becca</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0856/4686/8795/files/40363877511-cafe-medio-1.jpg?v=1796835284</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>44990.00 CLP</g:price>
-      <g:sale_price>30990.00 CLP</g:sale_price>
+      <g:sale_price>21990.00 CLP</g:sale_price>
       <g:brand>Amphora Chile</g:brand>
       <g:product_type></g:product_type>
       <g:condition>new</g:condition>
